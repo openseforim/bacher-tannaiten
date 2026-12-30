@@ -1,0 +1,71 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": 444,
+   "sec": 47,
+   "para": 1,
+   "text": "<b>23. Simon aus Teman.</b>"
+  },
+  {
+   "type": "body",
+   "page": 444,
+   "sec": 47,
+   "para": 2,
+   "text": "Simon, den Temaniten finden wir mit <i>Ben</i> <i>Azzai</i> im Lehrhause <i>Tarphons</i>^{444_6})."
+  },
+  {
+   "type": "body",
+   "page": 444,
+   "sec": 47,
+   "para": 2,
+   "text": "Er disputirt mit <i>Akiba</i> über eine [p. 445] aus Exod. 21, 18 gezogene halachische Folgerung^{445_1})."
+  },
+  {
+   "type": "body",
+   "page": 445,
+   "sec": 47,
+   "para": 2,
+   "text": "Zu <i>Jehuda</i> b. <i>Baba</i> stand er in collegialem Verhältnisse^{445_2})."
+  },
+  {
+   "type": "body",
+   "page": 445,
+   "sec": 47,
+   "para": 2,
+   "text": "Nur <e n=\"446\"></e> ein Agadasatz hat sich von ihm erhalten, über die von fast allen Autoritäten jener Zeit beantwortete Frage, durch welches Verdienst das Meer für Israel gespaltet wurde."
+  },
+  {
+   "type": "body",
+   "page": 445,
+   "sec": 47,
+   "para": 2,
+   "text": "Er fand die Antwort in Jerem. 33, 25 angedeutet: das Bundeszeichen, welches „Tag und Nacht“ fortwährt, ist kein anderes, als das der Beschneidung, und um dieser willen gab Gott dem Meere das Gesetz, sich zu spalten^{445_3})."
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{444_6})",
+   "page": 444,
+   "text": "S. oben <a r=\"here:346_4\">S. 346, Anm. 4</a>."
+  },
+  {
+   "marker": "^{445_1})",
+   "page": 445,
+   "text": "Tos. Sanh. 12, 3, Baba Kbmma 90 b. — Vgl. Tos. Jebam. 6, 9, b. Jebam. 49 b."
+  },
+  {
+   "marker": "^{445_2})",
+   "page": 445,
+   "text": "S. Tos. Beza 2, 6, b. Beza 21 a."
+  },
+  {
+   "marker": "^{445_3})",
+   "page": 445,
+   "text": "Mech. zu 14, 15 (29 b). Ueber einen nach einer Leseart שמעון התימני zugeschriebenen Satz von Simon b. Azzai s. oben <a r=\"here:419_3\">S. 419, Anm. 3</a>."
+  }
+ ],
+ "meta": {
+  "section": "47"
+ }
+}

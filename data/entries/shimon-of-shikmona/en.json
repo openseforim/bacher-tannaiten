@@ -1,0 +1,73 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": 445,
+   "sec": 48,
+   "para": 1,
+   "text": "<b>24. Shimon of Shikmona</b>"
+  },
+  {
+   "type": "body",
+   "page": 445,
+   "sec": 48,
+   "para": 2,
+   "text": "The home of this Shimon is also known for a thorny kind of berry that grew especially well there^{445_4}). It lay near Mount Carmel^{445_5})."
+  },
+  {
+   "type": "body",
+   "page": 445,
+   "sec": 48,
+   "para": 2,
+   "text": "Shimon himself was a disciple of Akiva. A fellow disciple who outlived him, Ḥidka, preserved his memory by reporting three interpretations of Scripture^{445_6}). All of them rest on the principle that good people are appointed as mediators of good, and evil people as mediators of evil^{445_7})."
+  },
+  {
+   "type": "body",
+   "page": 445,
+   "sec": 48,
+   "para": 2,
+   "text": "With the help of this principle he explained that it took the man who violated the Sabbath to occasion the law on the punishment [p. 446] for desecrating the Sabbath^{446_1}). On the other hand, the law on the substitute Passover celebration was brought about by the pious men who put the question in Numbers 9:7^{446_2}), and the law on the order of inheritance by the daughters of Zelophehad^{446_3})."
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{445_4})",
+   "page": 445,
+   "text": "Mishnah Demai 1:1: רימי שקמונה [the <i>rimin</i> berries of Shikmona]; see Löw, <i>Aramäische Pflanzennamen</i>, p. 229."
+  },
+  {
+   "marker": "^{445_5})",
+   "page": 445,
+   "text": "See Neubauer, <i>La Géographie du Talmud</i>, p. 197."
+  },
+  {
+   "marker": "^{445_6})",
+   "page": 445,
+   "text": "אמר ר' חידקא שמעון השקמוני היה לי חבר מתלמידי ר' עקיבא ואמר [R. Ḥidka said: I had a companion, Shimon ha-Shikmoni, one of the disciples of R. Akiva, and he said]. Sifrei, in the passages to be cited below; Bavli Bava Batra 119a, where the saying on Numbers 9:8 [print: 8:9] is missing."
+  },
+  {
+   "marker": "^{445_7})",
+   "page": 445,
+   "text": "מגלגלין זכות על ידי זכאי וחובה על ידי חייב [merit is brought about through one who is worthy, and guilt through one who is guilty]. This principle is applied anonymously in Sifrei on Deuteronomy 22:8 (<a r=\"Sifrei Devarim 229:7\">§ 229</a>); in Bavli Shabbat 32a it is cited as תנא דבי ר' ישמעאל [a teaching of the school of R. Ishmael]. In <a r=\"Tractate Semachot 8:14\">Semachot, ch. 8</a>, the discussion of this principle is appended to Akiva's address about his son (see <a r=\"here:299_5\">p. 299, note 5</a>, above). It uses the sayings of Shimon of Shikmona, but without naming him. This appendix is not, however, a part of Akiva's address. Weiss, vol. II, p. 124 (where for שמות פ\"ח [Exodus, ch. 8] we must read שמחות פ\"ח [Semachot, ch. 8]), is therefore wrong to ascribe the principle to Akiva himself."
+  },
+  {
+   "marker": "^{446_1})",
+   "page": 446,
+   "text": "Sifrei on Numbers 15:33 (<a r=\"Sifrei Bamidbar 114:1\">§ 114</a>). Anonymously in Bavli Sanhedrin 8a; cf. Bavli Sanhedrin 78b."
+  },
+  {
+   "marker": "^{446_2})",
+   "page": 446,
+   "text": "Sifrei on Numbers 9:8 (<a r=\"Sifrei Bamidbar 68:1\">§ 68</a>). Together with the following saying, also anonymously in <a r=\"Tractate Semachot 8:14\">Semachot, ch. 8</a>."
+  },
+  {
+   "marker": "^{446_3})",
+   "page": 446,
+   "text": "Sifrei on Numbers 27:5 (<a r=\"Sifrei Bamidbar 133:4\">§ 133</a>). Anonymously in Bavli Sanhedrin 8a."
+  }
+ ],
+ "trans_notes": [],
+ "meta": {
+  "section": "48"
+ }
+}

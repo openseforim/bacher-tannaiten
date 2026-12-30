@@ -21,7 +21,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[1]
 JUDAICA = [ROOT.parent]
 SUP, NOTE = '<sup class="footnote-marker">', '<i class="footnote">'
-JOIN = {(13, 4), (99, 23)}               # (section, paragraph): the digital text begins a paragraph where only a page begins, inside a sentence
+JOIN = {(13, 4), (23, 24), (38, 3), (41, 3), (59, 49), (69, 3), (98, 11), (99, 23)}               # (section, paragraph): the digital text begins a paragraph where only a page begins, inside a sentence
 ED1 = [(19, 'chluß der Sage, ', 173, 174), (23, 'en.</i> Akiba ', 207, 297)]      # wrong page numbers of 1884 in the digital text: section, the words before, the number, the right one
 PAGE = re.compile(r"\[(?:II, )?S\. ([\dIVX]+)\]")
 

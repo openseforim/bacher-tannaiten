@@ -29,7 +29,7 @@ English translation beside the German text. Live: <https://openseforim.org/bache
 
 ## State
 
-Chapters I–XII of volume I (pp. 1–342) are translated and reviewed. Next: chapter XIII, the contemporaries and older disciples of Akiva (p. 342).
+Chapters I–XIII of volume I (pp. 1–449) and the prefaces of both volumes are translated and reviewed. Next: the two appendices of volume I, then volume II (Meir).
 
 ## Quality of the transcription
 

@@ -1,0 +1,676 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": 451,
+   "sec": 52,
+   "para": 1,
+   "text": "<b>Appendix</b>"
+  },
+  {
+   "type": "heading",
+   "page": 451,
+   "sec": 52,
+   "para": 2,
+   "text": "<b>I. The origin of the word haggadah (aggadah)^{451_1})</b>"
+  },
+  {
+   "type": "body",
+   "page": 451,
+   "sec": 52,
+   "para": 3,
+   "text": "There are few words whose etymology is so clear, and whose original meaning is nevertheless so shrouded in darkness, as the word הַגָּדָה (haggadah), which in an Aramaized form is also pronounced and written אגדה (aggadah)."
+  },
+  {
+   "type": "body",
+   "page": 451,
+   "sec": 52,
+   "para": 3,
+   "text": "In its widest sense this term denotes everything in rabbinic literature that is not halakhic. It is undoubtedly a noun of action, formed in the usual way from the verb הִגִּיד [<i>higgid</i>, \"to tell\"] (root נגד). But the way in which the actual meaning of the word has been determined on the basis of this etymology is inadequate."
+  },
+  {
+   "type": "body",
+   "page": 451,
+   "sec": 52,
+   "para": 3,
+   "text": "Various attempts have been made to derive the concept of haggadah (or aggadah) from the undoubted meaning of the verb הִגִּיד. They show a peculiar wavering, an unmistakable embarrassment. This cannot be explained merely by the fact that the concept of haggadah itself is indeed fluctuating and hard to determine, because the word is used sometimes in a narrower and sometimes in a wider sense."
+  },
+  {
+   "type": "body",
+   "page": 451,
+   "sec": 52,
+   "para": 3,
+   "text": "When [p. 452] we survey the definitions of haggadah that the most eminent authorities have given on etymological grounds, one thing must be noted above all. Most of them go back to the meaning \"to narrate,\" which the verb הגיד does have in biblical Hebrew, though only to a very limited extent. But they also bring in the more general meaning of \"saying,\" and even the special meaning of oral \"lecturing.\""
+  },
+  {
+   "type": "body",
+   "page": 452,
+   "sec": 52,
+   "para": 3,
+   "text": "A concise survey of these definitions, which does not by any means claim to be complete, will demonstrate <i>ad oculos</i> [before our eyes] the uncertainty that prevails on this point in spite of the apparent certainty."
+  },
+  {
+   "type": "body",
+   "page": 452,
+   "sec": 52,
+   "para": 4,
+   "text": "From the older literature I mention only J. Buxtorf's <i>Lexicon Chaldaicum, Talmudicum et Rabbinicum</i> (Basel 1639). He explains הגדה [haggadah] as follows (entry נגד, col. 1295): \"<i>Narratio, enarratio, historia jucunda et subtilis, discursus historicus aut theologicus de aliquo loco Scripturae jucundus, animum lectoris attrahens.</i> [Narration, exposition, a pleasant and subtle story, a pleasant historical or theological discourse on some passage of Scripture, which attracts the mind of the reader.]"
+  },
+  {
+   "type": "body",
+   "page": 452,
+   "sec": 52,
+   "para": 4,
+   "text": "<i>Et ita est ab Hebraico</i> הגיד <i>narravit, nunciavit</i> [And so it comes from the Hebrew הגיד, 'he narrated, he announced'], an 'entertaining speech' [<i>kurzweilige Rede</i>].\""
+  },
+  {
+   "type": "body",
+   "page": 452,
+   "sec": 52,
+   "para": 4,
+   "text": "The laconic brevity of the first work devoted to the scholarly treatment of the aggadah stands in very telling contrast to this wordy definition. In the <i>Gottesdienstliche Vorträge</i> (p. 42), Zunz divides midrash into \"halakhah (rule) and haggadah (what is said).\" In the chapter on haggadah (p. 58), the only allusion to the etymological origin of the word is the antithesis: \"The halakhah had to have been <i>heard</i> by the one who proclaims it; for the haggadah to be haggadah, it is enough that it is simply <i>said</i>\"^{452_1})."
+  },
+  {
+   "type": "body",
+   "page": 452,
+   "sec": 52,
+   "para": 4,
+   "text": "Steinschneider keeps this definition without further ado in his account of Jewish literature (<i>Jüdische Litteratur</i>, in Ersch and Gruber's <i>Encyclopädie</i>, 1850; English version: <i>Jewish Literature</i>, 1857)."
+  },
+  {
+   "type": "body",
+   "page": 452,
+   "sec": 52,
+   "para": 4,
+   "text": "The definition is given a disparaging turn by an anonymous author in the Hebrew journal <i>Zion</i> (edited by Creizenach and Jost), vol. II, [p. 453] p. 109. Referring, incidentally, to Zunz, he says: ושם אגדה מורה על כזבה ובדויה שהיא אגדת דברים לבד יוצאים מקרב איש ממושגי אדם ברעיוני המליצים ולא חלק להם בבינה [And the name aggadah denotes something false and invented, which is merely a telling of words that come from within a man, from human concepts in the thoughts of the poets, and they were given no share in understanding; cf. Job 39:17]."
+  },
+  {
+   "type": "body",
+   "page": 453,
+   "sec": 52,
+   "para": 4,
+   "text": "H. S. Hirschfeld, in the introductory paragraphs of his work <i>Der Geist der ersten Schriftauslegungen oder Die hagadische Exegese</i> (1847), characterizes the \"haggadah\" as \"the theoretical view, what is said and believed,\" as \"a truth that until now has only been put forward, but has not yet proved itself in life, or that does not seek any real practical application at all.\""
+  },
+  {
+   "type": "body",
+   "page": 453,
+   "sec": 52,
+   "para": 4,
+   "text": "Earlier, in his work on halakhic exegesis (1840), he had given the following definition of הגדה [haggadah] (p. 13, note 1): \"<i>dicta, sermones</i> [sayings, discourses], from נגד, to speak, narrate, think — opinion.\""
+  },
+  {
+   "type": "body",
+   "page": 453,
+   "sec": 52,
+   "para": 4,
+   "text": "In his article on אגדה [aggadah] (<i>Erekh Millin</i>, 1852, p. 6), S. L. Rapoport does not go into the etymology of the word. But at the head of the article he places four German expressions as its equivalent, and they reveal his view of the matter: \"tales [<i>Sagen</i>], narratives, legends, public lectures.\""
+  },
+  {
+   "type": "body",
+   "page": 453,
+   "sec": 52,
+   "para": 4,
+   "text": "Z. Frankel criticizes this fourfold rendering (<i>Monatsschrift für Geschichte und Wissenschaft des Judenthums</i>, vol. II, 1853, p. 388). In particular, he misses \"an essential component of the definition: the religious and moral explanation of Holy Scripture and its application to life.\""
+  },
+  {
+   "type": "body",
+   "page": 453,
+   "sec": 52,
+   "para": 4,
+   "text": "He then continues: \"Only in the course of time did the haggadah develop to its full extent. When it arose, it indisputably corresponded to the etymological concept of a 'tale' [<i>Sage</i>] and, in the indefinite sense, to 'saying' [<i>das Sagen</i>], and it presented itself merely as the simple expression of a thought grounded in religion and morality, etc.\""
+  },
+  {
+   "type": "body",
+   "page": 453,
+   "sec": 52,
+   "para": 4,
+   "text": "Graetz seems to take the word in the sense of \"lecture.\""
+  },
+  {
+   "type": "body",
+   "page": 453,
+   "sec": 52,
+   "para": 4,
+   "text": "He defines the aggadah as \"a peculiar, skillful manner of lecturing, rich in associations, full of subtle allusions and enigmatic hints\" (<i>Geschichte der Juden</i>, vol. III, 1st ed., p. 231; 3rd ed., p. 251)."
+  },
+  {
+   "type": "body",
+   "page": 453,
+   "sec": 52,
+   "para": 4,
+   "text": "J. Levy distinguishes אגדה [aggadah] from הגדה [haggadah] and assigns אגדה to the root אגד [\"to bind\"], an opinion that Buxtorf already mentions. He begins his entry on אגדה (<i>Neuhebräisches Wörterbuch</i>, vol. I, p. 19a) thus: \"Aggadah, [p. 454] properly narrative, tale, fable and the like\"; in the entry on הגדה (vol. I, p. 450a) he has: \"narrative, tale, biblical exegesis.\""
+  },
+  {
+   "type": "body",
+   "page": 454,
+   "sec": 52,
+   "para": 4,
+   "text": "Kohut has the same in his <i>Aruch</i> (vol. III, p. 178a): \"narrative, tale, biblical interpretation.\""
+  },
+  {
+   "type": "body",
+   "page": 454,
+   "sec": 52,
+   "para": 4,
+   "text": "Hamburger (<i>Real-Encyclopaedie</i>, part II, p. 19) gives the following definition: \"Its meaning, according to its root נגד, to say, narrate, state, explain, declare, communicate, instruct, lecture, is: narrative, tale, poetic invention, communication, explanation, instruction, lecture; a collective designation for the various branches of knowledge in the talmudic literature that are not concerned with the regulation of religious practice, halakhah.\""
+  },
+  {
+   "type": "body",
+   "page": 454,
+   "sec": 52,
+   "para": 4,
+   "text": "According to Güdemann (<i>Jubelschrift zum neunzigsten Geburtstage des Dr. L. Zunz</i>, p. 116), הגדה [haggadah] is \"the tale (what is not in writing), in contrast to כתב, writing.\""
+  },
+  {
+   "type": "body",
+   "page": 454,
+   "sec": 52,
+   "para": 4,
+   "text": "And to cite a Christian scholar as well: Schürer renders haggadah as \"legend\" (<i>Geschichte des jüdischen Volkes zur Zeit Jesu Christi</i>, vol. I, p. 86), and אגדות [<i>aggadot</i>, the plural] are \"legends\" (ibid., vol. II, p. 278)^{454_1})."
+  },
+  {
+   "type": "body",
+   "page": 454,
+   "sec": 52,
+   "para": 5,
+   "text": "This series of definitions could very easily be enlarged. Anyone who surveys it cannot fail to notice how uncertain the method is, and how the alleged basic meaning of the word הגדה contradicts the real content of what it denotes."
+  },
+  {
+   "type": "body",
+   "page": 454,
+   "sec": 52,
+   "para": 5,
+   "text": "One cannot help feeling that the concept of haggadah is in fact, as Frankel puts it (loc. cit.), \"more to be felt than explained.\""
+  },
+  {
+   "type": "body",
+   "page": 454,
+   "sec": 52,
+   "para": 5,
+   "text": "An unprejudiced observer will not be satisfied by any of the definitions cited."
+  },
+  {
+   "type": "body",
+   "page": 454,
+   "sec": 52,
+   "para": 5,
+   "text": "The explanation adopted by Zunz seems, relatively speaking, to have the most justification, since it comes closest to the usual sense of the verb הגיד, \"to state, to communicate something to someone orally.\""
+  },
+  {
+   "type": "body",
+   "page": 454,
+   "sec": 52,
+   "para": 5,
+   "text": "This explanation can also rely on [p. 455] no less an authority than Nahmanides. In his report on the disputation held in the year 1263 (ס׳ ויכוח הרמב״ן [<i>The Book of Nahmanides' Disputation</i>], ed. Steinschneider, p. 10), he renders הגדה as <i>razionamiento</i> [discourse] and remarks on it: רוצה לומר שאינן אלא דברים שאדם מגיד לחברו [that is to say, they are only things that a person tells another]."
+  },
+  {
+   "type": "body",
+   "page": 455,
+   "sec": 52,
+   "para": 5,
+   "text": "But it is obvious how inadequate a word that means communication, saying or what is said must be as a name for the aggadah, however much one might read into this colorless concept. The concept is so wide that nothing characteristic of the aggadah can be recognized in it."
+  },
+  {
+   "type": "body",
+   "page": 455,
+   "sec": 52,
+   "para": 5,
+   "text": "Others derive the word הגדה from the meaning \"to proclaim,\" as L. Löw does, for example (<i>Praktische Einleitung in die heilige Schrift</i>, 1855, p. 62). It would then have to be understood as a public lecture, a sermon. In favor of this derivation is the fact that the preaching of the prophets, especially their speeches of admonition and rebuke, was denoted by the verb הגיד (see, for example, Micah 3:8, Isaiah 58:1, Ezekiel 23:36)."
+  },
+  {
+   "type": "body",
+   "page": 455,
+   "sec": 52,
+   "para": 5,
+   "text": "But even in the Bible this use of the verb is only a limited one, and in later Hebrew it cannot be demonstrated at all. Moreover, the usual verb for lecturing and preaching was דרש, and not only aggadah but also halakhah was the subject of the public lecture."
+  },
+  {
+   "type": "body",
+   "page": 455,
+   "sec": 52,
+   "para": 5,
+   "text": "The explanation that corresponds least to the meaning of the verb הגיד and to the content of the aggadah is the one that understands the word הגדה as narrative, whether in Buxtorf's sense of \"entertaining speech\" or in the sense that has come into use since Rapoport: tale, legend, poetic invention."
+  },
+  {
+   "type": "body",
+   "page": 455,
+   "sec": 52,
+   "para": 5,
+   "text": "It is true that הִגִּיד also means \"to narrate,\" but only in the sense of an announcement or communication that relates to a particular event or to some fact until then unknown to the hearer (Aramaic חַוִּי). Narrating in the more general sense, the connected recounting of a series of real or invented events, is denoted by סִפֵּר [<i>sipper</i>], to which אשתעי corresponds in Aramaic."
+  },
+  {
+   "type": "body",
+   "page": 455,
+   "sec": 52,
+   "para": 5,
+   "text": "But let us suppose that הִגִּיד can also mean \"to narrate\" in the general sense. It does in fact alternate with סִפֵּר [p. 456] (cf. Genesis 37:5 and <a r=\"Genesis 37:9\">37:9</a>, Psalm 22:32 and Psalm 71:15, and in parallelism Psalm 19:2 and Psalm 40:6), and such a shift of meaning is easy to understand. Even so, this does not yet entitle us to assume that this very verb was used to form the name for what הגדה is supposed to mean according to the opinions cited. After all, in post-biblical Hebrew, to which the word belongs, neither the verb nor its derivative can be shown to have the meaning \"to narrate\" or \"narrative.\""
+  },
+  {
+   "type": "body",
+   "page": 456,
+   "sec": 52,
+   "para": 5,
+   "text": "But the weightiest point is this: if we assume this basic meaning of the word, it is downright impossible to derive from it the meaning that must be considered above all in determining the concept of the aggadah, namely the interpretation and application of Holy Scripture. There is nothing that could connect the supposed basic meaning of narrative, tale and the like with the principal content of the aggadah, the interpretation of Scripture."
+  },
+  {
+   "type": "body",
+   "page": 456,
+   "sec": 52,
+   "para": 5,
+   "text": "The aggadah, moreover, always consisted in the interpretation of Scripture, and even its narrative element, the further development of the narrative material of the Bible, rested on an exegetical basis. Why, then, should its name have been taken from this secondary element of all things, with complete disregard for the real content of the aggadah?"
+  },
+  {
+   "type": "body",
+   "page": 456,
+   "sec": 52,
+   "para": 5,
+   "text": "It is in reality a reversal of the facts to assume, as Güdemann has done in especially pointed form, that the aggadah arose from folk tales. On this view the midrash, the interpretation of Scripture, was added to them later (according to Güdemann, only by Akiva), in order to connect exegetically with the text of the Bible the independent content of the popular tales that were spun around the biblical narratives and their heroes."
+  },
+  {
+   "type": "body",
+   "page": 456,
+   "sec": 52,
+   "para": 5,
+   "text": "It would take us too far if I undertook to refute here in detail this assertion and the argument for it, which Güdemann admittedly carries through with ingenuity."
+  },
+  {
+   "type": "body",
+   "page": 456,
+   "sec": 52,
+   "para": 5,
+   "text": "The fundamental error on which his exposition rests will become apparent in any case, as soon as I have shown in what follows, I hope convincingly, that הגדה [haggadah] really does not [p. 457] mean tale, myth or legend."
+  },
+  {
+   "type": "body",
+   "page": 457,
+   "sec": 52,
+   "para": 5,
+   "text": "But I cannot leave unmentioned the one piece of \"documentary proof\" that Güdemann cites for his assumption that haggadah, as tale, forms the opposite of Scripture."
+  },
+  {
+   "type": "body",
+   "page": 457,
+   "sec": 52,
+   "para": 5,
+   "text": "He appeals to the instruction for the admonition that the priest is to address to the wife suspected of adultery. It occurs in Sifrei (<a r=\"Sifrei Bamidbar 12\">on Numbers 5:19, § 12</a>), in the Jerusalem Talmud (<a r=\"Jerusalem Talmud Sotah 1:4\">on Sotah 1:4, 16d</a>) and in the Babylonian Talmud (<a r=\"Sotah 7b\">Sotah 7b</a>)."
+  },
+  {
+   "type": "body",
+   "page": 457,
+   "sec": 52,
+   "para": 5,
+   "text": "In Sifrei this instruction reads: אומר לפניה דברי הגדה מעשים שאירעו בכתובים הראשונים כגון אשר חכמים יגידו ולא כחדו מאבותם [He says before her words of haggadah, events that happened in the first Scriptures, such as \"what wise men tell, and have not concealed, from their fathers\" (Job 15:18)]."
+  },
+  {
+   "type": "body",
+   "page": 457,
+   "sec": 52,
+   "para": 5,
+   "text": "The Babylonian Talmud has the same, except that instead of דברי הגדה מעשים it reads דברים של הגדה ומעשים [words of haggadah and events]. It also adds to the verse from Job (<a r=\"Job 15:18\">15:18</a>) its aggadic application to the penitent confessions of Reuben and Judah, the sons of Jacob."
+  },
+  {
+   "type": "body",
+   "page": 457,
+   "sec": 52,
+   "para": 5,
+   "text": "In the Jerusalem Talmud it says, with reference to the relevant words of the Mishnah: כגון מעשה ראובן בבלהה ומעשה יהודה בתמר אשר חכמים יגידו אלו ראובן ויהודה [such as the story of Reuben with Bilhah and the story of Judah with Tamar; \"what wise men tell\": these are Reuben and Judah]."
+  },
+  {
+   "type": "body",
+   "page": 457,
+   "sec": 52,
+   "para": 5,
+   "text": "The verse from Job is found in all three sources, and it is applied to the penitent confessions of the two sons of Jacob elsewhere too (<a r=\"Sifrei Devarim 348\">Sifrei on Deuteronomy 33:6, beginning of § 348</a>)^{457_1})."
+  },
+  {
+   "type": "body",
+   "page": 457,
+   "sec": 52,
+   "para": 5,
+   "text": "Sifrei on Numbers, § 12, must originally have contained this interpretation of the verse from Job as well. But on no account may we regard the words כגון אשר חכמים יגידו ... [such as \"what wise men tell\" ...] in the Babylonian Talmud as a later addition, as Güdemann would have it. They really form the core of the whole saying, and they are present in all three sources."
+  },
+  {
+   "type": "body",
+   "page": 457,
+   "sec": 52,
+   "para": 5,
+   "text": "Now דברי הגדה (or ד׳ של הגדה) can be derived from הגיד in the sense \"to state, to confess\" and connected with the יגידו [\"they tell\"] of the verse from Job, as has been generally assumed until now (following Rashi). Or it can be understood as words of haggadah (aggadah), as Wünsche, for example, takes it (<i>Der babylonische Talmud</i>, vol. II, p. 239). In either case the following phrase (מעשים [p. 458] שאירעו... [events that happened ...]) belongs to it as an explanation and states where the דברי הגדה are to be taken from: from the \"narratives of the first Scriptures\"^{458_1}), which contain examples of penitent confession."
+  },
+  {
+   "type": "body",
+   "page": 458,
+   "sec": 52,
+   "para": 5,
+   "text": "Then the verse from Job is given as an example (כגון [\"such as\"]), with its aggadic application."
+  },
+  {
+   "type": "body",
+   "page": 458,
+   "sec": 52,
+   "para": 5,
+   "text": "In the Jerusalem Talmud only the example has found a place, without the introductory words."
+  },
+  {
+   "type": "body",
+   "page": 458,
+   "sec": 52,
+   "para": 5,
+   "text": "How forced Güdemann's view of our baraita appears beside this one! As has been shown, he uncritically turns a whole phrase into a later addition, and at the same time he holds on to the ו [\"and\"] before מעשים as essential^{458_2}). He does so only in order to be able to maintain the contrast between the כתובים [\"Scriptures\"], as the written (biblical) source of the priest's admonition, and the הגדה, as its oral source, that is, the \"tale, folk tale.\""
+  },
+  {
+   "type": "body",
+   "page": 458,
+   "sec": 52,
+   "para": 5,
+   "text": "But why, on this view, are no examples given for this part of the admonition too, which is meant to move the woman to confess?"
+  },
+  {
+   "type": "body",
+   "page": 458,
+   "sec": 52,
+   "para": 5,
+   "text": "Such examples would certainly have been of very special interest to us. Their absence is enough by itself, even without the other arguments, to make Güdemann's view appear untenable."
+  },
+  {
+   "type": "body",
+   "page": 458,
+   "sec": 52,
+   "para": 6,
+   "text": "For a time I believed that I could find a plausible explanation of the word haggadah in a special meaning that has not been mentioned so far. As is well known, הגדה [haggadah] also denotes the glorification of the exodus from Egypt that forms an essential part of the ritual of Passover evening and consists of the aggadic explanation of several biblical verses."
+  },
+  {
+   "type": "body",
+   "page": 458,
+   "sec": 52,
+   "para": 6,
+   "text": "The reason for this designation is not far to seek. One of the commandments that make it a duty to tell the rising generations about the exodus begins [p. 459] with the words והגדת לבנך [and you shall tell (<i>ve-higgadta</i>) your son] (Exodus 13:8)."
+  },
+  {
+   "type": "body",
+   "page": 459,
+   "sec": 52,
+   "para": 6,
+   "text": "The fulfillment of this commandment as part of the Passover ritual was therefore called הגדה [\"telling\"]^{459_1})."
+  },
+  {
+   "type": "body",
+   "page": 459,
+   "sec": 52,
+   "para": 6,
+   "text": "This expression, which named a special part of non-halakhic midrash, or of the aggadic interpretation of Scripture, would then have been transferred to the whole genre, to all midrash that does not belong to the domain of halakhah. There would be nothing unnatural in this, and similar transfers from the particular to the general could be cited from the history of terminologies."
+  },
+  {
+   "type": "body",
+   "page": 459,
+   "sec": 52,
+   "para": 6,
+   "text": "But I soon gave up this hypothesis, which had seemed plausible enough to me for a while. I recognized that the age of the expression הגדה for the liturgy of Passover evening is not sufficiently attested for it to explain the more general expression, which is in any case old and goes back to the time before the destruction of the Temple."
+  },
+  {
+   "type": "body",
+   "page": 459,
+   "sec": 52,
+   "para": 6,
+   "text": "The expression does not occur in the Mishnah. Where the Mishnah speaks of what was later called the Passover Haggadah (Pesachim <a r=\"Mishnah Pesachim 10:4\">10:4</a> [print: 10:5]), it uses only the verb דרש [\"to expound\"]: ודורש מארמי אובד אבי עד שיגמור כל הפרשה כולה [and he expounds from \"A wandering Aramean was my father\" (Deuteronomy 26:5) until he finishes the whole passage]. Neither the Mishnah nor the Tosefta, nor even the Jerusalem Talmud, has a collective name for the liturgy of Passover evening."
+  },
+  {
+   "type": "body",
+   "page": 459,
+   "sec": 52,
+   "para": 6,
+   "text": "Only in the Babylonian Talmud, in sayings of Babylonian Amoraim, do we find the word הגדה [haggadah] and its Aramaic equivalent אגדתא [<i>aggadta</i>] in the sense that later became general, that of the Passover Haggadah^{459_2})."
+  },
+  {
+   "type": "body",
+   "page": 459,
+   "sec": 52,
+   "para": 6,
+   "text": "Yet the word did not denote the whole [p. 460] liturgy, for the part of it that consists of songs of praise (the Hallel psalms) had a name of its own: הלילא [\"the Hallel\"]^{460_1})."
+  },
+  {
+   "type": "body",
+   "page": 460,
+   "sec": 52,
+   "para": 6,
+   "text": "Nor is it said anywhere that the liturgy of Passover evening is called הגדה because of the commandment והגדת [\"and you shall tell\"]. It is therefore probable that this name goes back to the more general meaning of the word. The aggadah that was recited on Passover evening to glorify the liberation from Egypt (and it is real aggadah, in the most undisputed application of the word) was simply called by its real name, and people spoke of the haggadah of the festival evening^{460_2})."
+  },
+  {
+   "type": "body",
+   "page": 460,
+   "sec": 52,
+   "para": 7,
+   "text": "After this digression, let us now return to the subject of our investigation."
+  },
+  {
+   "type": "body",
+   "page": 460,
+   "sec": 52,
+   "para": 7,
+   "text": "What does the expression haggadah (aggadah) originally mean, and where does it come from?"
+  },
+  {
+   "type": "body",
+   "page": 460,
+   "sec": 52,
+   "para": 7,
+   "text": "What must be especially striking in the previous explanations, and what has produced their peculiarly wavering, uncertain character, is the fact that none of them has a basis in the history of the language."
+  },
+  {
+   "type": "body",
+   "page": 460,
+   "sec": 52,
+   "para": 7,
+   "text": "At the stage in the development of Hebrew in which the word הגדה arose, the verb to which it belongs, הגיד [<i>higgid</i>], is not found in any of the meanings supposed for the noun."
+  },
+  {
+   "type": "body",
+   "page": 460,
+   "sec": 52,
+   "para": 7,
+   "text": "For \"to say, to communicate,\" New Hebrew [the Hebrew of rabbinic literature] uses the verb אמר, and also נם; for \"to narrate,\" [p. 461] סוח or סִפֵּר; for \"to lecture,\" דרש. But the verb הגיד, as far as I know, does not occur in any of these meanings^{461_1})."
+  },
+  {
+   "type": "body",
+   "page": 461,
+   "sec": 52,
+   "para": 7,
+   "text": "Nevertheless, this verb is not foreign to the New Hebrew of the period in which the expression that concerns us must have arisen."
+  },
+  {
+   "type": "body",
+   "page": 461,
+   "sec": 52,
+   "para": 7,
+   "text": "We find it in a quite special meaning, as a term of the schools used by the Palestinian interpreters of Scripture. Remarkably, the many scholars who have explained the word haggadah have so far completely disregarded this very meaning, and yet it is excellently suited to explain it^{461_2})."
+  },
+  {
+   "type": "body",
+   "page": 461,
+   "sec": 52,
+   "para": 7,
+   "text": "We find it in the very place where we have the right and the duty to look first of all for any word family to which our expression belongs: in the monuments of the oldest Palestinian interpretation of Scripture, which have fortunately been preserved for us, the works of <i>tannaitic midrash</i>."
+  },
+  {
+   "type": "body",
+   "page": 461,
+   "sec": 52,
+   "para": 7,
+   "text": "The final redaction of these works falls at the beginning of the amoraic period (first half of the 3rd century), but it is recognized that they contain numerous components that go back to the earliest tannaitic period. This is especially true of the midrashic compilations that came out of the <i>school of Ishmael</i>."
+  },
+  {
+   "type": "body",
+   "page": 461,
+   "sec": 52,
+   "para": 7,
+   "text": "Now in the midrash of the school of Ishmael we do not meet the verb only in isolated cases. It has been coined into a term that is used constantly and in a definite sense."
+  },
+  {
+   "type": "body",
+   "page": 461,
+   "sec": 52,
+   "para": 7,
+   "text": "This is the term מגיד [<i>maggid</i>, \"it indicates\"]. It very often introduces the sense that results exegetically from the text of the Bible, and links the explanation or inference to the text."
+  },
+  {
+   "type": "body",
+   "page": 461,
+   "sec": 52,
+   "para": 7,
+   "text": "Thus we read at the very beginning of the [p. 462] <i>Mekhilta</i>^{462_1}) (on Exodus 12:1, <a r=\"Mekhilta DeRabbi Yishmael, Tractate Pischa 1:3\">1a</a>): אל משה ואל אהרן שומע אני כל הקודם במקרא הוא קודם במעשה כשהוא אומר הוא אהרן ומשה מגיד ששניהם שקולין זה כזה [\"To Moses and to Aaron\": I might understand that whoever comes first in Scripture comes first in fact. When it says \"That is Aaron and Moses,\" it indicates that the two are equal to each other]. That is, by naming Aaron before Moses in another passage (Exodus 6:26), Scripture indicates, it teaches, that both are equal in rank."
+  },
+  {
+   "type": "body",
+   "page": 462,
+   "sec": 52,
+   "para": 7,
+   "text": "Three more examples follow, formulated in exactly the same way, in which Scripture indicates equality of rank by reversing the usual order."
+  },
+  {
+   "type": "body",
+   "page": 462,
+   "sec": 52,
+   "para": 7,
+   "text": "Here we see quite clearly how מגיד introduces the teaching that the biblical text intends, a teaching that is not directly apparent from the text but can be inferred from what the text says (אומר)."
+  },
+  {
+   "type": "body",
+   "page": 462,
+   "sec": 52,
+   "para": 7,
+   "text": "The subject of מגיד must be understood to be Scripture, the biblical text, as is stated explicitly in several examples. On Exodus 12:41 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Pischa 14:18\">16a</a>): מגיד הכתוב שמכיון שהגיע הזמן לא עכבן המקום כהרף עין [Scripture indicates that once the time had come, God did not hold them back even for the blink of an eye]. (That is, with the word מקץ [\"at the end of\"] Scripture indicates that as soon as the predetermined end of the Egyptian bondage had come, God did not hold the Israelites back a moment longer.)"
+  },
+  {
+   "type": "body",
+   "page": 462,
+   "sec": 52,
+   "para": 7,
+   "text": "On Exodus 13:22 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Vayehi Beshalach 1:28\">25b, 1</a>): מגיד הכתוב שעדיין עמוד הענן קיים היה עמוד האש צומח [Scripture indicates that while the pillar of cloud was still there, the pillar of fire was already springing up]^{462_2}). But usually הכתוב [\"Scripture\"] is omitted, and the thesis that results from the words of Scripture is introduced simply with מגיד ש [it indicates that]."
+  },
+  {
+   "type": "body",
+   "page": 462,
+   "sec": 52,
+   "para": 7,
+   "text": "For example, on Exodus 12:31 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Pischa 13:14\">13b, bottom</a>): ויקרא למשה ולאהרן מגיד שהיה פרעה מחזר ושואל בכל ארץ מצרים היכן משה שרוי היכן א׳ שרוי [\"And he called Moses and Aaron\": it indicates that Pharaoh was going around the whole land of Egypt and asking: Where is Moses staying? Where is Aaron staying?]; on <a r=\"Exodus 20:16\">Exodus 20:19</a> (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Bachodesh 9:11\">71b, bottom</a>): מגיד שלא היה בהם כח לקבל יותר מעשרת הדברות שנאמר אם יוספים אנחנו... [it indicates that they did not have the strength to receive more than the Ten Commandments, as it is said: \"If we ... any longer ...\" (Deuteronomy 5:22)]; on Exodus 31:17 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Shabbata 1:30\">104b</a>): אות היא לעולם מגיד שאין [p. 463] שבת בטלה מישראל [\"It is a sign forever\": it indicates that the Sabbath does not cease from Israel]^{463_1})."
+  },
+  {
+   "type": "body",
+   "page": 463,
+   "sec": 52,
+   "para": 7,
+   "text": "From these examples, as from the others, one can easily be convinced that the expression מגיד links to the biblical text precisely those interpretations of Scripture that are called haggadah (aggadah) in the eminent sense: the expansion and development of the biblical content, but on the basis of some peculiarity of the biblical text."
+  },
+  {
+   "type": "body",
+   "page": 463,
+   "sec": 52,
+   "para": 7,
+   "text": "The biblical text itself (הכתוב) indicates this new thought, which the interpreter of Scripture has drawn from it; the biblical text itself teaches it. And this <i>indicating</i>, this <i>teaching</i>, is precisely הַגָּדָה [haggadah]."
+  },
+  {
+   "type": "body",
+   "page": 463,
+   "sec": 52,
+   "para": 7,
+   "text": "The origin of the word would thus be demonstrated from the world of ideas of those who created it, in the simplest way, and in a way that, once recognized, cannot be given up again."
+  },
+  {
+   "type": "body",
+   "page": 463,
+   "sec": 52,
+   "para": 7,
+   "text": "Probably long before the destruction of Jerusalem, the ancient interpreters of Scripture in the Palestinian schools investigated exegetically (דרש) what the sacred text says, indicates and teaches beyond what follows of itself from its wording. The result of their investigation, of their interpretation of Scripture, they simply called הַגָּדָה [haggadah], \"indicating, teaching,\" where the subject of the verb must be understood to be Scripture itself^{463_2})."
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{451_1})",
+   "page": 451,
+   "text": "This essay appeared in English (1891) in vol. IV of the <i>Jewish Quarterly Review</i> (pp. 406–429). Part of its content has also been incorporated into the relevant entries of my work <i>Die älteste Terminologie der jüdischen Schriftauslegung</i> (1899). Here it has been supplemented and corrected in several places."
+  },
+  {
+   "marker": "^{452_1})",
+   "page": 452,
+   "text": "See also <i>Gottesdienstliche Vorträge</i>, pp. 333 f."
+  },
+  {
+   "marker": "^{454_1})",
+   "page": 454,
+   "text": "In the 3rd edition of his work, Schürer accepted my explanation. See also <i>Die älteste Terminologie</i>, p. 33, note 1. — I refer also to Freudenthal, <i>Die Flavius Josephus beigelegte Schrift</i> etc., p. 7, note 2: \"τὰ λεγόμενα (Philo II, 81, 14), originally what is said, אגדה [aggadah] among the Palestinians.\""
+  },
+  {
+   "marker": "^{457_1})",
+   "page": 457,
+   "text": "In the <i>Targum</i> on Job 15:18 too, the תרגום אחר [another Targum], which however must be regarded as the original text of the Targum (see <i>Revue des Études Juives</i>, vol. XXI, p. 122), translates חכמים יגידו [wise men tell] as שבטוי דיעקב חכימיא יתובון [the tribes of Jacob, the wise men, repent]. This undoubtedly refers to the sons of Jacob, who are called שבטים [\"tribes\"] in the aggadah."
+  },
+  {
+   "marker": "^{458_1})",
+   "page": 458,
+   "text": "By analogy with נביאים ראשונים [Former Prophets], כתובים הראשונים [the first Scriptures, the first Ketuvim] could also be understood as a designation of the book of Job, which takes the first place in the traditional order of the כתובים (Ketuvim); cf. Blau, <i>Zur Einleitung in die heilige Schrift</i>, p. 27."
+  },
+  {
+   "marker": "^{458_2})",
+   "page": 458,
+   "text": "R. Tobiah ben Eliezer's <i>Lekaḥ Tov</i> on Numbers, <a r=\"Midrash Lekach Tov, Numbers 5:19:1\">§ 19</a>, has taken over the passage from Sifrei, and likewise without the ו mentioned above, but instead of מעשים שאירעו [events that happened] it has מעשה שאירע [an event that happened]."
+  },
+  {
+   "marker": "^{459_1})",
+   "page": 459,
+   "text": "But perhaps הגדתי [<i>higgadti</i>, \"I tell\"] in Deuteronomy 26:3 also influenced this designation, since the interpretation of the verses Deuteronomy 26:5–8 forms a main part of the Passover Haggadah and, according to Mishnah Pesachim 10:4, its core. Exodus 13:8 is also cited by Gamaliel in Mishnah Pesachim 10:5, but only to interpret the expression לי [\"for me\"]. See also Maimonides' ס׳ המצות [<i>Sefer ha-Mitzvot</i>, \"Book of the Commandments\"] (ed. Bloch, p. 132), commandment 157, and the passage cited there from the <i>Mekhilta</i> of R. Shimon."
+  },
+  {
+   "marker": "^{459_2})",
+   "page": 459,
+   "text": "Bavli Pesachim 115b: לפני מי שאומר הגדה [before the one who recites the haggadah], in the dispute between רב שימי בר אשי [Rav Shimi bar Ashi] and רב הונא [Rav Huna]; <a r=\"Pesachim 116b\">116b</a> [print: 116a]: אמר רב אחא בר יעקב סומא פטור מלומר הגדה [Rav Aḥa bar Jacob said: A blind man is exempt from reciting the haggadah]. In the same place it is told of the two blind Amoraim of Babylonia, Joseph and Sheshet, that they themselves recited the אגדתא on Passover evening."
+  },
+  {
+   "marker": "^{460_1})",
+   "page": 460,
+   "text": "Bavli Pesachim 115b (in an amoraic statement): כיון דבעי למיכר אגדתא והלילא [since he has to recite the aggadah and the Hallel]."
+  },
+  {
+   "marker": "^{460_2})",
+   "page": 460,
+   "text": "Perhaps this part of the liturgy of Passover evening was expressly called הגדה because the scholars also discussed the halakhah of the festival. Thus Eliezer ben Hyrcanus says (<i>Mekhilta</i> on Exodus 13:14, ed. Friedmann, <a r=\"Mekhilta DeRabbi Yishmael, Tractate Pischa 18:25\">23a</a>): מנין אתה אומר שאם היתה חבורה של חכמים או של תלמידים שצריכים לעסוק <i>בהילכות פסח</i> עד חצות.. [How do you know that if there was a company of sages or of disciples, they must occupy themselves with the <i>laws of Passover</i> until midnight? ...]. With this belongs the story in the Tosefta (<a r=\"Tosefta Pesachim (Lieberman) 10:12\">Pesachim 10:13</a>) about Gamaliel II and the scholars: שהיו... עסוקין בהלכות פסח כל אותו הלילה [who were ... occupied with the laws of Passover that whole night]. In the counterpart to this story that we read in our Passover Haggadah (מעשה בר׳ אליעזר.. [a story about R. Eliezer ...]), the scholars (Gamaliel II is missing from the list) also sit in eager discussion the whole night through. But the subject of the discussion is not halakhah but aggadah: היו מספרים ביציאת מצרים [they were telling of the exodus from Egypt]. (Note: מספרים [from the verb סִפֵּר], not מגידים [from the verb הִגִּיד], which confirms the remark above about the difference between the two verbs.)"
+  },
+  {
+   "marker": "^{461_1})",
+   "page": 461,
+   "text": "Levy does not have the verb at all, and neither does Kohut. Both give only the Aramaic verb נגד [\"to draw, to pull\"]."
+  },
+  {
+   "marker": "^{461_2})",
+   "page": 461,
+   "text": "The only one who has connected the word הגדה [haggadah] with the term of tannaitic exegesis to be discussed in what follows is Simon Ungar, at present rabbi in Eszék [Osijek], in his (Hungarian) dissertation on the exegesis of Genesis Rabbah (Budapest 1890). He does not work out the idea sharply enough, but he has the merit of having found the right track in explaining our word."
+  },
+  {
+   "marker": "^{462_1})",
+   "page": 462,
+   "text": "In what follows the <i>Mekhilta</i> will be cited by the verse of Exodus and the page number of Friedmann's edition.{tn:a} The examples in the following notes have been completed from the additions given by A. Marx in the <i>Orientalistische Litteratur-Zeitung</i>, vol. 3 (1900), p. 262."
+  },
+  {
+   "marker": "^{462_2})",
+   "page": 462,
+   "text": "Further examples in which aggadic exegesis in the <i>Mekhilta</i> is introduced with מגיד הכתוב ש.. [Scripture indicates that ...]: on 14:4 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Vayehi Beshalach 2:9\">26a, 33</a>); 14:5 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Vayehi Beshalach 2:16\">26b, 22</a>); 14:8 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Vayehi Beshalach 2:34\">27b, 11</a>); 14:19 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Vayehi Beshalach 5:4\">30a, bottom</a>); 14:20 (30b, 11); 15:1 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Shirah 1:3\">34a, 19</a>); 15:21 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Shirah 10:17\">44a, bottom</a>); 15:27 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Vayassa 2:1\">46b, 7</a>); 20:16 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Bachodesh 8:16\">70b, 13, 18, 24, 28</a>); 20:21 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Bachodesh 9:16\">72a, 23</a>)."
+  },
+  {
+   "marker": "^{463_1})",
+   "page": 463,
+   "text": "Other examples from the <i>Mekhilta</i> in which aggadic matter is introduced with מגיד ש [it indicates that]: 12:17 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Pischa 9:14\">10a, 20</a>); 12:2 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Pischa 2:6\">2b, 30</a>); 12:33 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Pischa 13:26\">14a, 18</a>); 12:34 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Pischa 13:28\">14a, 24</a>); 12:39 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Pischa 14:11\">15a, 15</a>); 12:41 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Pischa 14:18\">16a, 5</a>); 12:42 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Pischa 14:26\">16b, 11</a>); 13:3 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Pischa 16:31\">19b, 22</a>); 13:4 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Pischa 16:41\">20a, 10</a>); 14:9 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Vayehi Beshalach 3:1\">27b, 20</a>); 14:10 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Vayehi Beshalach 3:6\">28a, 8</a>); 15:1 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Shirah 2:20\">36a, bottom</a>); 15:3 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Shirah 4:1\">37b, 13</a>); 15:7 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Shirah 6:2\">39a, 20</a>); 15:12 (42a, 19); 16:1 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Vayassa 2:3\">46b, 14</a>); 17:12 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Amalek 1:32\">54b, 5</a>); 17:14 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Amalek 2:4\">55a, 8</a>); 18:1 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Amalek 3:14\">57b, 14</a>); 19:1 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Bachodesh 1:1\">61a, 9</a>); 19:2 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Bachodesh 1:23\">62a, 23</a>); 19:3 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Bachodesh 2:1\">62a, bottom</a>); 19:7 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Bachodesh 2:17\">63a, 17</a>); 19:18 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Bachodesh 4:1\">65a, 13</a>); 20:11 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Bachodesh 7:17\">69b, 19</a>); 20:18 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Bachodesh 9:4\">71b, 7</a>, <a r=\"Mekhilta DeRabbi Yishmael, Tractate Bachodesh 9:9\">23</a>); 20:20 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Bachodesh 9:14\">72a, 16, 18</a>); 21:18 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Nezikin 6:10\">82b, 23</a>); 31:17 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Shabbata 1:30\">104b, 5</a>, <a r=\"Mekhilta DeRabbi Yishmael, Tractate Shabbata 1:31\">9</a>). — מגיד without ש: 12:22 (<a r=\"Mekhilta DeRabbi Yishmael, Tractate Pischa 11:15\">11b, 26</a>)."
+  },
+  {
+   "marker": "^{463_2})",
+   "page": 463,
+   "text": "This personification of Holy Scripture belongs to the usage of ancient midrash, as a great many fixed or isolated expressions show. See <i>Die älteste Terminologie</i>, pp. 90 ff., and the additions to it by Marx, loc. cit., col. 297. It should be noted that in all these phrases הכתוב can denote both the verse in question, the individual biblical passage, and Holy Scripture as a whole. The same is true of the word מקרא [\"Scripture\"], which has the same two meanings."
+  }
+ ],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "Bacher adds the number of the line to many of these page numbers: \"10a, 20\" is leaf 10a, line 20."
+  }
+ ],
+ "meta": {
+  "section": "52"
+ }
+}

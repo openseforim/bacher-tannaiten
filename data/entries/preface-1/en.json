@@ -1,0 +1,245 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": "V",
+   "sec": 1,
+   "para": 1,
+   "text": "<b>Preface</b>"
+  },
+  {
+   "type": "body",
+   "page": "V",
+   "sec": 1,
+   "para": 2,
+   "text": "The present work aims to present the aggadah of the individual Tannaim{tn:a} in chronological order. It is by no means meant to be an exhaustive account of all tannaitic aggadah."
+  },
+  {
+   "type": "body",
+   "page": "V",
+   "sec": 1,
+   "para": 2,
+   "text": "The talmudic and midrashic literature also preserves aggadic traditions from the tannaitic period without naming their authors. These are just as numerous, and no less important, than the traditions that have come down to us with the author's name; but only those with a name form the basis of this account."
+  },
+  {
+   "type": "body",
+   "page": "V",
+   "sec": 1,
+   "para": 2,
+   "text": "The task that I have tried to carry out here is above all one of literary history. Aggadic literature consists entirely of collections of individual sayings by the most diverse authors, and I have sought to establish the share of each Tanna in it."
+  },
+  {
+   "type": "body",
+   "page": "V",
+   "sec": 1,
+   "para": 2,
+   "text": "Aggadah is first and foremost the interpretation and application of Scripture. In this respect the chapters that follow are so many chapters from the history of ancient Jewish exegesis and homiletics. But aggadah also deals with the most varied questions of religious belief and knowledge, and in this respect my work may also be regarded as a contribution to the history of religious views within Judaism."
+  },
+  {
+   "type": "body",
+   "page": "V",
+   "sec": 1,
+   "para": 2,
+   "text": "I have tried to arrange the surviving aggadic sayings of each author as clearly as possible. Where the abundance of the material required it, I have grouped the sayings under various headings. These depend on the nature of the material to be sorted, and so they are not always the same for each Tanna."
+  },
+  {
+   "type": "body",
+   "page": "V",
+   "sec": 1,
+   "para": 2,
+   "text": "I believed that I should pay special attention to the variants offered by the different sources in which the same saying is found. [p. VI] For passages of the Babylonian Talmud in particular, I have used Rabbinowicz's important collection of variants (<i>Dikdukei Soferim</i>)."
+  },
+  {
+   "type": "body",
+   "page": "VI",
+   "sec": 1,
+   "para": 2,
+   "text": "Especially important for the purpose of this work are the fluctuations in the tradition, and the variants in the sources, that concern the authorship of the individual sayings. I have always pointed these out, unless they escaped me, and where possible I have tried to establish from the differing statements who the true author of the saying was."
+  },
+  {
+   "type": "body",
+   "page": "VI",
+   "sec": 1,
+   "para": 2,
+   "text": "I have also always drawn attention to the names of the tradents, those who handed down the statement of the earlier author, wherever the sources give them."
+  },
+  {
+   "type": "body",
+   "page": "VI",
+   "sec": 1,
+   "para": 2,
+   "text": "As for the credibility of the sources on the authorship of the individual aggadic sayings, I accept as correct the view of Zunz (<i>Gottesdienstliche Vorträge</i>, p. 305) that in general we should not doubt it."
+  },
+  {
+   "type": "body",
+   "page": "VI",
+   "sec": 1,
+   "para": 2,
+   "text": "Particularly noteworthy in this respect are the cases in which the Babylonian and the Palestinian sources, which are independent of each other as literature, agree in their statements."
+  },
+  {
+   "type": "body",
+   "page": "VI",
+   "sec": 1,
+   "para": 2,
+   "text": "For a long time, however, these sayings were transmitted only orally. It is therefore natural that for many of them the statements about the author came to vary or even to be incorrect, and this must be taken into account when we ask about the authenticity of an individual saying."
+  },
+  {
+   "type": "body",
+   "page": "VI",
+   "sec": 1,
+   "para": 2,
+   "text": "One argument for the general credibility of the attributions, where a saying is not anonymous, should not be underestimated: the enormous number of the anonymous sayings themselves."
+  },
+  {
+   "type": "body",
+   "page": "VI",
+   "sec": 1,
+   "para": 2,
+   "text": "Where the tradition of the schools had lost the knowledge of an author, it leaves the sayings that were orphaned in this way without a name. It can therefore claim all the more credence for the authorship of those sayings whose author it does name."
+  },
+  {
+   "type": "body",
+   "page": "VI",
+   "sec": 1,
+   "para": 2,
+   "text": "It is different with those products of the later aggadah, especially the mystical aggadah, that are either entirely pseudepigraphic, such as the Alphabet of R. Akiva, or contain, beside genuine sayings of older authors, individual sayings whose authors' names are invented. As a rule these are the names of ancient and famous teachers."
+  },
+  {
+   "type": "body",
+   "page": "VI",
+   "sec": 1,
+   "para": 2,
+   "text": "For the sake of completeness, I have also referred, under the individual Tannaim, to the pseudepigraphic [p. VII] sayings. Their connection with the name of the author in question was not always arbitrary; sometimes a certain system can be recognized in it."
+  },
+  {
+   "type": "body",
+   "page": "VII",
+   "sec": 1,
+   "para": 2,
+   "text": "There is all the less need to list and discuss my sources here, because the history of the Tannaim and their work in particular has been presented comprehensively, and in many respects exhaustively, in well-known works: Frankel (דרכי המשנה [<i>Darkhei ha-Mishnah</i>], 1859), Weiss (<i>Zur Geschichte der jüdischen Tradition</i>, דור דור ודורשיו [<i>Dor Dor ve-Dorshav</i>], parts I and II, 1871 and 1876), Brüll (מבוא המשנה [<i>Mevo ha-Mishnah</i>], 1876), Graetz (<i>Geschichte der Juden</i>, vol. IV, 2nd ed., 1866) and Derenbourg (<i>Essai sur l'histoire et la géographie de la Palestine</i>, part I, 1867)."
+  },
+  {
+   "type": "body",
+   "page": "VII",
+   "sec": 1,
+   "para": 2,
+   "text": "When I quote from these works, I have for the sake of brevity given only the author's name before the page number."
+  },
+  {
+   "type": "body",
+   "page": "VII",
+   "sec": 1,
+   "para": 2,
+   "text": "In quoting from Talmud and midrash I have kept to the generally accepted practice; for the Tosefta I have used Zuckermandel's edition."
+  },
+  {
+   "type": "body",
+   "page": "VII",
+   "sec": 1,
+   "para": 3,
+   "text": "*"
+  },
+  {
+   "type": "body",
+   "page": "VII",
+   "sec": 1,
+   "para": 4,
+   "text": "With these preliminary remarks I introduced the first edition of the first volume of my work on the aggadah of the Tannaim, which appeared in 1884. I believe that I need not add any further remarks to them."
+  },
+  {
+   "type": "body",
+   "page": "VII",
+   "sec": 1,
+   "para": 4,
+   "text": "I have spoken in more detail about the aims and guiding principles of my work in the introduction to <i>Die Agada der babylonischen Amoräer</i> (1878), and in the introductions to vols. I and III of <i>Die Agada der palästinensischen Amoräer</i> (1892, 1899)."
+  },
+  {
+   "type": "body",
+   "page": "VII",
+   "sec": 1,
+   "para": 4,
+   "text": "I have added two essays to the present volume as an appendix. One, on the origin of the word <i>aggadah</i> (<i>haggadah</i>), appeared in English in 1891; the other, on aggadah as a branch of the ancient Jewish study of tradition, appeared in French in 1899. Their content has been expanded and here and there corrected."
+  },
+  {
+   "type": "body",
+   "page": "VII",
+   "sec": 1,
+   "para": 4,
+   "text": "Both can shed some light on what we might call the prehistoric foundation of aggadic literature."
+  },
+  {
+   "type": "body",
+   "page": "VII",
+   "sec": 1,
+   "para": 4,
+   "text": "I have carefully revised the [p. VIII] work itself. Where necessary I have corrected and supplemented the details that it offers, but I have also enriched it with a great number of new details."
+  },
+  {
+   "type": "body",
+   "page": "VIII",
+   "sec": 1,
+   "para": 4,
+   "text": "In the notes I have added many references to the second volume and to <i>Die Agada der palästinensischen Amoräer</i>."
+  },
+  {
+   "type": "body",
+   "page": "VIII",
+   "sec": 1,
+   "para": 4,
+   "text": "I believed that I should change nothing in the structure of the work as a whole."
+  },
+  {
+   "type": "body",
+   "page": "VIII",
+   "sec": 1,
+   "para": 4,
+   "text": "The type of the new edition is set more closely. As a result, although the content has increased considerably, the volume, apart from the appendix, is outwardly no larger than the first edition."
+  },
+  {
+   "type": "body",
+   "page": "VIII",
+   "sec": 1,
+   "para": 4,
+   "text": "The page numbers of the first edition are given in the present volume on the inner margin of the pages."
+  },
+  {
+   "type": "body",
+   "page": "VIII",
+   "sec": 1,
+   "para": 5,
+   "text": "The first edition was \"dedicated to Dr. Zunz, the grand master of Jewish scholarship, on his 90th birthday.\""
+  },
+  {
+   "type": "body",
+   "page": "VIII",
+   "sec": 1,
+   "para": 5,
+   "text": "I dedicate this new edition to his memory, which is blessed by all who have the flourishing and the honor of our scholarship at heart."
+  },
+  {
+   "type": "body",
+   "page": "VIII",
+   "sec": 1,
+   "para": 6,
+   "text": "Budapest, June 1903."
+  },
+  {
+   "type": "body",
+   "page": "VIII",
+   "sec": 1,
+   "para": 7,
+   "text": "W. Bacher"
+  }
+ ],
+ "notes": [],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "The Tannaim are the sages of the first two centuries CE, whose teachings are collected above all in the Mishnah. <i>Aggadah</i> is the nonlegal part of rabbinic teaching, as distinct from <i>halakhah</i>, the law."
+  }
+ ],
+ "meta": {
+  "section": "1"
+ }
+}

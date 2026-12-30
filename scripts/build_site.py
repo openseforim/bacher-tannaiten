@@ -22,6 +22,19 @@ ITKIN = ('Igor Mendel Itkin (ed.), <i>Wilhelm Bacher – digital transcriptions<
          '<a href="https://github.com/mitkin89/bacher-works">github.com/mitkin89/bacher-works</a>, CC BY 4.0')
 
 
+class Roman(int):
+    """A page of a preface: V. As a number it is smaller than every page with a scan."""
+    def __new__(cls, name: str):
+        self = super().__new__(cls, -1)
+        self.name = name
+        return self
+
+    def __format__(self, spec: str) -> str:
+        return self.name
+
+    __str__ = lambda self: self.name                           # noqa: E731
+
+
 class Bacher(german.Reader):
     SLUG, AUTHOR, GERMAN, SHORT = "bacher-tannaiten", "Wilhelm Bacher", GERMAN, f"Bacher, {GERMAN}"
     ITEM, SOURCE = ITEM, ITKIN
@@ -51,8 +64,25 @@ completion of the Mishnah (135 to 220 CE). His notes give the sources and compar
 
     def convert(self, t: str, lang: str, vol: int, before: str = "", second=None) -> str:
         t = self.here(t, lang, vol)
+        t = re.sub(r" ?\[p\. ([IVX]+)\]", r' <span class="pg">p.&nbsp;\1</span>' if lang == "de" else "", t)          # the prefaces: no scan
+        if vol == 2:                                           # volume II cites volume I by the pages of 1884
+            t = re.sub(r"\bvol\. I, pp?\. (\d+)" if lang == "en" else r"\boben I, (\d+)", self.first, t)
         t = re.sub(r'<e n="(\d+)"></e>', r'<span class="ed1" id="ed1-\1" title="Page \1 of the first edition (1884) begins here">[1884: \1]</span>' if lang == "de" else "", t)
         return super().convert(t, lang, vol, before, second)
+
+    def first(self, m) -> str:
+        """vol. I, p. 407: the place where p. 407 of the first edition begins."""
+        if not hasattr(self, "ed1"):
+            self.ed1 = {int(n): p["file"] for p in self.pages if p["vol"] == 1 for s in p["slugs"]
+                        for x in self.data(f"entries/{s}/de.json")["main"] for n in re.findall(r'<e n="(\d+)">', x["text"])}
+        file = self.ed1.get(int(m[1]))
+        return f'<a class="xref" href="{file}#ed1-{m[1]}" title="Page {m[1]} of the first edition (1884) of volume I">{m[0]}</a>' if file else m[0]
+
+    def prepare(self, p: dict, slug: str, de: dict, en: dict) -> None:
+        for x in de["main"] + de["notes"]:
+            if not isinstance(x["page"], int):
+                x["page"] = Roman(x["page"])
+        super().prepare(p, slug, de, en)
 
     def here(self, t: str, lang: str, vol: int) -> str:
         """The cross-references to notes of the same volume: a link when the page is on the site."""
@@ -69,6 +99,8 @@ completion of the Mishnah (135 to 220 CE). His notes give the sources and compar
     def where(self, p: dict, about: str) -> str:
         c = p["chapter"]
         pages = f"pp. {p['from']}–{p['to']}" if p["to"] > p["from"] else f"p. {p['to']}"
+        if not p["to"]:
+            return f"Volume {'I' * c['vol']}"                 # a preface
         name = "" if not c["n"] else f", chapter {c['n']}" + (f", {c['en']}" if c["en"] != p["en"] else "")
         return f"Volume {'I' * c['vol']}{name} · {pages}"
 

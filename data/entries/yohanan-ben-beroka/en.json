@@ -1,0 +1,92 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": 448,
+   "sec": 51,
+   "para": 1,
+   "text": "<b>27. Yoḥanan ben Beroka</b>"
+  },
+  {
+   "type": "body",
+   "page": 448,
+   "sec": 51,
+   "para": 2,
+   "text": "Yoḥanan ben Beroka, like Eleazar Ḥisma, was a disciple of Joshua ben Ḥananiah^{448_3})."
+  },
+  {
+   "type": "body",
+   "page": 448,
+   "sec": 51,
+   "para": 2,
+   "text": "He associated with Yoḥanan ben Nuri^{448_4}). Shimon ben Gamaliel II transmitted halakhic sayings of his^{448_5}), which he had probably received from Yoḥanan's son Ishmael^{448_6})."
+  },
+  {
+   "type": "body",
+   "page": 448,
+   "sec": 51,
+   "para": 2,
+   "text": "His motto was: \"Whoever profanes the divine name in secret is punished for it in public; and in the sin of profaning the Name there is no difference between committing it intentionally and unintentionally\"^{448_7})."
+  },
+  {
+   "type": "body",
+   "page": 448,
+   "sec": 51,
+   "para": 2,
+   "text": "His application of Genesis 1:28 was often cited^{448_8}). [p. 449] In the words \"Be fruitful and multiply\" he recognized a commandment that concerns man and woman equally: for both, the commandment of procreation is a religious duty."
+  },
+  {
+   "type": "body",
+   "page": 449,
+   "sec": 51,
+   "para": 2,
+   "text": "On Numbers 5:18 he remarks: The daughters of Israel may not be disfigured beyond the measure prescribed in the Torah^{449_1})."
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{448_3})",
+   "page": 448,
+   "text": "See <a r=\"here:213_6\">p. 213, note 6</a>, above."
+  },
+  {
+   "marker": "^{448_4})",
+   "page": 448,
+   "text": "<a r=\"Tosefta Terumot (Lieberman) 7:14\">Tosefta Terumot 7:14</a>, a report by his son Ishmael."
+  },
+  {
+   "marker": "^{448_5})",
+   "page": 448,
+   "text": "<a r=\"Tosefta Pesachim (Lieberman) 1:12\">Tosefta Pesachim 1:12</a>: רבן שמעון בן גמליאל ור׳ יוחנן בן ברוקה אמרו [Rabban Shimon ben Gamaliel and R. Yoḥanan ben Beroka said];{tn:a} likewise <a r=\"Tosefta Arakhin 4:2\">Tosefta Arakhin 4:4</a>; cf. <a r=\"Tosefta Zevachim 7:3\">Tosefta Zevachim 7:9</a>: ר׳ שמעון ור׳ יוחנן ב״ב אומרים [R. Shimon and R. Yoḥanan ben Beroka say]. See also vol. II, p. 324, note 1."
+  },
+  {
+   "marker": "^{448_6})",
+   "page": 448,
+   "text": "In Usha, Ishmael, the son of Yoḥanan ben Beroka, recites the New Year's prayer before Shimon ben Gamaliel according to the view of Yoḥanan ben Nuri (see Mishnah Rosh Hashanah 4:5). The baraita in <a r=\"Jerusalem Talmud Rosh Hashanah 4:6\">Yerushalmi Rosh Hashanah 59c, top</a>, reports this correctly. Bavli Rosh Hashanah 32a and <a r=\"Tosefta Rosh Hashanah (Lieberman) 2:11\">Tosefta Rosh Hashanah 4 (2):5</a> are to be corrected accordingly; see Frankel, p. 131, note 1. — See Frankel, p. 185."
+  },
+  {
+   "marker": "^{448_7})",
+   "page": 448,
+   "text": "Mishnah Avot 4:4."
+  },
+  {
+   "marker": "^{448_8})",
+   "page": 448,
+   "text": "Mishnah Yevamot 6:6; <a r=\"Bereshit Rabbah 8:12\">Genesis Rabbah, near the end of ch. 8</a>; <a r=\"Pesikta DeRav Kahana 22:2\">Pesikta de-Rav Kahana 147a</a>."
+  },
+  {
+   "marker": "^{449_1})",
+   "page": 449,
+   "text": "<a r=\"Sifrei Bamidbar 11:1\">Sifrei on the verse</a> (§ 11): אין מנוולים בנות ישראל יותר ממה שכתוב בתורה."
+  }
+ ],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "In vol. II, p. 324, note 1, Bacher corrects this: the right reading here and in Tosefta Arakhin is \"R. Ishmael, son of R. Yoḥanan ben Beroka.\""
+  }
+ ],
+ "meta": {
+  "section": "51"
+ }
+}

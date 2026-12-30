@@ -199,31 +199,142 @@
  {"note": 8, "from": "חלניסאי[?]", "to": "חלניסאי", "why": "read on the scan"},
  {"note": 24, "from": "Namens“. (קדוש", "to": "Namens“ (קדוש", "why": "read on the scan"}
 ],
-"23@23-30": [
+"23@23-29": [
  {"note": 17, "from": "Midr.[?] der 10 Geb. מוכח", "to": "Midr. der 10 Geb. מוכח", "why": "by the sense"},
  {"note": 19, "from": "sicatur. -- Von", "to": "sicatur. — Von", "why": "read on the scan"},
  {"note": 35, "from": "Goldsahn", "to": "Goldfahn", "why": "read on the scan"},
  {"note": 37, "from": "Theologie[?]", "to": "Theologie", "why": "read on the scan"}
 ],
-"23@43-49": [
+"23@42-48": [
  {"note": 4, "from": "בוראי. S. über", "to": "בודאי. S. über", "why": "read on the scan"},
  {"note": 15, "from": "עקיבא דורש ואין", "to": "עקיבא דורשם ואין", "why": "read on the scan"},
  {"note": 18, "from": "אלוה אחר ירש", "to": "אלוה אחד ירש", "why": "read on the scan"},
  {"note": 38, "from": "Orients, 1818 [?]", "to": "Orients, 1848", "why": "read on the scan"}
 ],
-"23@50-58": [
+"23@49-57": [
  {"note": 21, "from": "Ueberganges aus פפוס in", "to": "Ueberganges aus פפיס in", "why": "read on the scan"},
  {"note": 21, "from": "ר׳ פפוס [?] in ed. Bomberg", "to": "ר׳ פפוס in ed. Bomberg", "why": "read on the scan"},
  {"note": 21, "from": "muß דרש ר׳ פפוס [?]", "to": "muß דרש ר׳ פפוס", "why": "read on the scan"},
  {"note": 31, "from": "נמחל לו בייסורים. Für", "to": "נמחל לו בייסורים נמחל לו. Für", "why": "read on the scan"}
 ],
-"23@59-64": [
+"23@58-63": [
  {"note": 5, "from": "כמספר הדדרמון", "to": "כמספד הדדרמון", "why": "read on the scan"},
  {"note": 18, "from": "auf ben[?] Sabbath", "to": "auf ben Sabbath", "why": "read on the scan"},
  {"note": 21, "from": "חמשה דברים[?] היה ר׳ עקיבא דורש כמין", "to": "חמשה דברים היה ר׳ עקיבא דורשן כמין", "why": "read on the scan"}
 ],
-"23@65-74": [
+"23@64-73": [
  {"para": 4, "from": "‚<i>Gotteswagen", "to": "„<i>Gotteswagen", "why": "read on the scan"},
  {"note": 23, "from": "S. 136[?]", "to": "S. 136", "why": "read on the scan"}
+],
+"25": [
+ {"note": 1, "from": "טַרְפֹין[?]", "to": "טַרְפוֹן", "why": "read on the scan"},
+ {"note": 8, "from": "תקציץ ידו", "to": "תקצץ ידו", "why": "read on the scan"},
+ {"para": 8, "from": "כַּפֹּת", "to": "כַּפּוֹת", "why": "read on the scan"},
+ {"para": 8, "from": "כָּפוּת[?]", "to": "כָּפוּת", "why": "read on the scan"},
+ {"note": 44, "from": "כהן גרול", "to": "כהן גדול", "why": "read on the scan"}
+],
+"26@1-7": [
+ {"note": 1, "from": "<a r=\"here:354_1\">S. 354", "to": "<a r=\"here:353_4\">S. 354", "why": "read on the scan"},
+ {"note": 5, "from": "כן[?]", "to": "כן", "why": "read on the scan"}
+],
+"26@8-16": [
+ {"note": 5, "from": "צלצה", "to": "צלצח", "why": "read on the scan"},
+ {"note": 11, "from": "בן פרת", "to": "בן פדת", "why": "read on the scan", "all": true}
+],
+"27": [
+ {"note": 7, "from": "<a r=\"here:369_1\">", "to": "<a r=\"here:369_2\">", "why": "by the sense"}
+],
+"29": [
+ {"note": 3, "from": "<a r=\"here:234_1\">", "to": "<a r=\"here:234_2\">", "why": "by the sense"}
+],
+"30": [
+ {"note": 4, "from": "או חרם[?]", "to": "או חרם", "why": "read on the scan"}
+],
+"31": [
+ {"note": 7, "from": "מתיא בן חריש", "to": "מתיא בן חרש", "why": "read on the scan"}
+],
+"32": [
+ {"note": 10, "from": "בעיר — רומי", "to": "בעיר — בעיר רומי", "why": "read on the scan"},
+ {"para": 4, "from": "Satzüng", "to": "Satzung", "why": "read on the scan"},
+ {"note": 13, "from": "מִן צוֹפֶיךָ[?]", "to": "מִן צוֹפֶיךָ", "why": "read on the scan"}
+],
+"33": [
+ {"note": 3, "from": "כי כבבל", "to": "כי מבבל", "why": "read on the scan"},
+ {"note": 4, "from": "geichickt", "to": "geschickt", "why": "read on the scan"},
+ {"note": 6, "from": "שיחט[?]", "to": "שיחט", "why": "read on the scan"},
+ {"note": 12, "from": "הוֹצֵאתִיךָ = הוֹצֵאתִי אִתְּךָ", "to": "הוּצֵאתִיךָ = הוּצֵאתִי אִתְּךָ", "why": "read on the scan"},
+ {"note": 15, "from": "לזונות", "to": "לזנות", "why": "read on the scan"}
+],
+"34": [
+ {"note": 5, "from": "statt לכה [?] hat", "to": "statt למה hat", "why": "read on the scan"},
+ {"note": 11, "from": "Aus לברכים [?] wurde", "to": "Aus לברכים wurde", "why": "read on the scan"}
+],
+"36": [
+ {"note": 1, "from": "קָסְמָא [?] zu", "to": "קָסְמָא zu", "why": "read on the scan"},
+ {"note": 2, "from": "Messia-prophezeiung [?]", "to": "Messiasprophezeiung", "why": "read on the scan"},
+ {"note": 2, "from": "מערת פמיאס", "to": "מערת פמיאם", "why": "read on the scan"}
+],
+"37": [
+ {"note": 11, "from": "שיורדין בקישוי", "to": "שיורדין בקישי", "why": "read on the scan"},
+ {"note": 11, "from": "עשי[?] גשמים", "to": "עשו גשמים", "why": "read on the scan"},
+ {"note": 11, "from": "ואם ח״ב", "to": "ואם חייב", "why": "read on the scan"},
+ {"note": 11, "from": "Wortgestalt צקימין", "to": "Wortgestalt צקימיון", "why": "read on the scan"}
+],
+"39@1-6": [
+ {"note": 25, "from": "יתן ח[?]", "to": "יתן ח", "why": "read on the scan"},
+ {"note": 28, "from": "נזדמנו", "to": "נזדממו", "why": "read on the scan"},
+ {"note": 28, "from": "מענייננו", "to": "מעניינו", "why": "read on the scan"}
+],
+"39@7-15": [
+ {"note": 2, "from": "שכר להפסק ואל", "to": "שכר להפסקך ואל", "why": "read on the scan"},
+ {"note": 3, "from": "הדר בעליה", "to": "הדר בעלייה", "why": "read on the scan"},
+ {"note": 7, "from": "אֲמְן[?]", "to": "אֲמֵן", "why": "read on the scan"}
+],
+"40": [
+ {"note": 17, "from": "קול ה׳[?] על", "to": "קול ד׳ על", "why": "read on the scan"},
+ {"note": 21, "from": "ואיו[?] לו", "to": "ואיו לו", "why": "read on the scan"}
+],
+"42": [
+ {"note": 9, "from": "סימן רע לך", "to": "סימן רע לן", "why": "read on the scan"}
+],
+"43": [
+ {"para": 2, "from": "nachhadrianischeu[?]", "to": "nachhadrianischeu", "why": "read on the scan"},
+ {"para": 5, "from": "vorgetrageu[?]", "to": "vorgetrageu", "why": "read on the scan"},
+ {"note": 14, "from": "ebeudaselbst[?]", "to": "ebeudaselbst", "why": "read on the scan"},
+ {"note": 15, "from": "ולא חובה בזכות", "to": "ולא חובה ובזכות", "why": "read on the scan"},
+ {"note": 15, "from": "ומשל דוד", "to": "ומשלדוד", "why": "read on the scan"},
+ {"note": 15, "from": "Erläuternng[?]", "to": "Erläuternng", "why": "read on the scan"}
+],
+"44": [
+ {"para": 2, "from": "entgegeu[?]", "to": "entgegeu", "why": "read on the scan"},
+ {"note": 2, "from": "יהורה[?]", "to": "יהודח", "why": "read on the scan"}
+],
+"45": [
+ {"para": 2, "from": "בְּחַלָּה", "to": "בְחַלָּה", "why": "read on the scan"},
+ {"para": 2, "from": "Eutweihung[?]", "to": "Eutweihung", "why": "read on the scan"},
+ {"note": 1, "from": "בְּרתותה[?]", "to": "בִרתוּתה", "why": "read on the scan"},
+ {"note": 8, "from": "רעב של כלייה בא [גמרו] שלא ליטול חלה", "to": "[גמרו] שלא ליטול חלה רעב של כלייה בא", "why": "read on the scan"},
+ {"note": 11, "from": "בְּאֵלֶּה[?]", "to": "באֵלֶה", "why": "read on the scan"},
+ {"note": 11, "from": "בְּאָלָה", "to": "באָלָה", "why": "read on the scan"},
+ {"note": 12, "from": "Nnmmer[?]", "to": "Nnmmer", "why": "read on the scan"},
+ {"note": 13, "from": "wtrd[?]", "to": "wtrd", "why": "read on the scan"}
+],
+"47": [
+ {"note": 2, "from": "Kbmma[?]", "to": "Kbmma", "why": "read on the scan"}
+],
+"48": [
+ {"para": 2, "from": "uud[?]", "to": "uud", "why": "read on the scan"}
+],
+"49": [
+ {"note": 4, "from": "bemerkt כאן שלש", "to": "bemerkt מכאן שלש", "why": "read on the scan"}
+],
+"50": [
+ {"para": 2, "from": "ותרגנו[?]", "to": "ותרגנו", "why": "read on the scan"}
+],
+"52@1-7": [
+ {"para": 6, "from": "Mischna noch die Tosephta", "to": "Mischna noch die Toseftha", "why": "read on the scan"}
+],
+"54": [
+ {"para": 17, "from": "טגרם[?]", "to": "טגרס", "why": "by the sense"}
 ]
 }

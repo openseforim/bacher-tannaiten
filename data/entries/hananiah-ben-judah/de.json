@@ -1,0 +1,40 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": 440,
+   "sec": 44,
+   "para": 1,
+   "text": "<b>20. Chananja b. Jehuda.</b>"
+  },
+  {
+   "type": "body",
+   "page": 440,
+   "sec": 44,
+   "para": 2,
+   "text": "Im Namen dieses selten genannten Tannaiten^{440_3}) tradirte <i>Jehuda</i> b. <i>Ilai</i>, daß derselbe „sein Leben lang“ in Bezug auf Lev. 10, 16—20 gelehrt habe: Schwer ist der Jähzorn, daß er sogar bei Moses einen Irrthum bewirkte."
+  },
+  {
+   "type": "body",
+   "page": 440,
+   "sec": 44,
+   "para": 2,
+   "text": "Nach seinem Tode, setzt Jehuda hinzu, stellte ich dem Satze Chananja's den Satz entgegeu, daß vielmehr Moses' Irrthum es war, welcher seinen Zorn hervorrief^{440_4})."
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{440_3})",
+   "page": 440,
+   "text": "In Discussion mit Akiba, Sifrâ zu Lev. 6, 7 (30 c), j. Pesach. 31 d. S. auch II, 555, 2."
+  },
+  {
+   "marker": "^{440_4})",
+   "page": 440,
+   "text": "Sifrâ zu Lev. 10, 20 (47 d): אמר רבי יהודח חנניה בן יהודה היה דורש כל ימיו קשה הקפדה שגרמה לו למשה לטעות אחר מיתתו הריני כמשיב על דבריו ומי גרם לו שהקפיד אלא שטעה. — Vgl. dazu oben <a r=\"here:230_4\">S. 230, Anm. 4</a>."
+  }
+ ],
+ "meta": {
+  "section": "44"
+ }
+}

@@ -28,7 +28,7 @@ NAMES = {
     43: ("hanina-ben-gamaliel", "Ḥanina (Ḥananiah) ben Gamaliel"), 44: ("hananiah-ben-judah", "Ḥananiah ben Judah"), 45: ("eleazar-of-bartota", "Eleazar ben Judah of Bartota"),
     46: ("levitas", "Levitas of Yavneh"), 47: ("shimon-ha-timni", "Shimon ha-Timni"), 48: ("shimon-of-shikmona", "Shimon of Shikmona"), 49: ("hidka", "Ḥidka"),
     50: ("shimon-ben-tarfon", "Shimon ben Tarfon"), 51: ("yohanan-ben-beroka", "Yoḥanan ben Beroka"), 52: ("appendix-1", "Appendix I"),
-    53: ("appendix-2", "Appendix II: Aggadah as one of the three branches of ancient Jewish tradition"), 54: ("corrections-1", "Corrections and additions"),
+    53: ("appendix-2", "Appendix II: Aggadah as one of the three branches of the ancient Jewish study of tradition"), 54: ("corrections-1", "Corrections and additions"),
     57: ("preface-2", "Preface"), 58: ("meir", "Meir"), 59: ("shimon-bar-yohai", "Shimon bar Yoḥai"), 60: ("yose-ben-halafta", "Yose ben Ḥalafta"), 61: ("judah-bar-ilai", "Judah bar Ilai"),
     62: ("judah-and-nehemiah", "Judah and Nehemiah"), 63: ("eleazar-ben-shammua", "Eleazar ben Shammua"), 64: ("eliezer-ben-jacob-2", "Eliezer ben Jacob II"),
     65: ("eliezer-ben-yose", "Eliezer, the son of Yose the Galilean"), 66: ("joshua-ben-korha", "Joshua ben Korḥa"), 67: ("shimon-ben-gamaliel-2", "Shimon ben Gamaliel II"),
@@ -37,9 +37,16 @@ NAMES = {
     100: ("ch-2-18", "The contemporaries of Judah the Prince"), 112: ("ch-2-19", "Tannaim of various and uncertain times"), 137: ("additions-2", "Additions to the first volume"),
 }
 # a long section in parts for several agents: number -> the last paragraph of each part but the last; slug-1, slug-2, ... on one page
-CUTS = {5: [6], 16: [5], 17: [10, 20], 18: [8, 19], 19: [8, 19], 20: [14, 23], 21: [4], 22: [15, 24], 23: [9, 22, 30, 42, 49, 58, 64], 26: [7], 39: [6], 52: [7]}
+CUTS = {5: [6], 16: [5], 17: [10, 20], 18: [8, 19], 19: [8, 19], 20: [14, 23], 21: [4], 22: [15, 24], 23: [9, 22, 29, 41, 48, 57, 63], 26: [7], 39: [6], 52: [7],
+        58: [5, 11, 16, 22, 26, 31, 35], 59: [7, 15, 23, 29, 42, 48, 54, 59], 60: [7, 18, 35, 41], 61: [5, 12, 20], 62: [9, 17, 19, 21, 37], 65: [4], 66: [5], 68: [4], 69: [2]}
 # a very long section on several pages of the site: number -> (file, name, the last of its parts in CUTS). The file names stay for ever.
-SPLIT = {23: [("akiva", "Akiva: Maxims. Israel", 3), ("akiva-exegesis", "Akiva: Study and exegesis", 5), ("akiva-homiletics", "Akiva: Homiletics. God and the world", 8)]}
+SPLIT = {23: [("akiva", "Akiva: Maxims. Israel", 3), ("akiva-exegesis", "Akiva: Study and exegesis", 5), ("akiva-homiletics", "Akiva: Homiletics. God and the world", 8)],
+         58: [("meir", "Meir: Life, maxims, study", 3), ("meir-exegesis", "Meir: Israel and the nations. Exegesis", 6), ("meir-homiletics", "Meir: Homiletics. God and the world", 8)],
+         59: [("shimon-bar-yohai", "Shimon bar Yoḥai: Life, maxims, study", 3), ("shimon-bar-yohai-exegesis", "Shimon bar Yoḥai: Israel. Exegesis", 5),
+              ("shimon-bar-yohai-homiletics", "Shimon bar Yoḥai: Biblical figures. Homiletics", 7), ("shimon-bar-yohai-parables", "Shimon bar Yoḥai: Parables. God and the world", 9)],
+         60: [("yose-ben-halafta", "Yose ben Ḥalafta: Life, maxims, dialogues", 3), ("yose-ben-halafta-exegesis", "Yose ben Ḥalafta: Exegesis and homiletics", 5)],
+         61: [("judah-bar-ilai", "Judah bar Ilai: Life, maxims, Israel", 2), ("judah-bar-ilai-exegesis", "Judah bar Ilai: Exegesis and homiletics", 4)],
+         62: [("judah-and-nehemiah", "Judah and Nehemiah: Dialogues", 2), ("judah-and-nehemiah-exegesis", "Judah and Nehemiah: Exegesis", 6)]}
 LEFT_OUT = {2, 55, 56, 138, 139}                         # tables of contents and indexes
 FRONT, BACK = {1, 57}, {52, 53, 54, 137}
 ROMAN = re.compile(r"^([IVX]+)\. ")

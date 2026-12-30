@@ -144,3 +144,5 @@ You did not translate the piece. Work in the files of the piece ("en", `.doubts.
 - Ishmael's "13 Regeln" → the Thirteen Rules. Die Schrift / die Tora spricht in der Sprache der Menschen → Scripture / the Torah speaks in the language of human beings.
 - Pappos → Pappus (Pappus ben Judah). Papias is another person.
 - Jochanan der Sandalenmacher → Yoḥanan ha-Sandlar.
+- Trieb (yetzer) → inclination. Minim: roman, capital, "the Minim".
+- Volume II cites volume I ("oben I, 407") by the pages of the first edition (1884). The English keeps the number: "see vol. I, p. 407", with no tag; the build links it to the place where p. 407 of 1884 begins. "Oben S. 40" (volume II itself) is a normal cross-reference.

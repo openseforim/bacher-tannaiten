@@ -1,0 +1,41 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": 440,
+   "sec": 44,
+   "para": 1,
+   "text": "<b>20. Ḥananiah ben Judah</b>"
+  },
+  {
+   "type": "body",
+   "page": 440,
+   "sec": 44,
+   "para": 2,
+   "text": "This Tanna is seldom named^{440_3}). In his name Judah ben Ilai transmitted that \"all his life\" he taught, with regard to Leviticus 10:16–20: \"Violent anger is a grave thing, for it led even Moses into an error.\""
+  },
+  {
+   "type": "body",
+   "page": 440,
+   "sec": 44,
+   "para": 2,
+   "text": "\"After his death,\" Judah adds, \"I set another against Ḥananiah's saying: it was rather Moses' error that provoked his anger\"^{440_4})."
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{440_3})",
+   "page": 440,
+   "text": "In a discussion with Akiva, <a r=\"Sifra, Tzav, Section 2 3\">Sifra on Leviticus 6:7</a> (30c); <a r=\"Jerusalem Talmud Pesachim 5:1\">Yerushalmi Pesachim 31d</a>. See also vol. II, p. 555, note 2."
+  },
+  {
+   "marker": "^{440_4})",
+   "page": 440,
+   "text": "<a r=\"Sifra, Shemini, Chapter 2 12\">Sifra on Leviticus 10:20</a> (47d): אמר רבי יהודה חנניה בן יהודה היה דורש כל ימיו קשה הקפדה שגרמה לו למשה לטעות אחר מיתתו הריני כמשיב על דבריו ומי גרם לו שהקפיד אלא שטעה [R. Judah said: Ḥananiah ben Judah used to expound all his life: \"Anger is a grave thing, for it caused Moses to err.\" After his death I am like one who replies to his words: What caused him to be angry, if not that he had erred?]. — On this cf. <a r=\"here:230_4\">p. 230, note 4</a>, above."
+  }
+ ],
+ "trans_notes": [],
+ "meta": {
+  "section": "44"
+ }
+}

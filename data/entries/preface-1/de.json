@@ -1,0 +1,239 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": "V",
+   "sec": 1,
+   "para": 1,
+   "text": "<b>Vorwort.</b>"
+  },
+  {
+   "type": "body",
+   "page": "V",
+   "sec": 1,
+   "para": 2,
+   "text": "Die gegenwärtige Arbeit will die Agada der einzelnen Tannaiten in chronologischer Reihenfolge darstellen, keineswegs aber eine erschöpfende Darstellung der gesammten tannaitischen Agada sein."
+  },
+  {
+   "type": "body",
+   "page": "V",
+   "sec": 1,
+   "para": 2,
+   "text": "Sind doch die agadischen Ueberlieferungen aus der tannaitischen Zeit, die ohne Angabe ihrer Urheber in der talmudischen und midraschischen Litteratur erhalten sind, ebenso zahlreich und nicht minder bedeutend, als jene Ueberlieferungen, die mit Nennung des Autors auf uns gekommen sind und die allein die Grundlage der vorliegenden Darstellung bilden."
+  },
+  {
+   "type": "body",
+   "page": "V",
+   "sec": 1,
+   "para": 2,
+   "text": "Ich habe in derselben die vor allem litteraturhistorische Aufgabe zu lösen versucht, den Antheil der einzelnen Tannaiten an dem nur in Sammlungen einzelner Aussprüche der verschiedensten Verfasser bestehenden agadischen Schriftthum festzustellen."
+  },
+  {
+   "type": "body",
+   "page": "V",
+   "sec": 1,
+   "para": 2,
+   "text": "Insofern die Agada in erster Reihe Schriftauslegung und Schriftanwendung ist, sind die folgenden Capitel ebensoviele Capitel aus der Geschichte der alten jüdischen Exegese und Homiletik; und insofern in der Agada die verschiedensten Fragen des religiösen Glaubens und Erkennens behandelt werden, darf man meine Arbeit auch als Beitrag zur Geschichte der religiösen Anschauungen innerhalb des Judenthums betrachten."
+  },
+  {
+   "type": "body",
+   "page": "V",
+   "sec": 1,
+   "para": 2,
+   "text": "Die von den einzelnen Autoren vorhandenen agadischen Sätze habe ich möglichst übersichtlich anzuordnen gesucht und dort, wo die Fülle des Stoffes es gebot, diesen unter verschiedene Ueberschriften gereiht, die sich nach der Natur des zu sichtenden Stoffes richten, daher bei den einzelnen Tannaiten nicht immer die gleichen sind."
+  },
+  {
+   "type": "body",
+   "page": "V",
+   "sec": 1,
+   "para": 2,
+   "text": "Besondere Aufmerksamkeit glaubte ich den Varianten zuwenden zu müssen, welche von den verschiedenen Quellen, in denen derselbe Ausspruch sich findet, [p. VI] geboten werden, sowie namentlich für Stellen des babylonischen Talmuds Rabbinowicz' wichtige Variantensammlung (Dikduke Sofrim) benutzt ward."
+  },
+  {
+   "type": "body",
+   "page": "VI",
+   "sec": 1,
+   "para": 2,
+   "text": "Besonders wichtig sind für den Zweck dieser Arbeit jene Schwankungen in der Ueberlieferung und Varianten der Quellen, welche sich auf die Autorschaft der einzelnen Aussprüche beziehen; ich habe, soweit es mir nicht entgieng, stets darauf hingewiesen und, wo möglich, aus den verschiedenen Angaben den wahren Urheber des Ausspruches festzustellen gesucht."
+  },
+  {
+   "type": "body",
+   "page": "VI",
+   "sec": 1,
+   "para": 2,
+   "text": "Auch die Namen der Tradenten, welche die Aeußerung des früheren Autors überlieferten, habe ich immer hervorgehoben, soweit solche in den Quellen genannt sind."
+  },
+  {
+   "type": "body",
+   "page": "VI",
+   "sec": 1,
+   "para": 2,
+   "text": "Was die Glaubwürdigkeit der Quellen hinsichtlich der Urheberschaft der einzelnen Agadasätze betrifft, gilt mir die Annahme von <i>Zunz</i> (Gottesdienstliche Vorträge, S. 305) als richtig, daß man dieselben im Allgemeinen nicht anzweifeln dürfe."
+  },
+  {
+   "type": "body",
+   "page": "VI",
+   "sec": 1,
+   "para": 2,
+   "text": "Zu beachten sind namentlich in dieser Beziehung die übereinstimmenden Angaben der von einander litterarisch unabhängigen babylonischen und palästinensischen Quellen."
+  },
+  {
+   "type": "body",
+   "page": "VI",
+   "sec": 1,
+   "para": 2,
+   "text": "Daß dennoch bei der lange nur mündlich stattfindenden Ueberlieferung für viele Aussprüche schwankende oder auch unrichtige Angaben entstanden sind, ist natürlich und muß bei der Frage nach der Authentie des einzelnen Satzes in Betracht gezogen werden."
+  },
+  {
+   "type": "body",
+   "page": "VI",
+   "sec": 1,
+   "para": 2,
+   "text": "Für die allgemeine Glaubwürdigkeit der Urheberangaben für nicht anonyme Aussprüche bildet ein nicht zu verachtendes Argument die ungeheuere Menge der anonymen Aussprüche selbst."
+  },
+  {
+   "type": "body",
+   "page": "VI",
+   "sec": 1,
+   "para": 2,
+   "text": "Indem die Schulüberlieferung, wo ihr die Kenntniß des Verfassers abhanden gekommen war, die so verwaisten Sätze unbenannt läßt, darf sie für die Urheberschaft der Aussprüche, deren Verfasser sie angiebt, umsoeher Glauben beanspruchen."
+  },
+  {
+   "type": "body",
+   "page": "VI",
+   "sec": 1,
+   "para": 2,
+   "text": "Anders verhält es sich mit jenen Erzeugnissen der späteren, namentlich mystischen, Agada, die entweder ganz pseudepigraphisch sind, wie das Alphabet R. Akiba's, oder im einzelnen neben echten Sätzen älterer Autoren auch solche enthalten, deren Autorennamen erdichtet sind, und zwar in der Regel die Namen alter und berühmter Lehrer."
+  },
+  {
+   "type": "body",
+   "page": "VI",
+   "sec": 1,
+   "para": 2,
+   "text": "Der Vollständigkeit wegen habe ich bei den einzelnen Tannaiten auch auf die pseudepigraphischen [p. VII] Sätze hingewiesen, deren Verknüpfung mit dem betreffenden Autornamen nicht immer willkürlich war, sondern zuweilen ein gewisses System erkennen läßt. —"
+  },
+  {
+   "type": "body",
+   "page": "VII",
+   "sec": 1,
+   "para": 2,
+   "text": "Eine Angabe und Besprechung meiner Quellen ist hier umsoweniger nöthig, als gerade die Geschichte der Tannaiten und ihrer Wirksamkeit in den bekannten Werken von <i>Frankel</i> (דרכי המשנה, 1859), <i>Weiß</i> (Zur Geschichte der jüd. Tradition, דור דור ודורשיו I. und II. Th. 1871 und 1876), <i>Brüll</i> (מבוא המשנה, 1876), <i>Grätz</i> (Geschichte der Juden IV. Band, 2. Auflage, 1866) und <i>Derenbourg</i> (Essai sur l'histoire et la géographie de la Paléstine, I. Theil 1867) umfassend und nach vielen Seiten erschöpfend dargestellt ist."
+  },
+  {
+   "type": "body",
+   "page": "VII",
+   "sec": 1,
+   "para": 2,
+   "text": "Bei den Citaten aus den genannten Werken habe ich der Kürze wegen vor Angabe der Seitenzahl nur den Namen des Verfassers gegeben."
+  },
+  {
+   "type": "body",
+   "page": "VII",
+   "sec": 1,
+   "para": 2,
+   "text": "Für die Citate aus Talmud und Midrasch habe ich das allgemein übliche Verfahren eingehalten, für die Tosefta die Ausgabe Zuckermandels benützt."
+  },
+  {
+   "type": "body",
+   "page": "VII",
+   "sec": 1,
+   "para": 3,
+   "text": "*"
+  },
+  {
+   "type": "body",
+   "page": "VII",
+   "sec": 1,
+   "para": 4,
+   "text": "Diese Vorbemerkungen, mit denen ich die im Jahre 1884 erschienene erste Ausgabe des ersten Bandes meines Werkes über die Agada der Tannaiten eingeleitet habe, glaube ich keine weiteren Bemerkungen hinzufügen zu müssen."
+  },
+  {
+   "type": "body",
+   "page": "VII",
+   "sec": 1,
+   "para": 4,
+   "text": "Näher habe ich mich über die Ziele und leitenden Gesichtspunkte meiner Arbeit sowol in der Einleitung zur „<abbr t=\"W. Bacher, Die Agada der babylonischen Amoräer (Straßburg 1878)\">Agada der babylonischen Amoräer</abbr>“ (1878), als in den Einleitungen zum I. und zum III. Bande der „<abbr t=\"W. Bacher, Die Agada der palästinensischen Amoräer, Bd. I–III (Straßburg 1892–1899)\">Agada der palästinensischen Amoräer</abbr>“ (1892, 1899) geäußert."
+  },
+  {
+   "type": "body",
+   "page": "VII",
+   "sec": 1,
+   "para": 4,
+   "text": "Zwei Abhandlungen, über den Ursprung des Wortes Agada (Haggada) und über die Agada als einen Zweig der alten jüdischen Traditionswissenschaft, von denen die eine im Jahre 1891 englisch, die andere im Jahre 1899 französisch erschienen ist, habe ich mit erweitertem, hie und da berichtigtem Inhalte dem gegenwärtigen Bande als Anhang beigegeben."
+  },
+  {
+   "type": "body",
+   "page": "VII",
+   "sec": 1,
+   "para": 4,
+   "text": "Beide sind geeignet, auf die gleichsam vorgeschichtliche Grundlage des agadischen Schriftthums einiges Licht zu werfen."
+  },
+  {
+   "type": "body",
+   "page": "VII",
+   "sec": 1,
+   "para": 4,
+   "text": "Das [p. VIII] Werk selbst habe ich sorgfältig durchgesehen und die in ihm dargebotenen Einzelheiten, wo es nötig war, berichtigt und ergänzt, aber auch mit einer großen Menge neuer Einzelheiten bereichert."
+  },
+  {
+   "type": "body",
+   "page": "VIII",
+   "sec": 1,
+   "para": 4,
+   "text": "In den Anmerkungen habe ich vielfach Hinweise auf den zweiten Band, sowie auf die „Agada der palästinische Amorärer“ hinzugefügt."
+  },
+  {
+   "type": "body",
+   "page": "VIII",
+   "sec": 1,
+   "para": 4,
+   "text": "An der Struktur des Werkes im Ganzen glaubte ich nichts ändern zu dürfen."
+  },
+  {
+   "type": "body",
+   "page": "VIII",
+   "sec": 1,
+   "para": 4,
+   "text": "Der compressere Satz der neuen Ausgabe bewirkte, daß trotz des bedeutend vermehrten Inhaltes ihr Umfang — vom Anhange abgesehen — äußerlich nicht größer ist, als der der ersten Ausgabe."
+  },
+  {
+   "type": "body",
+   "page": "VIII",
+   "sec": 1,
+   "para": 4,
+   "text": "Die Seitenzahlen der letzteren sind im gegenwärtigen Bande auf dem inneren Margo der Seiten angebracht."
+  },
+  {
+   "type": "body",
+   "page": "VIII",
+   "sec": 1,
+   "para": 5,
+   "text": "Die erste Ausgabe war „Dr. Zunz, dem Altmeister jüdischer Wissenschaft zum 90. Geburtstage gewidmet“."
+  },
+  {
+   "type": "body",
+   "page": "VIII",
+   "sec": 1,
+   "para": 5,
+   "text": "Diese neue Ausgabe widme ich hiemit seinem, von Allen, denen das Gedeihen und die Ehre unserer Wissenschaft am Herzen liegt, gesegneten Andenken."
+  },
+  {
+   "type": "body",
+   "page": "VIII",
+   "sec": 1,
+   "para": 6,
+   "text": "Budapest, im Juni 1903."
+  },
+  {
+   "type": "body",
+   "page": "VIII",
+   "sec": 1,
+   "para": 7,
+   "text": "W. Bacher."
+  }
+ ],
+ "notes": [],
+ "meta": {
+  "section": "1"
+ }
+}
