@@ -126,3 +126,4 @@ You did not translate the piece. Work in the files of the piece ("en", `.doubts.
 - Bacher's additions in vol. II, pp. 562-564, go by the pages of 1884 (`<e n="...">` in the German); the text of 1903 can still have the error. Look there before you write a note.
 - der Ewige → the Eternal (also in Bible verses, as Bacher has it); selige Fromme → the pious in bliss; Gaukler (קוביוסטיס) → conjurer.
 - Tosefta: use the tag of the Lieberman text ("Tosefta Bava Kamma (Lieberman) 7:2") where its count fits the count of Bacher.
+- Tags of the books of Samuel, Kings and Chronicles have Roman numbers: `<a r="I Samuel 2:6">`; the visible words stay "1 Samuel 2:6".
