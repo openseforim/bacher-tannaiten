@@ -1,0 +1,105 @@
+"""Builds docs/ from data/entries: German beside English, with Bacher's notes after the text of the chapter.
+
+  py -3.13 scripts/build_site.py
+
+The builder is the kit's (oskit.german; its docstring lists the files of data/). Here is only what is Bacher's own: the notes are numbered
+anew on each page of the print (^{7_4}) = p. 7, note 4: the address keeps both numbers, the page shows "4"), the pages of the first edition,
+and the places named by pages, not by paragraphs."""
+import re
+import sys
+from pathlib import Path
+
+from oskit import german
+
+sys.stdout.reconfigure(encoding="utf-8")
+ROOT = Path(__file__).resolve().parents[1]
+GERMAN = "Die Agada der Tannaiten"
+ENGLISH = "The Aggadah of the Tannaim"
+ITEM = "https://archive.org/details/dieagadadertanna{vol:02d}bach"
+ITKIN = ('Igor Mendel Itkin (ed.), <i>Wilhelm Bacher – digital transcriptions</i>, version 1.0.1 (2026), '
+         '<a href="https://github.com/mitkin89/bacher-works">github.com/mitkin89/bacher-works</a>, CC BY 4.0')
+
+
+class Bacher(german.Reader):
+    SLUG, AUTHOR, GERMAN, SHORT = "bacher-tannaiten", "Wilhelm Bacher", GERMAN, f"Bacher, {GERMAN}"
+    ITEM, SOURCE = ITEM, ITKIN
+    ABBREVIATIONS = """The short names under which Bacher cites {n} works, with the full titles, and the number of places. In the German text,
+point at a short name to see its title."""
+    HOME = f"""<header class="home">
+<h1>{ENGLISH}</h1>
+<p class="title-he src" lang="de">{GERMAN}</p>
+<p class="sub">Wilhelm Bacher · two volumes (Strassburg, 1890–1903)</p>
+</header>
+<article>
+<p>Bacher collects the aggadah of the Tannaim, the sages of the time of the Mishnah: their interpretations of the Bible, sayings, parables and debates.
+He goes sage by sage, in the order of time. The first volume runs from Hillel to Akiva (30 BCE to 135 CE), the second from Akiva’s death to the
+completion of the Mishnah (135 to 220 CE). His notes give the sources and compare their versions. The German text stands beside an English translation.</p>
+{{about}}{{contents}}
+<p class="source-attrib">First volume: second edition, 1903; second volume: 1890. Scans: Internet Archive, <a href="{ITEM.format(vol=1)}">vol. I</a>,
+<a href="{ITEM.format(vol=2)}">vol. II</a>. German text: {ITKIN}.</p>
+</article>
+"""
+
+    def scan(self, vol: int, page: int) -> str:
+        """P. 1 of vol. I is missing in the scan of 1903 (its image shows the table of contents): the link goes to the unaltered reprint."""
+        if (vol, page) != (1, 1):
+            return super().scan(vol, page)
+        return ('<a class="scanlink" href="https://archive.org/details/dieagadadertanna0000bach/page/n12/mode/1up" data-scan-label="Vol. I, p. 1" '
+                'title="Scan of Vol. I, p. 1 (from the reprint)">p.&nbsp;1</a>')
+
+    def convert(self, t: str, lang: str, vol: int, before: str = "", second=None) -> str:
+        def here(m) -> str:
+            file = next((p["file"] for p in self.pages if p["vol"] == vol and f"^{{{m[1]}}})" in self.calls_of(p)), None)
+            return f'<a class="xref" href="{file}#{lang}-n{m[1]}">{m[2]}</a>' if file else m[2]
+        t = re.sub(r'<a r="here:(\w+)">(.*?)</a>', here, t)
+        t = re.sub(r'<e n="(\d+)"></e>', r'<span class="ed1" id="ed1-\1" title="Page \1 of the first edition (1884) begins here">[1884: \1]</span>' if lang == "de" else "", t)
+        return super().convert(t, lang, vol, before, second)
+
+    def calls_of(self, p: dict) -> set:
+        if "calls" not in p:
+            p["calls"] = {x["marker"] for s in p["slugs"] for x in self.data(f"entries/{s}/de.json")["notes"]}
+        return p["calls"]
+
+    def where(self, p: dict, about: str) -> str:
+        c = p["chapter"]
+        pages = f"pp. {p['from']}–{p['to']}" if p["to"] > p["from"] else f"p. {p['to']}"
+        name = "" if not c["n"] else f", chapter {c['n']}" + (f", {c['en']}" if c["en"] != p["en"] else "")
+        return f"Volume {'I' * c['vol']}{name} · {pages}"
+
+    def write(self, name: str, head: str, body: str) -> None:
+        body = re.sub(r'<p class="contents"></p>\n', "", body)
+        body = re.sub(r">\w+_(\w+)</a>", r">\1</a>", body)                                       # the number of a note as it is printed
+        body = re.sub(r"note (\d+)_(\w+)(, p\. \d+)?", r"note \2, p. \1", body)
+        body = re.sub(r'id="u(\d+)" data-label="§ \d+, (p\. \w+)"', r'id="u\1" data-label="row \1, \2"', body)
+        body = re.sub(r'<span class="cnt">§§? ', '<span class="cnt">pp. ', body)
+        super().write(name, head, body)
+
+    def label(self, p: dict) -> str:
+        return f"Vol. {'I' * p['vol']}, ch. {p['chapter']['n']}" if p["chapter"]["n"] else f"Vol. {'I' * p['vol']}, {p['en']}"
+
+    def index(self) -> None:
+        """The chapters of both volumes are numbered from I: the line under the name says the volume."""
+        plan = self.plan
+        self.plan = [{**c, "de": f"Volume {'I' * c['vol']} · {c['de']}"} for c in plan]
+        for p in self.layout:                                                # the kit finds the pages of a chapter by its object
+            p["chapter"] = self.plan[plan.index(p["chapter"])]
+        super().index()
+
+    def work(self) -> dict:
+        first = next((p for p in self.pages if p["chapter"]["n"]), self.pages[0])
+        return {
+            "schema": 1, "slug": self.SLUG, "order": 73, "kind": "translation", "source_lang": "de",
+            "title": f"Wilhelm Bacher, *{GERMAN}*", "short_title": f"*{GERMAN}*", "author": "Wilhelm Bacher (1850–1913)",
+            "status_label": self.status("Complete · two volumes"),
+            "start": first["file"], "start_label": first["en"],
+            "summary": "The aggadah of the Tannaim, sage by sage, from Hillel to Judah the Prince (Strassburg, 1890–1903): the German text with its notes and an English translation.",
+            "base_edition": {"label": "Strassburg: vol. I, 2nd ed., 1903; vol. II, 1890; scan: Internet Archive", "scan_url": ITEM.format(vol=1), "scan_rights": {"name": "public domain"}},
+            "method": "German text from Igor Mendel Itkin (ed.), Wilhelm Bacher – digital transcriptions (version 1.0.1, 2026, CC BY 4.0), "
+                      "compared with the scan and corrected; English translation with AI models.",
+            "cite": f"Wilhelm Bacher, *{GERMAN}*, German text with English translation, ed. Ezra Brand. Open Seforim",
+            "url": f"https://openseforim.org/{self.SLUG}/", "repo": f"https://github.com/openseforim/{self.SLUG}",
+            "licence": {"name": "CC BY-SA 4.0 (texts and translations); code: MIT", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}}
+
+
+if __name__ == "__main__":
+    Bacher(ROOT).main()

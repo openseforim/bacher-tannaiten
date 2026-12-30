@@ -1,0 +1,8 @@
+__pycache__/
+logs/
+data/pieces/
+data/sample/
+docs/*.html
+docs/work.json
+LOCAL.md
+new-reader.json

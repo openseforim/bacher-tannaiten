@@ -1,0 +1,96 @@
+"""data/plan.json (the chapters), data/layout.json (the pages of the site) and data/images.json, from Itkin's edition, which stays outside
+the repository; the build reads only the files.
+
+  py -3.13 scripts/plan.py
+
+One section of the edition is a chapter, or one sage of a chapter that has several. A page of the site is one long section or a run of short
+ones of the same chapter, at most PAGE words. from, to = the printed pages. The names here are the names that the English uses."""
+import json
+import re
+
+from pieces import ROOT, WORK, itkin, source
+
+PAGE = 9000
+OFFSET = {1: 10, 2: 12}                                  # number of the image file = printed page + OFFSET
+# Itkin's number -> slug, English name. The short sections of volume II (71-136) get their names when their turn comes.
+NAMES = {
+    1: ("preface-1", "Preface"), 3: ("hillel", "Hillel"), 4: ("schools", "The schools of Hillel and Shammai"), 5: ("yohanan-ben-zakkai", "Yoḥanan ben Zakkai"),
+    6: ("ch-4", "The contemporaries and disciples of Yoḥanan ben Zakkai"), 7: ("zadok", "Zadok"), 8: ("eleazar-ben-zadok", "Eleazar ben Zadok"),
+    9: ("hanina-deputy", "Ḥanina, the deputy high priest"), 10: ("nehunya", "Neḥunya ben ha-Kanah"), 11: ("nahum", "Naḥum of Gimzo"), 12: ("ben-petura", "Ben Petura"),
+    13: ("eliezer-ben-jacob", "Eliezer ben Jacob"), 14: ("yose-ha-kohen", "Yose ha-Kohen"), 15: ("eleazar-ben-arakh", "Eleazar ben Arakh"), 16: ("gamaliel-2", "Gamaliel II"),
+    17: ("eliezer", "Eliezer ben Hyrcanus"), 18: ("eliezer-and-joshua", "Eliezer ben Hyrcanus and Joshua ben Ḥananiah"), 19: ("joshua", "Joshua ben Ḥananiah"),
+    20: ("eleazar-of-modiin", "Eleazar of Modi'in"), 21: ("eleazar-ben-azariah", "Eleazar ben Azariah"), 22: ("ishmael", "Ishmael ben Elisha"), 23: ("akiva", "Akiva ben Joseph"),
+    24: ("ch-13", "The contemporaries and older disciples of Akiva"), 25: ("tarfon", "Tarfon"), 26: ("yose-the-galilean", "Yose the Galilean"), 27: ("yohanan-ben-nuri", "Yoḥanan ben Nuri"),
+    28: ("eleazar-hisma", "Eleazar Ḥisma"), 29: ("samuel-ha-katan", "Samuel ha-Katan"), 30: ("hanina-ben-antigonus", "Ḥanina ben Antigonus"), 31: ("judah-ben-betera", "Judah ben Betera"),
+    32: ("mattiah-ben-heresh", "Mattiah ben Ḥeresh"), 33: ("hananiah-nephew", "Ḥananiah, the nephew of Joshua"), 34: ("yose-ben-durmaskit", "Yose ben Durmaskit"),
+    35: ("hanina-ben-teradyon", "Ḥanina ben Teradyon"), 36: ("yose-ben-kisma", "Yose ben Kisma"), 37: ("eleazar-ben-perata", "Eleazar ben Perata"), 38: ("judah-ben-bava", "Judah ben Bava"),
+    39: ("ben-azzai", "Shimon ben Azzai"), 40: ("ben-zoma", "Shimon ben Zoma"), 41: ("elisha-ben-avuyah", "Elisha ben Avuyah"), 42: ("hananiah-ben-hakhinai", "Ḥananiah ben Ḥakhinai"),
+    43: ("hanina-ben-gamaliel", "Ḥanina (Ḥananiah) ben Gamaliel"), 44: ("hananiah-ben-judah", "Ḥananiah ben Judah"), 45: ("eleazar-of-bartota", "Eleazar ben Judah of Bartota"),
+    46: ("levitas", "Levitas of Yavneh"), 47: ("shimon-ha-timni", "Shimon ha-Timni"), 48: ("shimon-of-shikmona", "Shimon of Shikmona"), 49: ("hidka", "Ḥidka"),
+    50: ("shimon-ben-tarfon", "Shimon ben Tarfon"), 51: ("yohanan-ben-beroka", "Yoḥanan ben Beroka"), 52: ("appendix-1", "Appendix I"),
+    53: ("appendix-2", "Appendix II: Aggadah as one of the three branches of ancient Jewish tradition"), 54: ("corrections-1", "Corrections and additions"),
+    57: ("preface-2", "Preface"), 58: ("meir", "Meir"), 59: ("shimon-bar-yohai", "Shimon bar Yoḥai"), 60: ("yose-ben-halafta", "Yose ben Ḥalafta"), 61: ("judah-bar-ilai", "Judah bar Ilai"),
+    62: ("judah-and-nehemiah", "Judah and Nehemiah"), 63: ("eleazar-ben-shammua", "Eleazar ben Shammua"), 64: ("eliezer-ben-jacob-2", "Eliezer ben Jacob II"),
+    65: ("eliezer-ben-yose", "Eliezer, the son of Yose the Galilean"), 66: ("joshua-ben-korha", "Joshua ben Korḥa"), 67: ("shimon-ben-gamaliel-2", "Shimon ben Gamaliel II"),
+    68: ("school-of-ishmael", "From the school of Ishmael"), 69: ("josiah-and-jonathan", "Josiah and Jonathan"), 70: ("ch-2-13", "Other Tannaim of the first period after Hadrian"),
+    90: ("ch-2-14", "The sons of Akiva's disciples"), 97: ("shimon-ben-eleazar", "Shimon ben Eleazar"), 98: ("nathan", "Nathan"), 99: ("judah-the-prince", "Judah the Prince"),
+    100: ("ch-2-18", "The contemporaries of Judah the Prince"), 112: ("ch-2-19", "Tannaim of various and uncertain times"), 137: ("additions-2", "Additions to the first volume"),
+}
+# a long section in parts for several agents: number -> the last paragraph of each part but the last; slug-1, slug-2, ... on one page
+CUTS = {5: [6]}
+LEFT_OUT = {2, 55, 56, 138, 139}                         # tables of contents and indexes
+FRONT, BACK = {1, 57}, {52, 53, 54, 137}
+ROMAN = re.compile(r"^([IVX]+)\. ")
+
+
+def lines(rows: list) -> str:
+    return "[\n" + ",\n".join(" " + json.dumps(r, ensure_ascii=False) for r in rows) + "\n]\n"
+
+
+def main() -> None:
+    chapters, parts = [], []
+    for n in itkin():
+        if n in LEFT_OUT:
+            continue
+        d, vol = source(str(n)), 1 if n < 56 else 2
+        de = re.sub(r"<[^>]+>|\^\{\w+\}\)|\[p\. \w+\]", "", d["main"][0]["text"]).strip().rstrip(".")
+        words = sum(WORK.words(x["text"]) for x in d["main"] + d["notes"])
+        pages = [int(p) for x in d["main"] for p in [x["page"], *WORK.PAGE.findall(x["text"])] if str(p).isdigit()] or [0]
+        m = None if n in BACK | FRONT else ROMAN.match(de)
+        de = "Vorwort" if n in FRONT else re.sub(r"^(?:[IVX]+|\d+)\. ", "", de)
+        slug, en = NAMES.get(n, (f"s{n:03}", de))
+        if m or n in BACK | FRONT:
+            chapters.append({"vol": vol, "n": m[1] if m else "", "de": de, "en": en, "parts": []})
+        sections = [[slug, str(n), words]]
+        if n in CUTS:
+            ends, sections = [0, *CUTS[n], len(d["main"])], []
+            for k, (lo, hi) in enumerate(zip(ends, ends[1:]), 1):
+                part = WORK.raw(f"{n}@{lo + 1}-{hi}")
+                sections.append([f"{slug}-{k}", f"{n}@{lo + 1}-{hi}", sum(WORK.words(x["text"]) for x in part["main"] + part["notes"])])
+        parts.append((chapters[-1], {"sections": sections, "n": n, "slug": slug, "de": de, "en": en, "from": min(pages), "to": max(pages), "words": words}))
+    layout, last = [], None
+    for c, p in parts:
+        if last and last["c"] is c and sum(s[2] for s in last["sections"]) + p["words"] <= PAGE:
+            last["sections"] += p["sections"]
+            last["to"] = max(last["to"], p["to"])
+            last["names"].append((p["en"], p["de"]))
+        else:
+            last = {"c": c, "file": p["slug"], "key": p["slug"], "sub": 0, "vol": c["vol"], "from": p["from"], "to": p["to"], "sections": p["sections"], "names": [(p["en"], p["de"])]}
+            layout.append(last)
+    for x in layout:
+        c, names = x.pop("c"), x.pop("names")
+        if len(names) > 1 and names[0][0] == c["en"]:                        # the heading of a chapter with several sages is no sage
+            names = names[1:]
+        en, de = ((names[0][k] if len(names) == 1 else f"{names[0][k]} – {names[-1][k]}") for k in (0, 1))
+        c["parts"].append({"key": x["key"], "letter": "", "de": de, "en": en, "from": x["from"], "to": x["to"], "words": sum(s[2] for s in x["sections"])})
+    last_page = {v: max(x["to"] for x in layout if x["vol"] == v) for v in OFFSET}
+    images = {str(v): {str(p): p + o for p in range(1, last_page[v] + 1)} for v, o in OFFSET.items()}
+    for name, text in (("plan", lines(chapters)), ("layout", lines(layout)), ("images", json.dumps(images) + "\n"), ("page-starts", "[]\n")):
+        (ROOT / f"data/{name}.json").write_text(text, "utf-8", newline="\n")
+    for x in layout:
+        print(f"{x['vol']} {x['file']:22} pp. {x['from']}-{x['to']} {sum(s[2] for s in x['sections']):6} {[s[1] for s in x['sections']]}")
+    print(f"{len(chapters)} chapters, {len(layout)} pages, {sum(s[2] for x in layout for s in x['sections']):,} words")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,561 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": 1,
+   "sec": 3,
+   "para": 1,
+   "text": "<b>I. Hillel.</b>"
+  },
+  {
+   "type": "body",
+   "page": 1,
+   "sec": 3,
+   "para": 2,
+   "text": "Das Leben und die Aussprüche <i>Hillels</i> sind zu häufig Gegenstand wissenschaftlicher Darstellung gewesen^{1_1}), als daß es nöthig wäre, dieselben auch hier auf's neue und im Zusammenhange zu behandeln."
+  },
+  {
+   "type": "body",
+   "page": 1,
+   "sec": 3,
+   "para": 2,
+   "text": "Nur als Schrifterklärer, insbesondere als Urheber agadischer Auslegungen, hat Hillel an der Spitze dieser Darstellung der Agada der Tannaiten seine Stelle erhalten; die nicht zahlreichen Sätze, welche die Traditionslitteratur nach dieser Richtung von ihm aufbewahrt hat, bilden die Grundlage des gegenwärtigen Abschnittes."
+  },
+  {
+   "type": "body",
+   "page": 1,
+   "sec": 3,
+   "para": 2,
+   "text": "Nicht nur weil Hillel der Erste ist, von dem die Ueberlieferung Schriftdeutungen unter seinem Namen erhalten hat, gebührt ihm dieser hervorragende Platz in der Geschichte der altjüdischen Bibelexegese, sondern vor allem auch, weil er der eigentliche Begründer jener Schriftgelehrsamkeit war, deren Ergebnisse uns in dem halachischen und agadischen Midrasch der in letzter Reihe auf Hillel zurückweisenden palästinensischen Schulen erhalten sind."
+  },
+  {
+   "type": "body",
+   "page": 1,
+   "sec": 3,
+   "para": 2,
+   "text": "Zwar werden schon seine Lehrer <i>Schemaja</i> und <i>Abtalion</i> in einem merkwürdigen Berichte^{1_2}), der den Stempel der Echtheit an sich trägt, als die großen Schriftausleger^{1_3}) bezeichnet, [p. 2] und es ist selbstverständlich, daß Hillel ihren Vorträgen <e n=\"5\"></e> viel Anregung und Belehrung auch für die Behandlung der heiligen Schrift zu verdanken hatte; aber für die epochemachende Stelle, welche ihm in Bezug auf die letztere anzuweisen ist, zeugt zur Genüge die Thatsache, daß die Regeln des exegetischen Verfahrens, die sogenannten „Maaße“, d. h. <i>Normen</i>^{2_1}), von Hillel zuerst festgesetzt und mit Bewußtsein angewendet wurden."
+  },
+  {
+   "type": "body",
+   "page": 2,
+   "sec": 3,
+   "para": 2,
+   "text": "Daß Hillel schon vor seiner palästinensischen Lehrzeit in selbständiger Weise die Schrift auslegte, entnehmen wir der im jerusalemischen Talmud^{2_2}) zu lesenden und auch sonst bestätigten^{2_3}) Angabe, daß die nächste Veranlassung, nach Palästina zu ziehen, für den Babylonier Hillel in der Ungewißheit geboten war, ob seine halachischen Erklärungen dreier Schriftstellen auch mit der im Mutterlande überlieferten Satzung übereinstimmten^{2_4})."
+  },
+  {
+   "type": "body",
+   "page": 2,
+   "sec": 3,
+   "para": 2,
+   "text": "Die exegetische [p. 3] Methode, wie sie Hillel in einem bestimmten Falle öffentlich zur <e n=\"6\"></e> Geltung brachte^{3_1}), tritt in dem Berichte hierüber als neu auf und war so wenig anerkannt, daß er die Gegner von der Wahrheit seiner Ansicht erst dann überzeugt, als er dieselbe nach der exegetischen Begründung als auch von den Lehrern Schemaja und Abtalion überkommen hinstellt^{3_2})."
+  },
+  {
+   "type": "body",
+   "page": 3,
+   "sec": 3,
+   "para": 2,
+   "text": "Den Sieg, den Hillel über die <i>Bene Bathyra</i> davontrug, war zugleich ein Sieg seiner Methode, und obwohl er höchstens drei seiner sieben Regeln damals zur Anwendung brachte, wird dies hinsichtlich aller behauptet^{3_3}); man datirt eben gewissermaßen die Proclamation seiner Methode von dem Tage, an welchem dieselbe zur Herrschaft gelangt war."
+  },
+  {
+   "type": "body",
+   "page": 3,
+   "sec": 3,
+   "para": 2,
+   "text": "Wie diese Methode von ihrem Begründer gehandhabt wurde, das sehen wir nur noch an einigen wenigen Beispielen, bei denen wir Hillels Auslegungen unter seinem Namen kennen lernen^{3_4})."
+  },
+  {
+   "type": "body",
+   "page": 3,
+   "sec": 3,
+   "para": 2,
+   "text": "Gewiß ist Vieles, was ursprünglich von ihm herrührt, anonym oder unter dem Namen eines späteren Gesetzlehrers in die Litteratur gekommen."
+  },
+  {
+   "type": "body",
+   "page": 3,
+   "sec": 3,
+   "para": 3,
+   "text": "Von der <i>agadischen</i> Schriftdeutung Hillels haben wir <e n=\"7\"></e> ebenfalls nicht viele bezeugte Beispiele, aber sie genügen, um sein Verfahren zu kennzeichnen."
+  },
+  {
+   "type": "body",
+   "page": 3,
+   "sec": 3,
+   "para": 3,
+   "text": "Es sind fast durchaus in ungezwungener [p. 4] Weise sich darbietende biblische Belege zu selbständigen <i>Sentenzen</i>, zu einigen jener berühmten Kernsprüche, in welchen die reiffste Lebensweisheit den knappsten und angemessensten Ausdruck gefunden hat."
+  },
+  {
+   "type": "body",
+   "page": 4,
+   "sec": 3,
+   "para": 3,
+   "text": "Von dem bekanntesten dieser Sprüche, mit dem er einem angehenden Proselyten das Hauptprinzip der jüdischen Lehre anzeigt^{4_1}), wird es zwar nicht ausdrücklich gesagt, aber es ist leicht denkbar, daß er ihn ebenfalls mit einem biblischen Satze begründete."
+  },
+  {
+   "type": "body",
+   "page": 4,
+   "sec": 3,
+   "para": 3,
+   "text": "„Was dir unlieb ist, das thue auch deinem Nächsten nicht.“"
+  },
+  {
+   "type": "body",
+   "page": 4,
+   "sec": 3,
+   "para": 3,
+   "text": "Dieses Wort ist nichts anderes, als die negative Ausdrucksweise für das biblische: „Liebe deinen Nächsten wie dich selbst“ (Lev. 19, 18)^{4_2}), und zwar mit Berücksichtigung des ungewöhnlichen ל in לרעך^{4_3})."
+  },
+  {
+   "type": "body",
+   "page": 4,
+   "sec": 3,
+   "para": 3,
+   "text": "(Nur nebenbei sei bemerkt, daß die Antwort einem Heiden, der Jude werden will, gegeben wird, Hillel also unter dem Nächsten nicht den Volksgenossen, sondern den Nebenmmenschen verstanden hat)."
+  },
+  {
+   "type": "body",
+   "page": 4,
+   "sec": 3,
+   "para": 3,
+   "text": "Und wirklich nennt später <i>Akiba</i> dieses Bibelwort selbst den großen Grundsatz der jüdischen Lehre“^{4_4}), indem er so den Gedanken Hillels in anderer Form ausspricht^{4_5})."
+  },
+  {
+   "type": "body",
+   "page": 4,
+   "sec": 3,
+   "para": 3,
+   "text": "Aehnlich hat <i>Zadok</i>, nicht lange nach Hillels Tode [p. 5] den aramäischen Ausspruch Hillels (Aboth 1, 13:) „Wer sich der <e n=\"8\"></e> Krone bedient, kommt um“ in hebräische Worte umgesetzt^{5_1})."
+  },
+  {
+   "type": "body",
+   "page": 5,
+   "sec": 3,
+   "para": 3,
+   "text": "Die Worte, welche Hillel, mit Anlehnung an Exod. 20, 24, beim Feste des Wasserschöpfens sprach^{5_2}), werden von einer andern Quelle in anderer Reihenfolge dem <i>Eliezer</i> b. <i>Jakob</i>, einem Zeitgenossen Zadoks, zugeschrieben^{5_3})."
+  },
+  {
+   "type": "body",
+   "page": 5,
+   "sec": 3,
+   "para": 3,
+   "text": "Es scheint auch hier stattgefunden zu haben, was wir noch oft zu bemerken Gelegenheit haben werden, daß ein Ausspruch, anstatt seinem Urheber, seinem Tradenten zugeeignet wird."
+  },
+  {
+   "type": "body",
+   "page": 5,
+   "sec": 3,
+   "para": 4,
+   "text": "Gleich der zuletzt erwähnten Sentenz Hillels finden wir auch andere, die einen selbständigen Gedanken in selbständiger Form enthalten, aber zum Schlusse auf eine biblische Belegstelle hinweisen."
+  },
+  {
+   "type": "body",
+   "page": 5,
+   "sec": 3,
+   "para": 4,
+   "text": "So auf Koheleth 3, 4 der nur einmal^{5_4}) vorkommende Spruch: „Erscheine nicht nackt, erscheine nicht bekleidet, erscheine nicht stehend, erscheine nicht lachend, erscheine nicht weinend“; dieser Spruch ist wahrscheinlich nichts anderes, als Ausführung der kürzeren Sentenz: „Sondere dich nicht von der Gesammtheit ab!“^{5_5}) —"
+  },
+  {
+   "type": "body",
+   "page": 5,
+   "sec": 3,
+   "para": 4,
+   "text": "Auf Psalm 113, 5, 6 stützt sich in ziemlich freier Weise der die Demuth empfehlende Satz^{5_6}): „Meine Erniedrigung [p. 6] ist meine Erhöhung und meine Erhöhung ist meine Erniedrigung“^{6_1}). <e n=\"9\"></e> —"
+  },
+  {
+   "type": "body",
+   "page": 6,
+   "sec": 3,
+   "para": 4,
+   "text": "Mit Prov. 11, 24 und Psalm 119, 126 wird die Erläuterung zu einem Spruche begründet, der in der beliebten antithetischen Weise Hillels das Ausstreuen der Belehrung von der herrschenden Empfänglichkeit für dieselbe abhängig macht^{6_2})."
+  },
+  {
+   "type": "body",
+   "page": 7,
+   "sec": 3,
+   "para": 5,
+   "text": "Anwendung von Bibelsätzen ohne Beziehung auf einen Sittenspruch finden wir ebenfalls von Hillel überliefert."
+  },
+  {
+   "type": "body",
+   "page": 7,
+   "sec": 3,
+   "para": 5,
+   "text": "Das Psalmwort „Gelobt sei Gott, jeglichen Tag lädt er uns auf“ (Psalm 68, 20) citirte er, um zu begründen, warum er nicht gleich Schammai schon vom ersten Tage der Woche an für den Sabbath <e n=\"10\"></e> sorgte^{7_1})."
+  },
+  {
+   "type": "body",
+   "page": 7,
+   "sec": 3,
+   "para": 5,
+   "text": "Wenn er des Weges kommend Geschrei in der Stadt vernahm, drückte er mit den Worten von Psalm 112, 7 seine Zuversicht aus, daß jenes nicht von seinem Hause herrühre^{7_2})."
+  },
+  {
+   "type": "body",
+   "page": 7,
+   "sec": 3,
+   "para": 6,
+   "text": "Eines der wichtigsten Elemente der Agada, das Gleichniß (Maschal), ist auch bei Hillel anzutreffen, in zwei Gesprächen mit seinen Schülern, welche der spätere Midrasch zu Leviticus aufbewahrt hat^{7_3})."
+  },
+  {
+   "type": "body",
+   "page": 7,
+   "sec": 3,
+   "para": 6,
+   "text": "In dem einen sagte er: Wie die Königsbilder im Theater und Circus von dem, dessen Obhut sie übergeben sind, reingehalten und abgespült werden müssen, so ist auch das Baden des Körpers eine Pflicht für den Menschen, der im Bilde des allmächtigen Königs geschaffen wurde. —"
+  },
+  {
+   "type": "body",
+   "page": 7,
+   "sec": 3,
+   "para": 6,
+   "text": "Wie hier die Pflege des Körpers, begründet er im andern Gleichniß die Pflege der Seele, die nur ein Gast auf Erden sei, dem Aufmerksamkeit zugewendet werden müsse; „heute weilt sie noch im Körper, morgen ist sie nicht mehr hier“^{7_4})."
+  },
+  {
+   "type": "body",
+   "page": 8,
+   "sec": 3,
+   "para": 7,
+   "text": "Im babylonischen Talmud^{8_1}) werden zwei exegetische Gespräche zwischen Hillel und <i>Bar Hê Hê</i> gebracht; in dem einen^{8_2}) fragt Letzterer, wie das auffallende Wort להמנות, Kohel. 1, 15 zu verstehen sei, in dem andern wünscht er Aufklärung über <e n=\"11\"></e> die scheinbare Tautologie in Maleachi 3, 18. Es ist kein Grund an der Echtheit dieser beiden mit so genauer Einkleidung überlieferten Schrifterklärungen Hillels zu zweifeln."
+  },
+  {
+   "type": "body",
+   "page": 8,
+   "sec": 3,
+   "para": 7,
+   "text": "Der Fragesteller ist jener Ben Hê Hê^{8_3}), dessen kurze Sentenz den Mischnatractat Aboth beschließt: „Der Mühe gemäß ist der Lohn“^{8_4})."
+  },
+  {
+   "type": "body",
+   "page": 8,
+   "sec": 3,
+   "para": 7,
+   "text": "Nun lesen wir anderwärts^{8_5}), daß dieser eines Hillel nicht unwürdige Spruch diesem selbst zugeschrieben wurde; und zwar wird dabei berichtet, er habe denselben von rohen Getreidehändlern als unhöflichen Bescheid auf eine berechtigte Frage erhalten, hernach hätte er die Rohen zum Guten bekehrt^{8_6})."
+  },
+  {
+   "type": "body",
+   "page": 8,
+   "sec": 3,
+   "para": 7,
+   "text": "Das ist also eine der <i>Proselyten</i>-Anekdoten, die über Hillel noch bei der späten Nachwelt umliefen."
+  },
+  {
+   "type": "body",
+   "page": 8,
+   "sec": 3,
+   "para": 7,
+   "text": "Ein Proselyt war aber nach einer Schulüberlieferung auch Ben Hê Hê, und zwar seien er und <i>Ben Bag Bag</i> eine und dieselbe Person gewesen^{8_7}); eine Sentenz des Letztern, ebenfalls aramäisch, steht unmittelbar vor der Ben Hê Hê's am Schluß des Aboth-Tractates, und auch diese wird in Aboth di R. Nathan Hillel selbst zugewiesen."
+  },
+  {
+   "type": "body",
+   "page": 8,
+   "sec": 3,
+   "para": 7,
+   "text": "Ben Hê Hê war also höchst wahrscheinlich ein Proselyt, den Hillel in's Judenthum einführte und dessen zwei Sentenzen bald unter zwei [p. 9] verschiedenen, aber ähnlichen Namen von ihm selbst, bald von Hillel hergeleitet wurden."
+  },
+  {
+   "type": "body",
+   "page": 9,
+   "sec": 3,
+   "para": 7,
+   "text": "Was aber der Sinn und Ursprung jener sonderbaren Namen sei, das läßt sich vielleicht noch mit Hilfe einer andern Hillel'schen Bekehrungsgeschichte ergründen. <e n=\"12\"></e> Nach dieser hätte er einen Neophyten dadurch von der Wahrheit der mündlichen Lehre überzeugt, daß er ihm bei der Unterweisung im hebräischen Alphabet handgreiflich bewies, daß selbst die Kenntniß der Buchstaben ohne den Glauben an die mündlich überlieferte Bedeutung derselben unmöglich wäre^{9_1})."
+  },
+  {
+   "type": "body",
+   "page": 9,
+   "sec": 3,
+   "para": 7,
+   "text": "Wie wäre es nun, wenn dieser dermaßen überführte Proselyte den Namen Bar Hê Hê erhielt, was soviel besagte als „derjenige, der das Hê ein Hê nennt“, oder auch den Namen Bag Bag, der noch genauer der angeführten Anekdote entspricht, indem er anzeigt, daß der betreffende Proselyt dadurch überzeugt wurde, daß die Reihenfolge der Buchstaben wie ihre Aussprache aus der Ueberlieferung gelernt wird, daß Beth-Gimmel immer Beth-Gimmel sei."
+  },
+  {
+   "type": "body",
+   "page": 9,
+   "sec": 3,
+   "para": 7,
+   "text": "Wie im Alphabet wird Hillel den Bekehrten auch in der heiligen Schrift unterwiesen haben, wobei dieser die erwähnten Fragen an ihn richtet^{9_2}) Der Bericht des babylonischen Talmud, wenn auch durch keine Parallelstelle unterstützt^{9_3}) und auch nicht als Baraitha bezeichnet, kann demnach als glaubwürdig betrachtet werden."
+  },
+  {
+   "type": "body",
+   "page": 9,
+   "sec": 3,
+   "para": 8,
+   "text": "Als apokryph muß man eine ganz vereinzelt dastehende agadische Bemerkung zu I Sam. 28, 19 ansehen, welche ein pseudepigraphisches Agadawerk^{9_4}) mit Hillels Namen überliefert, obwohl [p. 10] die darin enthaltene Sentenz und die Ungezwungenheit der Auffassung seine Urheberschaft wenn nicht beweisen kann, so doch als nicht unmöglich erscheinen läßt."
+  },
+  {
+   "type": "body",
+   "page": 10,
+   "sec": 3,
+   "para": 9,
+   "text": "In einem mystischen Midraschwerke^{10_1}) wird Hillel als derjenige <e n=\"13\"></e> genannt, der die Kenntniß des Gottesnamens von Esra her den späteren Gelehrten überlieferte^{10_2})."
+  },
+  {
+   "type": "body",
+   "page": 10,
+   "sec": 3,
+   "para": 9,
+   "text": "Seine Aussprüche boten sonst keinen Anhalt, um ihn gleich anderen älteren Tannaiten zum Träger und Vertreter der Geheimlehre zu machen."
+  },
+  {
+   "type": "body",
+   "page": 10,
+   "sec": 3,
+   "para": 9,
+   "text": "Eine schlecht bezeugte Ueberlieferung^{10_3}) erzählt von ihm, er habe außer allen Sprachen auch die geheime Rede der leblosen Welt, der Pflanzen und Thiere so wie die der Geister und Gleichnißreden (Fabeln) gewußt^{10_4})."
+  },
+  {
+   "type": "body",
+   "page": 10,
+   "sec": 3,
+   "para": 9,
+   "text": "Doch ist diese Angabe, wie es scheint, nur von einem verherrlichenden Ausspruche über die Kenntnisse Jochanan b. Zakkais^{10_5}) auf Hillel übertragen worden."
+  },
+  {
+   "type": "body",
+   "page": 10,
+   "sec": 3,
+   "para": 10,
+   "text": "Zum Schlusse sei noch bemerkt, daß die Aussprüche Hillels theils hebräisch, theils aramäisch, zum Theil aber in beiden <e n=\"14\"></e> [p. 11] Sprachen^{11_1}) überliefert wurden."
+  },
+  {
+   "type": "body",
+   "page": 11,
+   "sec": 3,
+   "para": 10,
+   "text": "Von seinen vier Hauptsentenzen heißt es in Aboth di R. Nathan^{11_2}) mit Anspielung auf seine Heimat, daß er sie im babylonischen Idiome gesagt habe."
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{1_1})",
+   "page": 1,
+   "text": "Vgl. außer den betreffenden Abschnitten in den Werken von <i>Frankel</i>, <i>Weiß</i>, <i>Graetz</i>, <i>Derenbourg</i>: J. <i>Kämpf</i>, Hillel der ältere im IX. und X. Jahrgang des Orients; J. <i>Trenel</i>, Vie de Hillel l'Ancien im Rapport sur la Sit. mor. du Seminaire Isr., Paris 1867; G. <i>Goitein</i>, Das Leben und Wirken des Patriarchen Hillel, in Berliners Magazin für die Wiss. des Judenthums, XI, 1—16, 49—87."
+  },
+  {
+   "marker": "^{1_2})",
+   "page": 1,
+   "text": "Pesachim 70 b."
+  },
+  {
+   "marker": "^{1_3})",
+   "page": 1,
+   "text": "דרשנים גדולים. Eine agadische Controverse zu Exod. 14, 15 zwischen Sch. und Abt. hat Mechiltha z. St. (29 b) aufbewahrt."
+  },
+  {
+   "marker": "^{2_1})",
+   "page": 2,
+   "text": "שבע מדות דרש הלל הזקן לפני בני בתירא. Tosefta Sanh. c. 7, Ende; Sifrâ Einleitung, Ende; Aboth di Rabbi Nathan c. 37. S. <i>Graetz</i> in Frankels Monatsschrift, I. Band, S. 156 ff."
+  },
+  {
+   "marker": "^{2_2})",
+   "page": 2,
+   "text": "Pesachim 33 a: על ג' דברים עלה הלל מבבל. Eine von der gewöhnlichen Auffassung abweichende Erklärung dieser Stelle giebt <i>Geiger</i>, Jüdische Zeitschrift II, 46 ff."
+  },
+  {
+   "marker": "^{2_3})",
+   "page": 2,
+   "text": "In Tosefta Negaim c. 1 Ende wird nach Mittheilung der ersten der drei Auslegungen bemerkt: וזה אחד מן הדברים שעליהם עלה הלל מבבל. In Sifrâ, Tazria c. 9, Ende bloß: על הדבר הזה עלה הלל מבבל. (Vgl. <abbr t=\"W. Bacher, Die Agada der palästinensischen Amoräer, Bd. I–III (Straßburg 1892–1899)\">Die Agada der pal. Amoräer</abbr> I, 478, 1)."
+  },
+  {
+   "marker": "^{2_4})",
+   "page": 2,
+   "text": "Es wird auch ausdrücklich bemerkt, daß diese Uebereinstimmung stattfand: ודרש והסכים ועלה וקבל הלכה. (Vgl. was Tarphon zu Akiba sagt: ואתה דורש ומסכים לשמועה, Sifrâ zu Lev. 1, 5; Zebachim 13 a). Ueber הסכים s. auch: Die älteste Terminologie der jüdischen Schriftauslegung, S. 132. — Nur die in der vorigen Anmerkung erwähnte Auslegung wird auch anderwärts im Namen Hillels tradirt; sie betrifft Lev. 13, 17. Die zweite, in welcher der Widerspruch zwischen Exodus 12, 5 und Deut. 16, 2 gelöst wird, wird durch <i>Rab</i>, wenn auch mit anderer Wendung, dem Zeitgenossen Hillels, <i>Jehuda</i> b. <i>Dorotheos</i> zugeschrieben, b. Pesachim 70 b; im Sifrê zu Deuteron. § 129 lesen wir sie anonym, und in Mechiltha zu 12, 5 (4 b) bildet sie die Grundlage der Controverse zwischen <i>Josia</i> und <i>Jonathan</i>, den Schülern Ismaels, jedoch ohne daß sie besonders mitgetheilt würde; jedoch wird in der von <i>Hoffmann</i> (in der Hildesheimer-Jubelschrift) edirten Mechiltha zu Deut. 16, 2 <i>Ismael</i> als ihr Autor genannt. Die dritte Auslegung, eine Ausgleichung zwischen Exod. 12, 15 und Deut. 16, 8, wird in der Mechiltha z. St. (8 b) anonym als „andere Ansicht“ (דבר אחר) gebracht (ebenso in der Mechiltha zu Deuteron.), in Sifrê z. St. (§ 134) dem R. <i>Simon</i> zugeschrieben, wofür in der Baraitha des bab. Talmuds Menachoth 66a, <i>Simon</i> b. <i>Eleazar</i>."
+  },
+  {
+   "marker": "^{3_1})",
+   "page": 3,
+   "text": "S. <a r=\"here:2_1\">S. 2, Anm. 1</a>."
+  },
+  {
+   "marker": "^{3_2})",
+   "page": 3,
+   "text": "J. Pesach. l. l. אעפ\"י שהיה יושב ודורש להן כל היום לא קיבלו ממנו עד שאמר להן יבוא עלי כך שמעתי משמעיה ואבטליון. In Tosefta Pesachim c. 4 kürzer: ועוד מקובלני מרבותיי. Der sonst vollständigere Bericht des jerus. Talmuds erzeugt den Schein, als ob die Bene Bathyra die Beweiskraft der Deduktionsregeln Hillels zwar anerkannt (vgl. A. <i>Krochmal</i>, Chaluz II 93), aber ihre Anwendbarkeit auf den vorliegenden Fall bestritten hätten. Doch zeigt die Vergleichung mit den Versionen in der Tosefta und in der babylonischen Baraitha (Pesach. 66a), daß die Einwände der Gegner nicht einen ursprünglichen Bestandtheil des Berichtes gebildet hatten."
+  },
+  {
+   "marker": "^{3_3})",
+   "page": 3,
+   "text": "S. <abbr t=\"I. H. Weiß, Dor Dor we-Dorschaw (Zur Geschichte der jüdischen Tradition), Wien 1871–1891\"><i>Weiß</i></abbr> I, 165."
+  },
+  {
+   "marker": "^{3_4})",
+   "page": 3,
+   "text": "Sie sind zusammengestellt bei <abbr t=\"I. H. Weiß, Dor Dor we-Dorschaw (Zur Geschichte der jüdischen Tradition), Wien 1871–1891\"><i>Weiß</i></abbr> I, 170."
+  },
+  {
+   "marker": "^{4_1})",
+   "page": 4,
+   "text": "Sabb. 31a, דעלך סני לחברך לא תעביד, mit dem Nachsatze: „Dies ist die ganze Lehre, das Uebrige ist nur Erläuterung.“ In der zweiten Version des Aboth di R. Nathan c. 26 (ed Schechter p. 53) ist es <i>Akiba</i>, der Jemandem auf die Bitte, ihn die ganze Thora auf einmal zu lehren (למדני כל התורה כלה כאחת), antwortet: הוא כללה של תורה מה דאת סני לגרמך לחברך לא תעביד. Es folgt dann noch eine Erläuterung des Satzes durch Beispiele."
+  },
+  {
+   "marker": "^{4_2})",
+   "page": 4,
+   "text": "S. die Bemerkung Sam. <i>Edels</i> zu b. Sabb. 31a. Es ist auffallend, daß <i>Raschi</i>, der in erster Reihe eine von der gewöhnlichen ganz abweichende Auffassung der Sentenz giebt, auf den Bibelsatz nicht verweist."
+  },
+  {
+   "marker": "^{4_3})",
+   "page": 4,
+   "text": "S. dazu meine Bemerkung: Die Bibelexegese der jüd. Religionsphilosophie des Mittelalters vor Maimuni. S. 80, Anm. 4. Ich weise dort darauf hin, daß <i>Bachja Ibn Pakuda</i> und <i>Abraham Ibn Esra</i> ebenfalls das ל in לרעך deuten, indem der Eine (VIII, 3, Nr. 22) den Bibelsatz so umschreibt: וישנא להם מה׳ שישנא לו מהם, der Andere (Comm z. St.) so: שיאהב הטוב לחברו כמו לנפשו."
+  },
+  {
+   "marker": "^{4_4})",
+   "page": 4,
+   "text": "כלל גדול שבתורה, Sifrâ z. St., j. Nedarim 41c; Gen. rabba c. 24 Ende. Vgl. Anm. 1."
+  },
+  {
+   "marker": "^{4_5})",
+   "page": 4,
+   "text": "Noch vor Akiba finden wir das Wort von der Nächstenliebe ebenso angewendet bei <i>Paulus</i> im Briefe an die Galater, 5, 14: Ὁ γὰρ πᾶς νόμος ἐν ἑνὶ λόρῳ πληροῦται ἐν τῷ Ἀγαπήσεις τὸν πλησίον σου ὡς ἑαυτόν, ferner im Briefe an die Römer, 13, 8, wo der Satz in Bezug auf die zweite Hälfte des Dekalogs ausgeführt wird. Paulus hatte gewiß dieselbe Quelle wie Akiba: den Satz Hillels. Eine Erweiterung hat dieser in dem Ausspruche Jesus' bei den <i>Synoptikern</i> (Matth. 22, 39f., Marcus 12, 31, Lucas 10, 27) erfahren, wonach die Liebe zu Gott (Deut. 6, 5) das erste Gebot, die Liebe zum Nächsten das zweite ebenso große sei. Bekanntlich benutzt auch das Buch <i>Tobit</i> den Satz Hillels, 4, 15: ὃ μισεῖς μηδενὶ ποιήσῃς. Aus <i>Philo's</i> Hypothetica zitirt Eusebius den Satz: ἅ τις παθεῖν ἐχθαίρει μὴ ποιεῖν αὐτόν. S. J. <i>Bernays</i>, Gesammelte Abhandlungen I. 272f."
+  },
+  {
+   "marker": "^{5_1})",
+   "page": 5,
+   "text": "Aboth 4, 5. Vgl. auch <i>Jochanan</i> in b. Nedar. 62a."
+  },
+  {
+   "marker": "^{5_2})",
+   "page": 5,
+   "text": "Tos. Sukka 4, 3; b. Sukka 53a; Aboth di R. Nathan c. 12 mit Erläuterung."
+  },
+  {
+   "marker": "^{5_3})",
+   "page": 5,
+   "text": "Mechiltha z. St. (73b)."
+  },
+  {
+   "marker": "^{5_4})",
+   "page": 5,
+   "text": "Tos. Berachoth c, 2 Ende."
+  },
+  {
+   "marker": "^{5_5})",
+   "page": 5,
+   "text": "Aboth 2, 4."
+  },
+  {
+   "marker": "^{5_6})",
+   "page": 5,
+   "text": "השפלתי היא הגבהתי הגבהתי היא השפלתי. Die Individualisirnng des allgemeinen Gedankens — der in anderer Form auch den Aeltesten der Schulen Schammais und Hillels in den Mund gelegt wird, Erubin 13b — durch Beziehung desselben auf den Redenden selbst, wodurch er eine eigenartige subjektive Färbung gewinnt, kömmt bei Hillel auch sonst vor. Vgl. die Sätze: אם אין אני לי מי לי וכשאני לעצמי מה אני (Aboth 1, 15); אם אני כאן הכל כאן (Sukka 53a). Mit dieser Ausdrucksweise verwandt ist die Einkleidung halachischer Normen in ähnliche Sätze, in welchen durch Anwendung der <i>ersten Person</i> der Lehrsatz anschaulicher gemacht wird. Z. B. M. Baba Kamma 1, 2: כל שחבתי בשמירתו הכשרתי את נזקו. Solche Sätze gehören zu den ältesten Bestandtheilen der Halacha (s. <i>Franke</i> S. 13) und haben zum Theile ihre Stylisirung vielleicht von <i>Hillel</i> selbst erhalten."
+  },
+  {
+   "marker": "^{6_1})",
+   "page": 6,
+   "text": "Lev. r. c. 1. Hier ist der Satz als Parallele zu dem <i>Ben Azzais</i> citirt, der auch in Aboth di R. N. c. 25 zu lesen ist. Im Midr. Tanchuma Jalkut zu Prov. 25, 7, §. 961, steht Hillels Satz nach dem Ben Azzais (in unserem Tanchuma, ebenso Jalkut zu Lev. 1, 1, §. 427 fehlt er), vor demselben in Exod. r. c. 45. Doch ist an den letzteren Stellen der Name Ben Azzais ausgeblieben und nur der Tradent <i>Tanchuma</i> b. <i>Abba</i> od. <i>Tanchum</i> als Autor genannt. Am größten ist die Textverderbniß im Midr. Hallel, <i>Jellinek's</i> Beth-Hamidrasch, V, 91, zu Psalm 113, 4, wo Hillels Name nach seinem Satze zu einem dem Satze Ben Azzais ähnlichen Spruche (s. II, 157, 3) als Urheber genannt ist: הגבהתי השפלתי הגבהתי (sic) וכן היה הלל אומר עלה למטה ורד למעלה. — Vgl. noch <i>Schuhl</i>, Sentences et proverbes du Talmud et du Midrasch Nr. 779, wo zu einer ähnlichen Sentenz auf einen Ausspruch im Evang. Matth. 23, 12 (vgl. Lukas 14, 11) hingewiesen wird: ὅστις δὲ ὑψώσει ἑαυτὸν ταπεινωθήσεται, καὶ ὅστις ταπεινώσει ἑαυτὸν ὑψωθήσεται."
+  },
+  {
+   "marker": "^{6_2})",
+   "page": 6,
+   "text": "בשעת המכנסים פזר ובשעת המפזרים כנס (unrichtige Lesart: המכניסים), Tos. Berachot c. 7, woraus M. Mischle zu 5, 16; b. Berachoth 63 a. In j. Berachoth Ende (14 d) lesen wir den Spruch selbst aramäisch: בשעה דמכנשין בדר ובשעה דמבדרין כנש, die Erläuterung als besondern Satz hebräisch, doch ohne die Bibelcitate. Aruch, Art. פה I, citirt ohne Quellenangabe den Spruch so: אית דמפזרין (l. דמבדרין) כנש ואית דמכנשין בדר. Im Midr. Samuel, Einleitung, dessen Version sich dem jerus. Talmud anschließt, findet sich auch der Hinweis auf Prov. 11, 24. Im Sifrê zuta zu Num. 27, 1 (Jalkut I. 773) wird im Anschluß an die Deutung von Ps. 119, 120 Hillels Spruch so citirt: וכן היה הלל אומר בשעת המפזרין כנס את הרגל בעת דלית קפיץ קני מניה באתר דלית גוברן השתדל להיות גבר. Die Redensart כנס רגל (vgl. Jerm. 3, 13) findet sich Sifrê zu Deut. 32, 25 (§. 321) in einem alten Spruche: מכאן אמרו בשעת מלחמה כנס את הרגל בשעת רעב פזר את הרגל. Von dieser Redensart ausgehend, dürfte man auch in Hillels Spruche unter פזר nicht das Ausstreuen der Lehre verstehen. — Auf die letzteren Stellen wurde ich durch Ad. <i>Büchler</i> aufmerksam gemacht."
+  },
+  {
+   "marker": "^{7_1})",
+   "page": 7,
+   "text": "Beza 16 a."
+  },
+  {
+   "marker": "^{7_2})",
+   "page": 7,
+   "text": "J. Berach. 14 b: הלל הזקן אומר משמועה רעה לא יירא. Nach der Bar. b. Berach. 60 a hätte H. selbst bloß gesagt: מובטח אני שאין זה בתוך ביתי und auf ihn, wird hinzugefügt, wäre der erwähnte Psalmvers anzuwenden."
+  },
+  {
+   "marker": "^{7_3})",
+   "page": 7,
+   "text": "Lev. r. c. 34, wonach Jalkut zu Prov. 11, 17. S. <abbr t=\"I. H. Weiß, Dor Dor we-Dorschaw (Zur Geschichte der jüdischen Tradition), Wien 1871–1891\"><i>Weiß</i></abbr> I, 160 f.; <i>Reifmann</i> im Hammagid X, 366."
+  },
+  {
+   "marker": "^{7_4})",
+   "page": 7,
+   "text": "Es ist bemerkenswerth, daß die Ueberlieferung das erste Gespräch hebräisch, das andere aramäisch erhalten hat; in beiden sind griechische Wörter gebraucht. Beide werden damit eingeleitet, daß Prov. 11, 17 auf Hillel zu beziehen sei. So wie hierdurch dieser als איש חסד gerühmt wird, o klagte man bei seinem Tode: הי עניו הי חסיד, Tos. Sôta c. 13."
+  },
+  {
+   "marker": "^{8_1})",
+   "page": 8,
+   "text": "Chagiga 9 b; s. <i>Berliners</i> Magazin 1881, p. 117 f."
+  },
+  {
+   "marker": "^{8_2})",
+   "page": 8,
+   "text": "In Jalk. zu Koh. 1, 15 ist בר הי הי zu רב אחא corrumpirt, aus der Schreibart בר ההא, die <i>Rabbinowicz</i> im Dikd. Sofrim z. St. registrirt, leicht zu begreifen. Rabb. berichtet daselbst, daß in den alten Drucken und Handschriften היהי stets ein Wort bilde. Im En Jakob ist zu dieser Stelle blos die Erklärung gegeben, die Namen fehlen."
+  },
+  {
+   "marker": "^{8_3})",
+   "page": 8,
+   "text": "בן הא הא. Sowohl הא als הי sind gleichberechtigte Schreibungen für den Namen des fünften Buchstaben nur daß הא mehr zum hebräischen בן paßt,"
+  },
+  {
+   "marker": "^{8_4})",
+   "page": 8,
+   "text": "לפום צערא אגרא."
+  },
+  {
+   "marker": "^{8_5})",
+   "page": 8,
+   "text": "Aboth di R. Nathan c. 12 (ed. Schechter p. 57)."
+  },
+  {
+   "marker": "^{8_6})",
+   "page": 8,
+   "text": "מה עשה להם הלל הזקן החזירן למוטב."
+  },
+  {
+   "marker": "^{8_7})",
+   "page": 8,
+   "text": "S. Tossafoth zu Chag. 9 b, Juchasin und Seder Hadd. s. v. בר הי הי; Jehuda b. Barzillai's Jezira-Commentar (ed. Halberstam) S. 8."
+  },
+  {
+   "marker": "^{9_1})",
+   "page": 9,
+   "text": "Sabb. 31 a; Aboth di R. Nathan c. 15. In Koh. r. zu 7, 8 ist diese Erzählung von Schammai und Hillel auf die babylonischen Amoräer Rab und Samuel übertragen, und der zu Bekehrende ist ein Perser."
+  },
+  {
+   "marker": "^{9_2})",
+   "page": 9,
+   "text": "Ueber Hillels Bemerkung zu Mal. 3, 18 s. <abbr t=\"W. Bacher, Die Agada der palästinensischen Amoräer, Bd. I–III (Straßburg 1892–1899)\">Ag. d. p. Am.</abbr> I, 534, 5."
+  },
+  {
+   "marker": "^{9_3})",
+   "page": 9,
+   "text": "Die Daten des <i>babylonischen</i> Talmuds über Hillel sind überhaupt viel zahlreicher als die der <i>palästinensischen</i> Quellen. Es ist kein Wunder, daß die Babylonier besonders bemüht waren, die Traditionen über ihren großen Landsmann zu bewahren."
+  },
+  {
+   "marker": "^{9_4})",
+   "page": 9,
+   "text": "Pirke R. Eliezer c. 33, daraus Jalk. zu Samuel § 141: הלל הזקן אומר: אמר שמואל לשאול לא דייך שלא שמעת בקולי למחות את זכר עמלק אלא גם באת לשאול לך באוב אוי לרועה אוי לצאנו שבשבילך נתן הקב\"ה את ישראל ביד פלשתים."
+  },
+  {
+   "marker": "^{10_1})",
+   "page": 10,
+   "text": "Im Sefer Chanoch, <i>Jellinek's</i> Beth Hamidrasch II, 117."
+  },
+  {
+   "marker": "^{10_2})",
+   "page": 10,
+   "text": "... ועזרא הסופר להלל הזקן והלל הזקן לר׳ אבהו ור׳ אבהו לר׳ זירא ור׳ זירא לאנשי אמונה. In dieser Traditionskette ist zwischen Hillel und Abahu eine Lücke anzunehmen. Ueber Zeïra's (זעירא-זירא) Verhältniß zu <i>Abahu</i> s. <abbr t=\"W. Bacher, Die Agada der palästinensischen Amoräer, Bd. I–III (Straßburg 1892–1899)\">Die Ag. d. p. Am.</abbr> II, 100; III, 10. In dem oben <a r=\"here:7_4\">S. 7, Anm. 4</a> erwähnten Klagespruch über Hillel wird dieser „Schüler Esra's“ genannt (תלמידו של עזרא), so wie <i>Simon</i> b. <i>Lakisch</i> ihn als denjenigen rühmt, der gleich Esra aus Babylonien stammend, die Kenntniß der Lehre im Mutterlande wiederhergestellt hat, b. Sukka 20 a. Der Ausdruck „Schüler Esra's“ entspricht ganz demjenigen, den Hillel selbst gebraucht, wenn er (Aboth I. 12) empfiehlt, „Schüler Aharons“ zu sein."
+  },
+  {
+   "marker": "^{10_3})",
+   "page": 10,
+   "text": "Mas. Sofrim 16, 9."
+  },
+  {
+   "marker": "^{10_4})",
+   "page": 10,
+   "text": "אמרו עליו על הלל שלא עזב דברי חכמים שלא למדם אפילו כל הלשונות אפילו שיחת הרים וגבעות ובקעות שיחת עצים ועשבים שיחת חיות ובהמות שיחת שדים ומשלות. S. S. <i>Back</i> in Graetz, Monatsschrift 1876, S. 27 ff."
+  },
+  {
+   "marker": "^{10_5})",
+   "page": 10,
+   "text": "Sukka 28 a, Baba bathra 134 a Dort heißt es für משלות genauer: משלות כובסין מש׳ שועלים. Neben שיחת שדים ist dort auch שיחת מלאכי השרת erwähnt, und anstatt der geheimen Rede der belebten und unbelebten Natur finden wir im Talmud bloß שיחת דקלים."
+  },
+  {
+   "marker": "^{11_1})",
+   "page": 11,
+   "text": "So seine Worte beim Feste des Wasserschöpfens im jer. Talmud (Sukka 55 b) aramäisch, im babylonischen (s. <a r=\"here:5_2\">S. 5, Anm. 2</a>) hebräisch. S. auch S. 7, Anm. 4 und S. 9, Anm. 2."
+  },
+  {
+   "marker": "^{11_2})",
+   "page": 11,
+   "text": "Cap. 12: אף הוא אמר בלשון בבלי ד׳ דברים. Es sind die Sentenzen in Aboth 1, 14, doch in anderer Reihenfolge und mit wesentlichen Abweichungen: 1. נגד שמא אבד שמיה (die Leseart ואבד st. אבד geht viell. auf נאבד oder יאבד zurück); 2. ודלא משמש חכימיא (= ודלא יילף) קטלא חייב; 3. ודלא מוסיף פסיד (= יסיף); 4. ודאשתמש בתגא אבד ואזיל ליה (= חלף)."
+  }
+ ],
+ "meta": {
+  "section": "3"
+ }
+}
