@@ -59,7 +59,7 @@ A wrong number in the print: the right one, with the printed one behind it: `Lev
 
 ## Names and terms
 
-- Names of the sages: `W\data\plan.json` ("en"). "b." is written out: "ben". Shimon (not Simeon, Simon), Yose, Judah, Akiva, Ishmael, Eleazar, Eliezer, Joshua, Gamaliel, Ḥanina, Ḥananiah, Yoḥanan,
+- Names of the sages: `W\data\plan.json` ("en"). "b." is written out: "ben". Shimon (not Simeon, Simon), Yose, Judah, Akiva, Ishmael, Eleazar, Eliezer, Joshua, Gamaliel, Ḥanina, Ḥananiah, Yoḥanan, Judah ben Shimon (the Amora), Isaac (also the aggadist Jizchak), Jacob,
   Shemaiah, Avtalion, Bene Betera (the family), Ben Bag Bag, Ben Hé Hé, Rav (Amora), Samuel. Bacher leaves out the title "R."; the English does too.
 - Agada, agadisch → aggadah, aggadic; Halacha, halachisch → halakhah, halakhic; Midrasch → midrash; Schriftausleger → interpreter of Scripture; Schriftdeutung, Schriftauslegung → interpretation of
   Scripture; Traditionslitteratur → rabbinic literature; Tradition, Ueberlieferung → tradition; Tradent → tradent; Satz, Ausspruch, Spruch, Sentenz → saying (Spruch, Sentenz also "maxim"); Gesetzeslehrer → teacher of the law; Controverse →
