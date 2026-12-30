@@ -542,6 +542,9 @@
 "61@21-31": [
  {"note": 15, "from": "und ‚eine[?] Rechte", "to": "und „seine Rechte", "why": "read on the scan"}
 ],
+"62@1-9": [
+ {"note": 29, "from": "ר' נחמיה = ר' נחמן", "to": "ר' נחמן = ר' נחמיה", "why": "read on the scan"}
+],
 "62@10-17": [
  {"para": 2, "from": "שְׁנַיִם[?]", "to": "שְׁנַיִם", "why": "read on the scan"},
  {"note": 17, "from": "(יָקָר[?])", "to": "(יָקָר)", "why": "read on the scan"},
@@ -551,5 +554,25 @@
  {"note": 43, "from": "וו׳יו[?] מצופים", "to": "והיו מצופים", "why": "read on the scan"},
  {"note": 45, "from": "עיקף", "to": "עוקף", "why": "read on the scan"},
  {"note": 47, "from": "Marthyrologie", "to": "Martyrologie", "why": "read on the scan"}
+],
+"62@18-19": [
+ {"note": 9, "from": "מברכין עלי׳", "to": "מברכין עליו", "why": "read on the scan"},
+ {"note": 20, "from": "statt פיום der", "to": "statt פיוס der", "why": "by the sense"},
+ {"note": 27, "from": "המורתא[?] גמלתא", "to": "חמורתא גמלתא", "why": "read on the scan"},
+ {"note": 33, "from": "שאול[?]", "to": "שאול", "why": "read on the scan"},
+ {"note": 34, "from": "שִׂכֵּל", "to": "שִׁכֵּל", "why": "read on the scan"}
+],
+"62@20-21": [
+ {"note": 8, "from": "g. E.) Im", "to": "g. E.). Im", "why": "read on the scan"},
+ {"note": 10, "from": "ניישא ליה", "to": "גיישא ליה", "why": "by the sense"},
+ {"note": 10, "from": "גם[?] לבו, גיים", "to": "גס לבו, גייס", "why": "by the sense"},
+ {"note": 13, "from": "ציבעי נקרא", "to": "ציבעו נקרא", "why": "read on the scan"}
+],
+"62@22-37": [
+ {"para": 2, "from": "חֶרֶשׂ[?]", "to": "חֶרָשׂ", "why": "read on the scan"},
+ {"para": 7, "from": "הדרך ist", "to": "חדרך ist", "why": "read on the scan"},
+ {"note": 4, "from": "הַנִּיחַ", "to": "הִנִיחַ", "why": "read on the scan"},
+ {"note": 16, "from": "בָּנָיָא", "to": "בָנויָא", "why": "read on the scan"},
+ {"note": 24, "from": "דַּבָּרִים", "to": "דַבָּרִים", "why": "read on the scan"}
 ]
 }
