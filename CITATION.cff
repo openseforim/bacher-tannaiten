@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this edition, please cite it as below."
+title: "Wilhelm Bacher, Die Agada der Tannaiten: reading edition with English translation"
+type: dataset
+authors:
+  - family-names: Brand
+    given-names: Ezra
+abstract: "The aggadah of the Tannaim, sage by sage, from Hillel to Judah the Prince (Strassburg, 1890–1903): the German text with its notes and an English translation. German text from Igor Mendel Itkin (ed.), Wilhelm Bacher – digital transcriptions (version 1.0.1, 2026, CC BY 4.0), compared with the scan and corrected; English translation with AI models."
+license: CC-BY-SA-4.0
+url: "https://openseforim.org/bacher-tannaiten/"
+repository-code: "https://github.com/openseforim/bacher-tannaiten"
+languages:
+  - eng
+  - deu
+keywords:
+  - "Judaica"
+  - "Hebrew"
+  - "digital humanities"
+  - "translation"
+  - "digital edition"
+  - "German"
