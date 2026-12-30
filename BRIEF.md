@@ -63,7 +63,7 @@ A wrong number in the print: the right one, with the printed one behind it: `Lev
   Shemaiah, Avtalion, Bene Betera (the family), Ben Bag Bag, Ben Hé Hé, Rav (Amora), Samuel. Bacher leaves out the title "R."; the English does too.
 - Agada, agadisch → aggadah, aggadic; Halacha, halachisch → halakhah, halakhic; Midrasch → midrash; Schriftausleger → interpreter of Scripture; Schriftdeutung, Schriftauslegung → interpretation of
   Scripture; Traditionslitteratur → rabbinic literature; Tradition, Ueberlieferung → tradition; Tradent → tradent; Satz, Ausspruch, Spruch, Sentenz → saying (Spruch, Sentenz also "maxim"); Gesetzeslehrer → teacher of the law; Controverse →
-  controversy; Deduktionsregeln, Maaße, Normen → rules, "measures" (*middot*), norms; Bibelsatz → biblical verse; Belegstelle → proof text; Gleichniß → parable; Lehrhaus → study house.
+  dispute (owner, 30-Dec-2026: not "controversy"); Deduktionsregeln, Maaße, Normen → rules, "measures" (*middot*), norms; Bibelsatz → biblical verse; Belegstelle → proof text; Gleichniß → parable; Lehrhaus → study house.
 - "Gottesname" → the divine name; "Heide" → Gentile, "Heidenthum" → paganism or the Gentile world by the context; "Volksgenosse" → fellow Jew by the context; "Proselyt" → convert.
 - **Bible verses:** translate Bacher's German sense in modern English; where the argument turns on a word of the Hebrew, that word must be visible in the English.
 - **Hebrew, Aramaic and Greek** stay in their letters. A quotation of two words or more gets its English in square brackets behind it when Bacher does not translate it in the text or the note. A single
@@ -138,3 +138,4 @@ You did not translate the piece. Work in the files of the piece ("en", `.doubts.
 - After the last correction of a piece: `py -3.13 scripts/house.py <piece>`, then `merge` and `splits.py` (the coordinator).
 - Direct speech has quotation marks in the English also where Bacher has none.
 - T. Rufus (the Roman governor in the stories of Akiva) → Turnus Rufus.
+- Schlußfolgerung (a method of exegesis) → inference.

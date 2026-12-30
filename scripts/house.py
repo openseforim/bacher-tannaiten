@@ -9,6 +9,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[1]
 SAME = [(r"\bblessed be he\b", "blessed be He"), (r"\bMat(?:y|i)a ben (?:Ḥarash|Ḥeresh)\b", "Mattiah ben Ḥeresh"), (r"\bMattiah ben Ḥarash\b", "Mattiah ben Ḥeresh"),
         (r"\bAbba Shaul\b", "Abba Saul"), (r"\bNakdimon ben Gorion\b", "Nakdimon ben Gurion"), (r"\bAcre\b", "Akko"), (r"\bHagiographa\b", "Ketuvim"),
+        (r"\bhis partner in controversy\b", "his opponent in their disputes"), (r"\bcontroversies\b", "disputes"), (r"\bcontroversy\b", "dispute"),      # owner, 30-Dec-2026
         (r"<b>(\d+\. .*?)\.</b>", r"<b>\1</b>")]
 for name in sys.argv[1:]:
     f = ROOT / f"data/pieces/{name}.json"
