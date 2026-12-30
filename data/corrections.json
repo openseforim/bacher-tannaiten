@@ -594,5 +594,13 @@
 ],
 "65@5-8": [
  {"note": 37, "from": "משליכין את משליכיהן", "to": "משליכין את משליכהן", "why": "read on the scan"}
+],
+"66@1-5": [
+ {"para": 5, "from": "Schmach (II Sam. 13; 19)", "to": "Schmach (II Sam. 13, 19)", "why": "read on the scan"}
+],
+"68@5-10": [
+ {"para": 1, "from": "Hiob 24, 24: „Wie", "to": "Hiob 24, 24. „Wie", "why": "read on the scan"},
+ {"para": 4, "from": "עזאל vereinigt", "to": "עזיאל vereinigt", "why": "read on the scan"},
+ {"note": 52, "from": "בָּאִלֵּם", "to": "בָאֵלֶם", "why": "read on the scan"}
 ]
 }
