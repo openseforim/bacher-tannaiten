@@ -22,13 +22,19 @@ ROOT = Path(__file__).resolve().parents[1]
 JUDAICA = [ROOT.parent]
 SUP, NOTE = '<sup class="footnote-marker">', '<i class="footnote">'
 JOIN = {(13, 4), (99, 23)}               # (section, paragraph): the digital text begins a paragraph where only a page begins, inside a sentence
+ED1 = [(19, 'chluß der Sage, ', 173, 174), (23, 'en.</i> Akiba ', 207, 297)]      # wrong page numbers of 1884 in the digital text: section, the words before, the number, the right one
 PAGE = re.compile(r"\[(?:II, )?S\. ([\dIVX]+)\]")
 
 
 @functools.cache
 def itkin() -> dict:
     path = next(p for p in (j / "corpora/bacher-itkin/data/texts/agada-der-tannaiten.json" for j in JUDAICA) if p.exists())
-    return {i: s for i, s in enumerate(json.loads(path.read_text("utf-8"))["text"], 1)}
+    out = {i: s for i, s in enumerate(json.loads(path.read_text("utf-8"))["text"], 1)}
+    for n, words, bad, good in ED1:
+        k = [i for i, x in enumerate(out[n]) if f"{words}<small>[¹{bad}]" in x]
+        assert len(k) == 1, (n, bad, k)
+        out[n][k[0]] = out[n][k[0]].replace(f"{words}<small>[¹{bad}]", f"{words}<small>[¹{good}]")
+    return out
 
 
 def marks(t: str) -> str:

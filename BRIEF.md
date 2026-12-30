@@ -140,3 +140,4 @@ You did not translate the piece. Work in the files of the piece ("en", `.doubts.
 - T. Rufus (the Roman governor in the stories of Akiva) → Turnus Rufus.
 - Schlußfolgerung (a method of exegesis) → inference.
 - Patriarch (the Nasi: Gamaliel, Judah I) → capital P (owner, 30-Dec-2026); the biblical patriarchs → small p. "The Modi'ite", with the apostrophe.
+- Pronouns for God → small (he, his), except "blessed be He" and where the word is a name ("Him who spoke and the world came into being").

@@ -5,6 +5,7 @@
 The builder is the kit's (oskit.german; its docstring lists the files of data/). Here is only what is Bacher's own: the notes are numbered
 anew on each page of the print (^{7_4}) = p. 7, note 4: the address keeps both numbers, the page shows "4"), the pages of the first edition,
 and the places named by pages, not by paragraphs."""
+import html
 import re
 import sys
 from pathlib import Path
@@ -74,6 +75,7 @@ completion of the Mishnah (135 to 220 CE). His notes give the sources and compar
     def write(self, name: str, head: str, body: str) -> None:
         body = re.sub(r'<p class="contents"></p>\n', "", body)
         body = self.here(body, "en", next((p["vol"] for p in self.pages if p["file"] == name), 1))    # in the translator's notes
+        body = re.sub(r'<a r="([^"]*)">(.*?)</a>', lambda m: f'<a class="ref sef" href="{html.escape(self.sefaria(m[1]))}">{m[2]}</a>', body)
         body = re.sub(r">\w+_(\w+)</a>", r">\1</a>", body)                                       # the number of a note as it is printed
         body = re.sub(r"note (\d+)_(\w+)(, p\. \d+)?", r"note \2, p. \1", body)
         body = re.sub(r'id="u(\d+)" data-label="§ \d+, (p\. \w+)"', r'id="u\1" data-label="row \1, \2"', body)

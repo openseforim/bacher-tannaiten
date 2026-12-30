@@ -117,5 +117,54 @@
  {"note": 56, "from": "Masuût's", "to": "Masnût's", "why": "read on the scan"},
  {"note": 58, "from": "במלך שהקב\"ה", "to": "ממלך שהקב\"ה", "why": "read on the scan"},
  {"note": 59, "from": "ג' כן הצדקה", "to": "ג' מן הצדקה", "why": "read on the scan"}
+],
+"19@1-8": [
+ {"note": 17, "from": "γέγαρος [?]", "to": "γέγαρος", "why": "read on the scan"},
+ {"note": 21, "from": "נכתי", "to": "נמתי", "why": "read on the scan"},
+ {"note": 25, "from": "מִמתן", "to": "ממתן", "why": "read on the scan"},
+ {"note": 29, "from": "oben S. 115", "to": "oben S. 113", "why": "by the sense"},
+ {"note": 33, "from": "וכמה כתומות", "to": "ומה סתומות", "why": "read on the scan"}
+],
+"19@9-19": [
+ {"note": 6, "from": "ונטו בה", "to": "ומטו בה", "why": "read on the scan"},
+ {"note": 40, "from": "כלה אבד אר'[?]", "to": "כלה אבד אד'", "why": "read on the scan"},
+ {"note": 55, "from": "קיסר b.[?] erklärt", "to": "קיסר b. erklärt", "why": "read on the scan"}
+],
+"19@20-37": [
+ {"para": 5, "from": "gegeben hanen[?],", "to": "gegeben hanen,", "why": "read on the scan"},
+ {"note": 34, "from": "עד מותו = אדמתו", "to": "אדמתו = עד מותו", "why": "read on the scan"}
+],
+"20@1-14": [
+ {"note": 4, "from": "אתה מתמה[?] עלינו", "to": "אתה מתמה עלינו", "why": "read on the scan"},
+ {"note": 4, "from": "was כפליא in", "to": "was מפליא in", "why": "by the sense"},
+ {"note": 5, "from": "(Psalm 106[?], 3)", "to": "(Psalm 106, 3)", "why": "by the sense"},
+ {"note": 22, "from": "aus אסטרולוגום אסטרולוגיא", "to": "aus אסטרולוגוס אסטרולוגיא", "why": "by the sense"},
+ {"note": 22, "from": "Sabb.[?] 13 a", "to": "Sabb. 13 a", "why": "read on the scan"}
+],
+"20@15-23": [
+ {"note": 8, "from": "von חכף = חשף", "to": "von חסף = חשף", "why": "read on the scan"},
+ {"note": 10, "from": "mit צפחת zusammen", "to": "mit צפַּחַת zusammen", "why": "read on the scan"},
+ {"note": 10, "from": "ἐαχαρίτης [?]", "to": "ἐαχαρίτης", "why": "read on the scan"},
+ {"note": 12, "from": "(וַיְחֵל [?])", "to": "(וַיָחֶל)", "why": "read on the scan"},
+ {"note": 12, "from": "וַיִּחַל lesen", "to": "וַיְחַל lesen", "why": "read on the scan"},
+ {"note": 20, "from": "וַדאי (s. oben", "to": "ודאי (s. oben", "why": "read on the scan"}
+],
+"20@24-29": [
+ {"note": 12, "from": "heißt נִוּוּל [?] s.", "to": "heißt נִוּוּל s.", "why": "read on the scan"},
+ {"note": 26, "from": "Ju[?] In der Baraitha", "to": "In In der Baraitha", "why": "read on the scan"},
+ {"note": 42, "from": "עתיד לארע לישראל", "to": "עתיד לאירע לישראל", "why": "read on the scan"}
+],
+"21@1-4": [
+ {"note": 1, "from": "הרואה ראב״ע", "to": "הרואה רא״בע", "why": "read on the scan"},
+ {"note": 6, "from": "ואני משמש.", "to": "ואני משמשו.", "why": "read on the scan"},
+ {"para": 2, "from": "wir[?] ihm", "to": "wir ihm", "why": "read on the scan"},
+ {"note": 35, "from": "דרש ראב״ע", "to": "דרש רא״בע", "why": "read on the scan"},
+ {"note": 37, "from": "annehmen s. G", "to": "annehmen f. G", "why": "read on the scan"},
+ {"note": 43, "from": "ב״ר[?] שמעון", "to": "כ״ר שמעון", "why": "read on the scan"}
+],
+"21@5-14": [
+ {"note": 36, "from": "אחד כר״מח[?] איברים", "to": "אחד מר״מח איברים", "why": "read on the scan"},
+ {"note": 36, "from": "לכל׳ גופו", "to": "לכל גופו", "why": "read on the scan"},
+ {"note": 42, "from": "כל[?] אדם", "to": "כל אדם", "why": "read on the scan"}
 ]
 }

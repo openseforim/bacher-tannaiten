@@ -29,7 +29,7 @@ English translation beside the German text. Live: <https://openseforim.org/bache
 
 ## State
 
-Chapters I–VII of volume I (pp. 1–155) are translated and reviewed. Next: chapter VIII, Joshua ben Ḥananiah (p. 155).
+Chapters I–X of volume I (pp. 1–232) are translated and reviewed. Next: chapter XI, Ishmael ben Elisha (p. 232).
 
 ## Quality of the transcription
 
