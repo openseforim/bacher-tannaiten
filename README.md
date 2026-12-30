@@ -29,7 +29,7 @@ English translation beside the German text. Live: <https://openseforim.org/bache
 
 ## State
 
-Volume I (1903) is complete. Of volume II (1890) the preface and chapters I to VII, from Meir to the younger Eliezer ben Jacob (pp. 1–291), are translated and reviewed. Next: chapter VIII, Eliezer, the son of Yose the Galilean.
+Volume I (1903) is complete. Of volume II (1890) the preface and chapters I to VIII, from Meir to Eliezer, the son of Yose the Galilean (pp. 1–307), are translated and reviewed. Next: chapter IX, Joshua ben Korḥa.
 
 ## Quality of the transcription
 

@@ -582,5 +582,17 @@
 "64": [
  {"note": 32, "from": "für חסרא nach", "to": "für חסדא nach", "why": "read on the scan"},
  {"para": 3, "from": "גאךָ=גוך", "to": "גאך=גוך", "why": "read on the scan"}
+],
+"65@1-4": [
+ {"note": 5, "from": "S. obeu I", "to": "S. oben I", "why": "read on the scan"},
+ {"note": 5, "from": "ריבוי אחר מיעוט, מיעוט אחר ריבוי", "to": "מיעוט אחר מיעוט, ריבוי אחר ריבוי", "why": "read on the scan"},
+ {"note": 9, "from": "<a r=\"here:72_20\">S. 72, Anm. 20</a>", "to": "S. 72, Anm. 20", "why": "read on the scan"},
+ {"note": 13, "from": "ושמאל[?]", "to": "ושמאל", "why": "read on the scan"},
+ {"note": 16, "from": "שנתלה בקטון ממנו", "to": "שנתלה בקטין ממנו", "why": "read on the scan"},
+ {"note": 24, "from": "ענין להברו", "to": "ענין לחברו", "why": "read on the scan"},
+ {"note": 29, "from": "noch אל in Hiob 16", "to": "noch אַל in Hiob 16", "why": "read on the scan"}
+],
+"65@5-8": [
+ {"note": 37, "from": "משליכין את משליכיהן", "to": "משליכין את משליכהן", "why": "read on the scan"}
 ]
 }
