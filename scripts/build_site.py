@@ -9,13 +9,14 @@ import re
 import sys
 from pathlib import Path
 
-from oskit import german
+from oskit import german, toc
 
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[1]
 GERMAN = "Die Agada der Tannaiten"
 ENGLISH = "The Aggadah of the Tannaim"
 ITEM = "https://archive.org/details/dieagadadertanna{vol:02d}bach"
+VOLUMES = {1: "From Hillel to Akiva, 30 BCE to 135 CE", 2: "From Akiva’s death to the completion of the Mishnah, 135 to 220 CE"}
 ITKIN = ('Igor Mendel Itkin (ed.), <i>Wilhelm Bacher – digital transcriptions</i>, version 1.0.1 (2026), '
          '<a href="https://github.com/mitkin89/bacher-works">github.com/mitkin89/bacher-works</a>, CC BY 4.0')
 
@@ -76,22 +77,26 @@ completion of the Mishnah (135 to 220 CE). His notes give the sources and compar
         body = re.sub(r">\w+_(\w+)</a>", r">\1</a>", body)                                       # the number of a note as it is printed
         body = re.sub(r"note (\d+)_(\w+)(, p\. \d+)?", r"note \2, p. \1", body)
         body = re.sub(r'id="u(\d+)" data-label="§ \d+, (p\. \w+)"', r'id="u\1" data-label="row \1, \2"', body)
-        body = re.sub(r'<span class="cnt">§§? ', '<span class="cnt">pp. ', body)
-        if name == "index.html":                                              # a page with several sages: all their names
-            for q in (q for c in self.plan for q in c["parts"] if "all" in q):
-                body = body.replace(f'{q["en"]} <span class="cnt">', f'{" · ".join(q["all"])} <span class="cnt">')
         super().write(name, head, body)
 
     def label(self, p: dict) -> str:
         return f"Vol. {'I' * p['vol']}, ch. {p['chapter']['n']}" if p["chapter"]["n"] else f"Vol. {'I' * p['vol']}, {p['en']}"
 
     def index(self) -> None:
-        """The chapters of both volumes are numbered from I: the line under the name says the volume."""
-        plan = self.plan
-        self.plan = [{**c, "de": f"Volume {'I' * c['vol']} · {c['de']}"} for c in plan]
-        for p in self.layout:                                                # the kit finds the pages of a chapter by its object
-            p["chapter"] = self.plan[plan.index(p["chapter"])]
-        super().index()
+        """The contents: a group for each volume, a line for each page; no German titles (owner, 30-Dec-2026)."""
+        groups = []
+        for vol in sorted({c["vol"] for c in self.plan}):
+            items = []
+            for c, q in ((c, q) for c in self.plan if c["vol"] == vol for q in c["parts"]):
+                p = next(p for p in self.layout if p["key"] == q["key"])
+                count = "" if not p["to"] else f"pp. {p['from']}–{p['to']}" if p["to"] > p["from"] else f"p. {p['to']}"
+                items.append({"href": p["file"] if p["done"] else "", "n": c["n"], "title": f'{" · ".join(q.get("all", [q["en"]]))} <span class="cnt">{count}</span>'})
+            groups.append({"title": f"Volume {'I' * vol}", "desc": VOLUMES[vol], "open": any(p["done"] for p in self.layout if p["vol"] == vol), "sections": [{"label": None, "items": items}]})
+        done, whole = len(self.pages), len(self.layout)
+        note = "" if done == whole else f"{done} of {whole} pages are translated. About {self.percent()}% of the work is done, counted in words."
+        contents = re.sub(r'<a href="">(.*?)</a>', r'<span class="todo">\1</span>', toc.render(groups, extras=("Lists", self.LISTS), note=note))
+        about = '<p class="about-link"><a href="background.html">Background for the reader →</a></p>\n' if (self.root / "BACKGROUND.md").exists() else ""
+        self.write("index.html", f"{self.AUTHOR}, {self.GERMAN}: German and English", self.HOME.format(about=about, contents=contents))
 
     def work(self) -> dict:
         first = next((p for p in self.pages if p["chapter"]["n"]), self.pages[0])
