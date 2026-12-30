@@ -27,6 +27,10 @@ English translation beside the German text. Live: <https://openseforim.org/bache
 2. A translator, then a reviewer (`BRIEF.md`). `py -3.13 scripts/pieces.py merge schools`.
 3. `py -3.13 scripts/build_site.py`; push (GitHub Actions publishes).
 
+## State
+
+Chapters I–IV of volume I (pp. 1–72) are translated and reviewed. Next: chapter V, Gamaliel II (p. 73).
+
 ## Quality of the transcription
 
 Twelve sample pages were compared with the scan on 30-Dec-2026 (vol. I, pp. 47, 130, 212, 340, 423, 480; vol. II, pp. 30, 155, 300, 440, 515, 560): about 4,460 words,

@@ -98,6 +98,8 @@ Zero errors at the end: `cd W`, `py -3.13 scripts/pieces.py check <piece>`; read
 - Bacher's idiom "draw in the foot" (כנס רגל) = stay at home; "scatter the foot" (פזר רגל) = go abroad.
 - "Sifrei on Deuteronomy 32:25": the verse gets the tag `<a r="Deuteronomy 32:25">`, because the build would read "Sifrei Deuteronomy 32" as § 32.
 - babylonisches Idiom → Babylonian dialect; Tautologie → tautology; epochemachend → epoch-making; Geheimlehre → esoteric teaching; Echtheit → authenticity; Anekdote → anecdote.
+- Owner's terms from the other German works: Hagiographen → the Ketuvim (never "Hagiographa"); Lehre, Gesetz (the Pentateuch) → the Torah; Laubhüttenfest → Sukkot; Pesach → Passover; Neumond → Rosh Ḥodesh.
+- general and particular (*kelal u-ferat*); inclusion and exclusion (*ribbui*, *mi'ut*); religionsphilosophisch → religious-philosophical; Wahlspruch → motto; Parteiungen → factions; Levitical impurity.
 
 ## Before you start (for every translator of chapter II and after)
 
@@ -105,3 +107,22 @@ Zero errors at the end: `cd W`, `py -3.13 scripts/pieces.py check <piece>`; read
 - A translator's own folder is `W\data\pieces\w\<slug>\`. The scans of your pages are in IMG.
 - "R." before a name in a quotation stays. Names of sages that are not in `plan.json`: the form that `J\weiss-dor-dor` or `J\frankel-darkhe` uses (search their English).
 - Your last message: rows done, result of the check, each correction of the German, references that failed, senses that are not certain, new terms, works needed on disk. Under 250 words.
+
+**Page references that Bacher did not renew (vol. I).** Some references to pages of this work ("S. 51, A. 7", "oben S. 49") still give the pages of the edition of 1884. Look at the page: when the note or the subject is not
+there, find it by `<e n="51"></e>` in the German (the page of 1884) and write the right page with the printed one behind it: `<a r="here:47_6">p. 47, note 6 [print: p. 51, note 7]</a>`. A wrong `here:` tag of the German is corrected in the doubts.
+
+## For a reviewer
+
+You did not translate the piece. Work in the files of the piece ("en", `.doubts.json`, `.tn.json`); first copy them to your own folder. Never run a script of the translator that writes the piece.
+
+1. Read all the English without the German. A sentence that is stiff, unclear or odd: change its order or cut it, with Bacher's words.
+2. Compare each row with the German: lost or added statements, terms that became looser, negations, numbers, who says what, degree of certainty, "here too", "probably", "already".
+3. Compare every Hebrew, Aramaic and Greek word and every number with the enlarged scan, and look at each fix.
+4. Look up at least 25 references, first those on which a statement depends, and test every place where the translator says that Bacher or the print is wrong, or changed the sense: read the passage first.
+5. Translator's notes: needed, right, one or two sentences? Take out the others.
+6. `py -3.13 scripts/pieces.py check <piece>`: 0 errors; `merge <slug> --dry` fits. Report under 200 words: rows changed, the weightiest changes, what stays uncertain, points for all translators.
+- Before you write "not found", read the segments after the hit too.
+- Nakdimon ben Gurion (where Bacher writes Nikodemos, at the first place: Nakdimon (Nicodemus) ben Gurion); Shimon ben Gurion; Abba Saul; Akko, not Acre.
+- Bacher's additions in vol. II, pp. 562-564, go by the pages of 1884 (`<e n="...">` in the German); the text of 1903 can still have the error. Look there before you write a note.
+- der Ewige → the Eternal (also in Bible verses, as Bacher has it); selige Fromme → the pious in bliss; Gaukler (קוביוסטיס) → conjurer.
+- Tosefta: use the tag of the Lieberman text ("Tosefta Bava Kamma (Lieberman) 7:2") where its count fits the count of Bacher.

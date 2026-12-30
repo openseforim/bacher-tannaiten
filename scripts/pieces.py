@@ -21,6 +21,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[1]
 JUDAICA = [ROOT.parent]
 SUP, NOTE = '<sup class="footnote-marker">', '<i class="footnote">'
+JOIN = {(13, 4), (99, 23)}               # (section, paragraph): the digital text begins a paragraph where only a page begins, inside a sentence
 PAGE = re.compile(r"\[(?:II, )?S\. ([\dIVX]+)\]")
 
 
@@ -80,6 +81,9 @@ def source(key: str) -> dict:
             start, text = m[1], text[m.end():]
         head = re.fullmatch(r'<b>(?:(?!</b>).)*</b>(?:\^\{\w+\}\)|<e n="\d+"></e>|\s|\.)*', text)
         main.append({"type": "heading" if head else "body", "page": int(start) if start.isdigit() else start, "sec": int(key), "text": text})
+    for i in sorted((i for n, i in JOIN if n == int(key)), reverse=True):    # the page goes into the text
+        x = main.pop(i - 1)
+        main[i - 2]["text"] += f" [p. {x['page']}] {x['text']}"
     return {"main": main, "notes": notes, "meta": {"section": key}}
 
 

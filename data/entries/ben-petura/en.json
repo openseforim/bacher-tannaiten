@@ -1,0 +1,145 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": 60,
+   "sec": 12,
+   "para": 1,
+   "text": "<b>6. Ben Petura</b>"
+  },
+  {
+   "type": "body",
+   "page": 60,
+   "sec": 12,
+   "para": 2,
+   "text": "Casuistry has very wide scope in the halakhah. It goes beyond the cases that life itself presents, pursues the consequences of a religious law through all possibilities, and tries to resolve the difficulties that arise. It developed fully only later, but its beginnings reach back into the earliest period of the Tannaim, and it was applied at an early date to ethics as well. From the first century we have one of the most interesting cases of a conflict of ethical duties, raised and resolved on an exegetical basis."
+  },
+  {
+   "type": "body",
+   "page": 60,
+   "sec": 12,
+   "para": 2,
+   "text": "Two men are traveling in the desert^{60_1}), and only one of them has water."
+  },
+  {
+   "type": "body",
+   "page": 60,
+   "sec": 12,
+   "para": 2,
+   "text": "If he shared the water with his fellow traveler, it would not be enough to keep both alive. If he drank it alone, it would last him until he reached an inhabited region, but his companion would be lost beyond rescue."
+  },
+  {
+   "type": "body",
+   "page": 60,
+   "sec": 12,
+   "para": 2,
+   "text": "Ben Petura{tn:a}^{60_2}) taught the absolutely ethical solution to this: the one may not save his own life by sacrificing the life of his fellow human being; rather, let both drink and both die."
+  },
+  {
+   "type": "body",
+   "page": 60,
+   "sec": 12,
+   "para": 2,
+   "text": "This solution, which he^{60_3}) based on the words of Scripture (Leviticus 25:36) \"Your brother shall live with you,\" was accepted until Akiva came forward and inferred from the same words of Scripture that in a case of conflict one's own life must be considered."
+  },
+  {
+   "type": "body",
+   "page": 60,
+   "sec": 12,
+   "para": 2,
+   "text": "According to another [p. 61] version, Akiva expressed this view to Ben Petura in person^{61_1})."
+  },
+  {
+   "type": "body",
+   "page": 61,
+   "sec": 12,
+   "para": 2,
+   "text": "In any case, Akiva appears in this tradition in the same chronological relationship to Ben Petura as he does to Naḥum of Gimzo in the tradition about את."
+  },
+  {
+   "type": "body",
+   "page": 61,
+   "sec": 12,
+   "para": 2,
+   "text": "Ben Petura and Naḥum may therefore be regarded as contemporaries."
+  },
+  {
+   "type": "body",
+   "page": 61,
+   "sec": 12,
+   "para": 2,
+   "text": "We know two more exegetical sayings of Ben Petura."
+  },
+  {
+   "type": "body",
+   "page": 61,
+   "sec": 12,
+   "para": 2,
+   "text": "In one he resolves the contradiction between Numbers 35:4 and 35:5: he takes the 1,000 cubits as the measure of the city's district and the 2,000 as that of the Sabbath limit^{61_2})."
+  },
+  {
+   "type": "body",
+   "page": 61,
+   "sec": 12,
+   "para": 2,
+   "text": "In the other he infers from Job 27:2 that Job served God out of love, for only someone who loves the king swears by the king's name^{61_3})."
+  },
+  {
+   "type": "body",
+   "page": 61,
+   "sec": 12,
+   "para": 2,
+   "text": "This view was presented by Joshua ben Hyrcanus, a disciple who is not mentioned elsewhere, on the famous day when Gamaliel was removed from office{tn:b}. Joshua ben Ḥananiah then exclaimed: \"Oh, who could take the dust of the grave from your eyes, Yoḥanan ben Zakkai, my master! You always taught that Job served God only out of fear, for so it is [p. 62] written (Job 1:1): 'He feared God and turned away from evil.' And now Joshua, the disciple of your disciple, teaches that he was pious out of love for God!\"^{62_1})"
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{60_1})",
+   "page": 60,
+   "text": "<a r=\"Sifra, Behar, Section 5 3\">Sifra on Leviticus 25:36</a>: שנים שהיו הולכים במדבר [two who were walking in the desert]; Bavli Bava Metzia 62a: בדרך . . . [on the road]. An interesting analogy is the similar question about the two shipwrecked men in Cicero, <i>De officiis</i> III, 23."
+  },
+  {
+   "marker": "^{60_2})",
+   "page": 60,
+   "text": "זו דרש בן פטורי [this is what Ben Petura expounded]. The meaning of פטורי [Paturi] is uncertain, and the name also occurs as פטירי [Patiri] and פטורא [Petura]. The etymological phantasmagorias that Schorr (<i>He-Ḥaluts</i>, vol. IX, pp. 43 f.) presents about this name, as about many other names of Tannaim and Amoraim, are too unscholarly in character to need discussion. The whole essay, to which I refer here once and for all, is a sad example of how far disregard for philological discipline and critical prudence can lead an astute and learned man."
+  },
+  {
+   "marker": "^{60_3})",
+   "page": 60,
+   "text": "Only in Sifra."
+  },
+  {
+   "marker": "^{61_1})",
+   "page": 61,
+   "text": "אמר לו ר׳ עקיבא [R. Akiva said to him], Sifra."
+  },
+  {
+   "marker": "^{61_2})",
+   "page": 61,
+   "text": "<a r=\"Tosefta Sotah (Lieberman) 5:13\">Tosefta Sotah 5:13</a>: אמר ר׳ יהושע כך היה דורש יהודה בן פטורי [R. Joshua said: This is how Judah ben Petura used to expound]. The Erfurt codex (ed. Zuckermandel, p. 303) also adds משום רבי עקיבא [in the name of Rabbi Akiva]. This addition was prompted by Mishnah Sotah 5:3, where Akiva presents what the Tosefta attributes to Ben Petura, and does so בו ביום [on that day], on the day when Gamaliel II was removed from office. In the Tosefta Ben Petura's other saying then follows, also introduced with ר׳ יהושע אומר משום בן פטורי [R. Joshua says in the name of Ben Petura] (<a r=\"Tosefta Sotah (Lieberman) 6:1\">beginning of ch. 6</a>, according to the Erfurt codex and <a r=\"Yalkut Shimoni on Nach 914:3\">Yalkut Shimoni on Job, § 914</a>). In the Mishnah (<a r=\"Mishnah Sotah 5:5\">5:5</a>) its counterpart is what Joshua ben Hyrcanus presented on the same day. There too Job's love for God is proved, but from Job 13:15 [print: 13:5] and 27:5. These differing statements of the Mishnah and the Tosefta about the authors of the two sayings can be reconciled if we assume that both Akiva and Joshua ben Hyrcanus presented the sayings in the name of Ben Petura; in the Tosefta, after all, it is Joshua, that is, Joshua ben Hyrcanus, who transmits both in his name. Or else the fact that the Mishnah names Akiva as author before the first saying is to be explained by the proximity of the other sayings that belong to him."
+  },
+  {
+   "marker": "^{61_3})",
+   "page": 61,
+   "text": "The baraita in the Yerushalmi (<a r=\"Jerusalem Talmud Sotah 5:5\">Sotah 20c</a>) has this as תני ר׳ יהודה [R. Judah taught], perhaps corrupted from תני ר׳ יהושע [R. Joshua taught]. See also the <a r=\"here:61_2\">previous note</a>."
+  },
+  {
+   "marker": "^{62_1})",
+   "page": 62,
+   "text": "Mishnah Sotah 5:5."
+  }
+ ],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "Bacher writes \"Ben Paturi.\" The English uses the form Ben Petura, which he mentions in the note."
+  },
+  {
+   "id": "b",
+   "text": "According to Bavli Berakhot 28a, the words \"on that day\" in the Mishnah always refer to the day on which Eleazar ben Azariah was appointed head of the academy in place of Gamaliel II."
+  }
+ ],
+ "meta": {
+  "section": "12"
+ }
+}

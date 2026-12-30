@@ -5,5 +5,58 @@
  {"note": 16, "from": "Ausspruche Jesus bei", "to": "Ausspruche Jesus' bei", "why": "read on the scan"},
  {"note": 22, "from": "Sukka 53a [?]", "to": "Sukka 53a", "why": "by the sense"},
  {"para": 7, "from": "zugeschrieben wurde, und zwar", "to": "zugeschrieben wurde; und zwar", "why": "read on the scan"}
+],
+"4": [
+ {"note": 3, "from": "אמרו כפי חגי", "to": "אמרו מפי חגי", "why": "read on the scan"},
+ {"note": 3, "from": "Jose b. Chalafta's", "to": "Jose b. Chalaftha's", "why": "read on the scan"},
+ {"note": 20, "from": "כֹּבְשִׁים[?]", "to": "כֹּבְשִׁים", "why": "by the sense"},
+ {"note": 21, "from": "הלא לא נברא", "to": "והלא לא נברא", "why": "read on the scan"}
+],
+"5@1-6": [
+ {"note": 10, "from": "אמות בל[?] תורה", "to": "אמות בל תורה", "why": "read on the scan"},
+ {"note": 12, "from": "היו כתנין גדולותיו", "to": "היו מתנין גדולותיו", "why": "by the sense"},
+ {"note": 13, "from": "ראה העבר הזה", "to": "ראה העבד הזה", "why": "read on the scan"},
+ {"note": 20, "from": "s. v. חמר II", "to": "s. v. המר II", "why": "read on the scan"}
+],
+"5@7-11": [
+ {"note": 6, "from": "לכינום doch", "to": "לכינוס doch", "why": "by the sense"},
+ {"note": 15, "from": "אנגטום", "to": "אנגטוס", "why": "by the sense"},
+ {"note": 15, "from": "הונגטום", "to": "הונגטוס", "why": "by the sense"},
+ {"note": 15, "from": "קונטרוקים", "to": "קונטרוקוס", "why": "by the sense"},
+ {"note": 15, "from": "<i>Quietus</i>[?]", "to": "<i>Quietus</i>", "why": "by the sense"},
+ {"note": 17, "from": "קוביוסטים", "to": "קוביוסטיס", "why": "by the sense"},
+ {"note": 18, "from": "ועוף[?]", "to": "ועוד", "why": "read on the scan"},
+ {"note": 38, "from": "כדבי ר״י", "to": "בדבי ר״י", "why": "read on the scan"},
+ {"para": 5, "from": "euerer[?] Feinde", "to": "euerer Feinde", "why": "by the sense"}
+],
+"7": [
+ {"para": 2, "from": "Hilleliten an: auch", "to": "Hilleliten an; auch", "why": "read on the scan"},
+ {"note": 11, "from": "Elija l, c 30", "to": "Elija I, c 30", "why": "read on the scan"}
+],
+"8": [
+ {"note": 18, "from": "mit Wei,[?] gefüllt", "to": "mit Wei, gefüllt", "why": "read on the scan"},
+ {"note": 18, "from": "Ton sesta[?],", "to": "Ton sefta,", "why": "read on the scan"},
+ {"note": 18, "from": "doks“[?] zu", "to": "doks“ zu", "why": "read on the scan"}
+],
+"9": [
+ {"note": 4, "from": "unrichtigen יצר הרים", "to": "unrichtigen יוצר הרים", "why": "read on the scan"}
+],
+"10": [
+ {"note": 14, "from": "vor dem Meister faßen", "to": "vor dem Meister saßen", "why": "read on the scan"}
+],
+"12": [
+ {"note": 5, "from": "mit ר יהושע אומר", "to": "mit ר׳ יהושע אומר", "why": "read on the scan"}
+],
+"13": [
+ {"para": 4, "from": "Art <i>darf</i> man", "to": "Art darf man", "why": "read on the scan"},
+ {"note": 11, "from": "מפכים: ועתידין להיות (Tos. מפכרכין ועולין כמין פי הפך הזה) המים מפכים יוצאין", "to": "מפכים: המים מפכים (Tos. מפכרכין ועולין כמין פי הפך הזה) ועתידין להיות יוצאין", "why": "read on the scan"}
+],
+"14": [
+ {"para": 2, "from": "zu [?] seinen", "to": "mit seinen", "why": "read on the scan"},
+ {"note": 7, "from": "לפיים המלך", "to": "לפייס המלך", "why": "read on the scan"}
+],
+"15": [
+ {"note": 18, "from": "יִפָּתְרוּ [?]", "to": "יִסָּתְרוּ", "why": "read on the scan"},
+ {"note": 13, "from": "אמאום", "to": "אמאוס", "why": "by the sense", "all": true}
 ]
 }

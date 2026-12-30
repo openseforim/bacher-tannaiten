@@ -82,7 +82,8 @@ def main() -> None:
         if len(names) > 1 and names[0][0] == c["en"]:                        # the heading of a chapter with several sages is no sage
             names = names[1:]
         en, de = ((names[0][k] if len(names) == 1 else f"{names[0][k]} – {names[-1][k]}") for k in (0, 1))
-        c["parts"].append({"key": x["key"], "letter": "", "de": de, "en": en, "from": x["from"], "to": x["to"], "words": sum(s[2] for s in x["sections"])})
+        c["parts"].append({"key": x["key"], "letter": "", "de": de, "en": en, "from": x["from"], "to": x["to"], "words": sum(s[2] for s in x["sections"]),
+                           **({"all": [e for e, _ in names]} if len(names) > 2 else {})})        # every sage of the page, for the contents
     last_page = {v: max(x["to"] for x in layout if x["vol"] == v) for v in OFFSET}
     images = {str(v): {str(p): p + o for p in range(1, last_page[v] + 1)} for v, o in OFFSET.items()}
     for name, text in (("plan", lines(chapters)), ("layout", lines(layout)), ("images", json.dumps(images) + "\n"), ("page-starts", "[]\n")):

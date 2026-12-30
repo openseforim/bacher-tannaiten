@@ -72,6 +72,9 @@ completion of the Mishnah (135 to 220 CE). His notes give the sources and compar
         body = re.sub(r"note (\d+)_(\w+)(, p\. \d+)?", r"note \2, p. \1", body)
         body = re.sub(r'id="u(\d+)" data-label="§ \d+, (p\. \w+)"', r'id="u\1" data-label="row \1, \2"', body)
         body = re.sub(r'<span class="cnt">§§? ', '<span class="cnt">pp. ', body)
+        if name == "index.html":                                              # a page with several sages: all their names
+            for q in (q for c in self.plan for q in c["parts"] if "all" in q):
+                body = body.replace(f'{q["en"]} <span class="cnt">', f'{" · ".join(q["all"])} <span class="cnt">')
         super().write(name, head, body)
 
     def label(self, p: dict) -> str:
