@@ -38,7 +38,7 @@ NAMES = {
 }
 # a long section in parts for several agents: number -> the last paragraph of each part but the last; slug-1, slug-2, ... on one page
 CUTS = {5: [6], 16: [5], 17: [10, 20], 18: [8, 19], 19: [8, 19], 20: [14, 23], 21: [4], 22: [15, 24], 23: [9, 22, 29, 41, 48, 57, 63], 26: [7], 39: [6], 52: [7],
-        58: [5, 11, 16, 22, 26, 31, 35], 59: [7, 15, 23, 29, 42, 48, 54, 59], 60: [7, 18, 35, 41], 61: [5, 12, 20], 62: [9, 17, 19, 21, 37], 65: [4], 66: [5], 68: [4], 69: [2]}
+        58: [5, 11, 15, 21, 25, 30, 34], 59: [7, 15, 23, 29, 42, 48, 54, 59], 60: [7, 18, 35, 41], 61: [5, 12, 20], 62: [9, 17, 19, 21, 37], 65: [4], 66: [5], 68: [4], 69: [2]}
 # a very long section on several pages of the site: number -> (file, name, the last of its parts in CUTS). The file names stay for ever.
 SPLIT = {23: [("akiva", "Akiva: Maxims. Israel", 3), ("akiva-exegesis", "Akiva: Study and exegesis", 5), ("akiva-homiletics", "Akiva: Homiletics. God and the world", 8)],
          58: [("meir", "Meir: Life, maxims, study", 3), ("meir-exegesis", "Meir: Israel and the nations. Exegesis", 6), ("meir-homiletics", "Meir: Homiletics. God and the world", 8)],

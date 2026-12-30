@@ -29,7 +29,7 @@ English translation beside the German text. Live: <https://openseforim.org/bache
 
 ## State
 
-Volume I (1903) is complete: chapters I–XIII, the preface and the two appendices are translated and reviewed. Next: volume II, from Meir on.
+Volume I (1903) is complete. Of volume II (1890) the preface and chapter I, Meir (pp. 1–69), are translated and reviewed. Next: chapter II, Shimon bar Yoḥai.
 
 ## Quality of the transcription
 

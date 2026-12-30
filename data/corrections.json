@@ -353,5 +353,58 @@
 ],
 "54": [
  {"para": 17, "from": "טגרם[?]", "to": "טגרס", "why": "by the sense"}
+],
+"58@1-5": [
+ {"note": 15, "from": "ומְצִיתוֹ", "to": "וּמִצֵיתוֹ", "why": "read on the scan"},
+ {"note": 18, "from": "דלתִי[?]", "to": "דלתִי", "why": "read on the scan"},
+ {"note": 21, "from": "Gen. v.[?] c. 100", "to": "Gen. v. c. 100", "why": "read on the scan"},
+ {"note": 27, "from": "Namen מִיאשא", "to": "Namen מיאשא", "why": "read on the scan"},
+ {"note": 27, "from": "Namens Kitob", "to": "Namens Kitób", "why": "read on the scan"},
+ {"note": 34, "from": "verschrieben zu זבריה", "to": "verschrieben zu זבדיה", "why": "read on the scan"}
+],
+"58@6-11": [
+ {"note": 2, "from": "(Gen. 3, 21) .... בתורתו", "to": "(Gen. 3, 21) .... בתולתו", "why": "read on the scan"},
+ {"note": 17, "from": "ר״י (= [?] ר׳ יוחנן)", "to": "ר״י (= ר׳ יוחנן)", "why": "by the sense"},
+ {"note": 23, "from": "שהעושר שלו.,", "to": "שהעושר שלו,", "why": "read on the scan"},
+ {"note": 50, "from": "ברכא דכולא", "to": "כרכא דכולא", "why": "read on the scan"}
+],
+"58@12-15": [
+ {"note": 21, "from": "in מאד liest", "to": "in מְאד liest", "why": "read on the scan"},
+ {"note": 22, "from": "שֶׁאוֹמֵר אֱמֵנִים [?] wobei", "to": "שֶאוֹמר אֲמֵנים. wobei", "why": "read on the scan"},
+ {"note": 27, "from": "התורה כולו:", "to": "התורה כולה", "why": "read on the scan"},
+ {"note": 28, "from": "ורקיע לנוגה נוגה לקשת", "to": "ורקיע לנוגה ונוגה לקשת", "why": "read on the scan"}
+],
+"58@16-21": [
+ {"note": 4, "from": "בנים לא אמין בם", "to": "בנים לא אמון בם", "why": "read on the scan"},
+ {"note": 6, "from": "ויהיו", "to": "והיו", "why": "read on the scan"},
+ {"para": 5, "from": "(ib v.[?] 6)", "to": "(ib r. 6)", "why": "read on the scan"},
+ {"note": 48, "from": "והוא משיב.", "to": "והוא משיב שואלין אותו והוא משיב.", "why": "read on the scan"}
+],
+"58@22-25": [
+ {"para": 3, "from": "רָד ים[?]", "to": "רָד יָם", "why": "read on the scan"},
+ {"para": 3, "from": "לְבַית[?]", "to": "לבַיִת", "why": "read on the scan"},
+ {"para": 3, "from": "אֲמֵנִים[?]", "to": "אֲמֵנים", "why": "read on the scan"},
+ {"note": 16, "from": "פורה[?] ומביא", "to": "פורח ומביא", "why": "read on the scan"},
+ {"note": 24, "from": "נפתחא, נפתאה)", "to": "נפתחא, נפתחאה)", "why": "read on the scan"},
+ {"note": 24, "from": "נַפְתֻּחִים", "to": "נַפְתֻחים", "why": "read on the scan"},
+ {"note": 27, "from": "בְמַעשה", "to": "במעשה", "why": "read on the scan"},
+ {"note": 30, "from": "מה׳ל[?]", "to": "מהול", "why": "read on the scan"}
+],
+"58@26-30": [
+ {"note": 3, "from": "στήμων[?]", "to": "στήμων", "why": "read on the scan"},
+ {"note": 51, "from": "געו[?]", "to": "געו", "why": "read on the scan"}
+],
+"58@31-34": [
+ {"note": 2, "from": "<a r=\"here:52_4\">S. 52, Anm. 4</a>", "to": "<a r=\"here:41_1\">S. 52, Anm. 4</a>", "why": "by the sense"},
+ {"note": 3, "from": "מצינו בעוזיהו", "to": "מצינו בעזיהו", "why": "read on the scan"}
+],
+"58@35-43": [
+ {"para": 2, "from": "Zusammensetzung aus כאה", "to": "Zusammensetzung aus סאה", "why": "read on the scan"},
+ {"note": 8, "from": "Strafgertcht [?]", "to": "Strafgericht", "why": "read on the scan"},
+ {"note": 13, "from": "<a r=\"here:26_26\">S. 26, Anm. 26</a>", "to": "<a r=\"here:62_2\">S. 26, Anm. 26</a>", "why": "by the sense"}
+],
+"59@1-7": [
+ {"note": 22, "from": "Ukzin 3, 13", "to": "Ukkzin 3, 13", "why": "read on the scan"},
+ {"note": 32, "from": "כן היה ר׳ שמעון", "to": "כן הוה ר׳ שמעון", "why": "read on the scan"}
 ]
 }
