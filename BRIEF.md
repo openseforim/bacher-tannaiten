@@ -146,3 +146,5 @@ You did not translate the piece. Work in the files of the piece ("en", `.doubts.
 - Jochanan der Sandalenmacher → Yoḥanan ha-Sandlar.
 - Trieb (yetzer) → inclination. Minim: roman, capital, "the Minim".
 - Volume II cites volume I ("oben I, 407") by the pages of the first edition (1884). The English keeps the number: "see vol. I, p. 407", with no tag; the build links it to the place where p. 407 of 1884 begins. "Oben S. 40" (volume II itself) is a normal cross-reference.
+- "unter Tarphons Vorsitze" → "Tarfon presided over ..." / "led by Tarfon" (owner, 31-Dec-2026), not "under Tarfon's presidency". "The presidency" only as the name of the office.
+- Stiftszelt → Tent of Meeting; Stiftshütte → Tabernacle (31-Dec-2026).

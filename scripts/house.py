@@ -19,6 +19,8 @@ SAME = [(r"\bblessed be he\b", "blessed be He"), (r"\bMat(?:y|i)a ben (?:Ḥaras
         (r'"(\^\{\w+\}\))!', r'!"\1'),      # the closing quotation mark stands behind "!"
         (r"\bhis partner in controversy\b", "his opponent in their disputes"), (r"\bcontroversies\b", "disputes"), (r"\bcontroversy\b", "dispute"),      # owner, 30-Dec-2026
         (r"<b>(\d+\. .*?)\.</b>", r"<b>\1</b>")]
+SAGE = r"(?:ben|bar|the|of|R\\.|Abba|Akiva|Berurya?i?ah|Dosa|Dostai|Eleazar|Eliezer|Elisha|Avuyah|Gamaliel|Galilean|Hadrian|Ḥanina|Ḥananiah|Ḥakhinai|Hillel|Ḥiyya|Huna|Hyrcanus|Ilai|Ishmael|Jonathan|Joshua|Josiah|Judah|Levi|Lakish|Meir|Modi'in|Nathan|Nehemiah|Nehorai|Pappus|Perata|Rav|Rava|Rabbi|Samuel|Shimon|Shammua|Tarfon|Yannai|Yitzḥak|Yoḥai|Yoḥanan|Yose|Yonah|Zakkai|Azariah|Bar Kappara|Ephraim|Maksha'a|Aḥer|ha-Kappar|Yair|Pinḥas|Mari|Kahana|Nuri|Korḥah|Ḥalafta|I|II)"
+SAME.append((rf"<i>((?:{SAGE}[ -]?)+(?:'s?|’s?)?,?)</i>", r"\1"))      # names of sages are roman (Bacher's spaced type)
 for name in sys.argv[1:]:
     f = ROOT / f"data/pieces/{name}.json"
     rows, n = json.loads(f.read_text("utf-8")), 0
