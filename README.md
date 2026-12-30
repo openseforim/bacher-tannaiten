@@ -29,7 +29,7 @@ English translation beside the German text. Live: <https://openseforim.org/bache
 
 ## State
 
-Volume I (1903) is complete. Of volume II (1890) the preface and chapters I to V, Meir, Shimon bar Yoḥai, Yose ben Ḥalafta, Judah bar Ilai, and Judah and Nehemiah (pp. 1–274), are translated and reviewed. Next: chapter VI, Eleazar ben Shammua.
+Volume I (1903) is complete. Of volume II (1890) the preface and chapters I to VII, from Meir to the younger Eliezer ben Jacob (pp. 1–291), are translated and reviewed. Next: chapter VIII, Eliezer, the son of Yose the Galilean.
 
 ## Quality of the transcription
 

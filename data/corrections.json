@@ -574,5 +574,13 @@
  {"note": 4, "from": "הַנִּיחַ", "to": "הִנִיחַ", "why": "read on the scan"},
  {"note": 16, "from": "בָּנָיָא", "to": "בָנויָא", "why": "read on the scan"},
  {"note": 24, "from": "דַּבָּרִים", "to": "דַבָּרִים", "why": "read on the scan"}
+],
+"63": [
+ {"para": 2, "from": "^{275_2}), in dessen", "to": "^{275_2}); in dessen", "why": "read on the scan"},
+ {"note": 36, "from": "(3 b)", "to": "(3 d)", "why": "read on the scan"}
+],
+"64": [
+ {"note": 32, "from": "für חסרא nach", "to": "für חסדא nach", "why": "read on the scan"},
+ {"para": 3, "from": "גאךָ=גוך", "to": "גאך=גוך", "why": "read on the scan"}
 ]
 }
