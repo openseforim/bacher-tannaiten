@@ -29,7 +29,7 @@ English translation beside the German text. Live: <https://openseforim.org/bache
 
 ## State
 
-Chapters I–X of volume I (pp. 1–232) are translated and reviewed. Next: chapter XI, Ishmael ben Elisha (p. 232).
+Chapters I–XII of volume I (pp. 1–342) are translated and reviewed. Next: chapter XIII, the contemporaries and older disciples of Akiva (p. 342).
 
 ## Quality of the transcription
 

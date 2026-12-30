@@ -141,3 +141,6 @@ You did not translate the piece. Work in the files of the piece ("en", `.doubts.
 - Schlußfolgerung (a method of exegesis) → inference.
 - Patriarch (the Nasi: Gamaliel, Judah I) → capital P (owner, 30-Dec-2026); the biblical patriarchs → small p. "The Modi'ite", with the apostrophe.
 - Pronouns for God → small (he, his), except "blessed be He" and where the word is a name ("Him who spoke and the world came into being").
+- Ishmael's "13 Regeln" → the Thirteen Rules. Die Schrift / die Tora spricht in der Sprache der Menschen → Scripture / the Torah speaks in the language of human beings.
+- Pappos → Pappus (Pappus ben Judah). Papias is another person.
+- Jochanan der Sandalenmacher → Yoḥanan ha-Sandlar.

@@ -166,5 +166,64 @@
  {"note": 36, "from": "אחד כר״מח[?] איברים", "to": "אחד מר״מח איברים", "why": "read on the scan"},
  {"note": 36, "from": "לכל׳ גופו", "to": "לכל גופו", "why": "read on the scan"},
  {"note": 42, "from": "כל[?] אדם", "to": "כל אדם", "why": "read on the scan"}
+],
+"22@1-15": [
+ {"note": 2, "from": "<a r=\"here:172_1\">S. 172", "to": "<a r=\"here:166_1\">S. 172", "why": "read on the scan"},
+ {"note": 13, "from": "11 a: Semach", "to": "11 a; Semach", "why": "read on the scan"},
+ {"note": 20, "from": "בקי[?] באגדות", "to": "בקי באגדות", "why": "read on the scan"},
+ {"note": 41, "from": "תחלת השִירה", "to": "תחלת השירה", "why": "read on the scan"},
+ {"note": 43, "from": "קלים וחמירים", "to": "קלים וחמורים", "why": "read on the scan"}
+],
+"22@16-24": [
+ {"para": 3, "from": "geirrt: essen", "to": "geirrt; essen", "why": "read on the scan"},
+ {"note": 18, "from": "ist sogar שמעון zu", "to": "ist sogar ר׳ שמעון zu", "why": "read on the scan"},
+ {"note": 23, "from": "אתהן = את", "to": "את הן = את", "why": "read on the scan"},
+ {"note": 33, "from": "כאן היה ר׳", "to": "מכאן היה ר׳", "why": "read on the scan"}
+],
+"22@25-35": [
+ {"note": 36, "from": "זהדריאל[?] אלהי", "to": "יהדריאל אלהי", "why": "read on the scan"},
+ {"note": 36, "from": "כך כח לי", "to": "כך סח לי", "why": "read on the scan"}
+],
+"23@1-9": [
+ {"note": 11, "from": "יהושע הגרסי", "to": "יהושע הנרסי", "why": "read on the scan"},
+ {"note": 16, "from": "אוצר בלום[?]", "to": "אוצר בלוס", "why": "read on the scan"},
+ {"note": 16, "from": "Leseart mit ב", "to": "Leseart mit ם", "why": "read on the scan"},
+ {"note": 25, "from": "תשב בעיר", "to": "תשב בעיד", "why": "read on the scan"},
+ {"note": 26, "from": "ספר[?] בן סירא", "to": "כפר בן סירא", "why": "read on the scan"},
+ {"note": 37, "from": "הקי׳", "to": "הקו׳", "why": "read on the scan"},
+ {"note": 38, "from": "בסחורה מחכים", "to": "בסחורה מחבים", "why": "read on the scan"}
+],
+"23@10-22": [
+ {"note": 3, "from": "<a r=\"here:103_3\">S. 103, Anm. 3</a>", "to": "<a r=\"here:108_3\">S. 108, Anm. 3</a>", "why": "read on the scan"},
+ {"note": 3, "from": "לחטא[?] חמור", "to": "לחטא חמור", "why": "by the sense"},
+ {"note": 8, "from": "חלניסאי[?]", "to": "חלניסאי", "why": "read on the scan"},
+ {"note": 24, "from": "Namens“. (קדוש", "to": "Namens“ (קדוש", "why": "read on the scan"}
+],
+"23@23-30": [
+ {"note": 17, "from": "Midr.[?] der 10 Geb. מוכח", "to": "Midr. der 10 Geb. מוכח", "why": "by the sense"},
+ {"note": 19, "from": "sicatur. -- Von", "to": "sicatur. — Von", "why": "read on the scan"},
+ {"note": 35, "from": "Goldsahn", "to": "Goldfahn", "why": "read on the scan"},
+ {"note": 37, "from": "Theologie[?]", "to": "Theologie", "why": "read on the scan"}
+],
+"23@43-49": [
+ {"note": 4, "from": "בוראי. S. über", "to": "בודאי. S. über", "why": "read on the scan"},
+ {"note": 15, "from": "עקיבא דורש ואין", "to": "עקיבא דורשם ואין", "why": "read on the scan"},
+ {"note": 18, "from": "אלוה אחר ירש", "to": "אלוה אחד ירש", "why": "read on the scan"},
+ {"note": 38, "from": "Orients, 1818 [?]", "to": "Orients, 1848", "why": "read on the scan"}
+],
+"23@50-58": [
+ {"note": 21, "from": "Ueberganges aus פפוס in", "to": "Ueberganges aus פפיס in", "why": "read on the scan"},
+ {"note": 21, "from": "ר׳ פפוס [?] in ed. Bomberg", "to": "ר׳ פפוס in ed. Bomberg", "why": "read on the scan"},
+ {"note": 21, "from": "muß דרש ר׳ פפוס [?]", "to": "muß דרש ר׳ פפוס", "why": "read on the scan"},
+ {"note": 31, "from": "נמחל לו בייסורים. Für", "to": "נמחל לו בייסורים נמחל לו. Für", "why": "read on the scan"}
+],
+"23@59-64": [
+ {"note": 5, "from": "כמספר הדדרמון", "to": "כמספד הדדרמון", "why": "read on the scan"},
+ {"note": 18, "from": "auf ben[?] Sabbath", "to": "auf ben Sabbath", "why": "read on the scan"},
+ {"note": 21, "from": "חמשה דברים[?] היה ר׳ עקיבא דורש כמין", "to": "חמשה דברים היה ר׳ עקיבא דורשן כמין", "why": "read on the scan"}
+],
+"23@65-74": [
+ {"para": 4, "from": "‚<i>Gotteswagen", "to": "„<i>Gotteswagen", "why": "read on the scan"},
+ {"note": 23, "from": "S. 136[?]", "to": "S. 136", "why": "read on the scan"}
 ]
 }

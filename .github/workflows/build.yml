@@ -15,6 +15,10 @@ on:
         description: "allow pages to vanish or lose text (a change that is meant)"
         type: boolean
         default: false
+# One build at a time: with a full queue on GitHub, an older build must not finish after a newer one.
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
   build:
     uses: openseforim/kit/.github/workflows/build-reader.yml@v0

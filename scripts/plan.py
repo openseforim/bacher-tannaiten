@@ -37,7 +37,7 @@ NAMES = {
     100: ("ch-2-18", "The contemporaries of Judah the Prince"), 112: ("ch-2-19", "Tannaim of various and uncertain times"), 137: ("additions-2", "Additions to the first volume"),
 }
 # a long section in parts for several agents: number -> the last paragraph of each part but the last; slug-1, slug-2, ... on one page
-CUTS = {5: [6], 16: [5], 17: [10, 20], 18: [8, 19], 19: [8, 19], 20: [14, 23], 21: [4], 22: [15, 24], 23: [9, 22, 30, 42, 49, 58, 64]}
+CUTS = {5: [6], 16: [5], 17: [10, 20], 18: [8, 19], 19: [8, 19], 20: [14, 23], 21: [4], 22: [15, 24], 23: [9, 22, 30, 42, 49, 58, 64], 26: [7], 39: [6], 52: [7]}
 # a very long section on several pages of the site: number -> (file, name, the last of its parts in CUTS). The file names stay for ever.
 SPLIT = {23: [("akiva", "Akiva: Maxims. Israel", 3), ("akiva-exegesis", "Akiva: Study and exegesis", 5), ("akiva-homiletics", "Akiva: Homiletics. God and the world", 8)]}
 LEFT_OUT = {2, 55, 56, 138, 139}                         # tables of contents and indexes
