@@ -267,12 +267,12 @@
 ],
 "34": [
  {"note": 5, "from": "statt לכה [?] hat", "to": "statt למה hat", "why": "read on the scan"},
- {"note": 11, "from": "Aus לברכים [?] wurde", "to": "Aus לברכים wurde", "why": "read on the scan"}
+ {"note": 11, "from": "Aus לברכים [?] wurde", "to": "Aus לברכים wurde", "why": "read on the scan"},
+ {"note": 11, "from": "אפרכום", "to": "אפרכוס", "why": "samekh and final mem look alike in this type"}
 ],
 "36": [
  {"note": 1, "from": "קָסְמָא [?] zu", "to": "קָסְמָא zu", "why": "read on the scan"},
- {"note": 2, "from": "Messia-prophezeiung [?]", "to": "Messiasprophezeiung", "why": "read on the scan"},
- {"note": 2, "from": "מערת פמיאס", "to": "מערת פמיאם", "why": "read on the scan"}
+ {"note": 2, "from": "Messia-prophezeiung [?]", "to": "Messiasprophezeiung", "why": "read on the scan"}
 ],
 "37": [
  {"note": 11, "from": "שיורדין בקישוי", "to": "שיורדין בקישי", "why": "read on the scan"},
@@ -341,11 +341,7 @@
  {"para": 8, "from": "entschwunden war: hingegen", "to": "entschwunden war; hingegen", "why": "read on the scan"}
 ],
 "53": [
- {"para": 5, "from": "Censurtext: ובש״ס", "to": "Censurtext: ובש״ם", "why": "read on the scan"},
- {"para": 6, "from": "ולשנות בש״ס", "to": "ולשנות בש״ם", "why": "read on the scan"},
  {"para": 6, "from": "ursprünglich: לשנות", "to": "ursprünglich: ולשנות", "why": "read on the scan"},
- {"para": 6, "from": "ש״ס machte", "to": "ש״ם machte", "why": "read on the scan"},
- {"note": 16, "from": "ס׳ מסכתות", "to": "ם׳ מסכתות", "why": "read on the scan"},
  {"note": 18, "from": "מלאכי השרת", "to": "מלאבי השרת", "why": "read on the scan"},
  {"para": 27, "from": "אֶשְׁכֹּל", "to": "אשֵׁכֹּל", "why": "read on the scan"},
  {"para": 27, "from": "פנים מסבירות", "to": "פנים מסבירת", "why": "read on the scan"},
@@ -505,7 +501,35 @@
  {"note": 19, "from": "וא׳ אפשר", "to": "ואי אפשר", "why": "read on the scan"},
  {"note": 24, "from": "ובשאין אתם עדי", "to": "וכשאין אתם עדי", "why": "read on the scan"}
 ],
+"60@1-7": [
+ {"note": 15, "from": "אמר לי ר׳", "to": "אמר לו ר׳", "why": "read on the scan"},
+ {"note": 38, "from": "נִימוֹקֵי[?]", "to": "נִימוֵֹקֹי", "why": "read on the scan"},
+ {"note": 38, "from": "־קִי[?]", "to": "־קוּ", "why": "read on the scan"},
+ {"note": 38, "from": "פְּעוּל-Form", "to": "פִּעוּל-Form", "why": "read on the scan"},
+ {"note": 38, "from": "פִּיוּם", "to": "פִּיוּס", "why": "by the sense"},
+ {"note": 38, "from": "פִּיֵּם", "to": "פִּיֵס", "why": "by the sense"},
+ {"note": 38, "from": "Suffix ־ו", "to": "Suffix ־וֹ", "why": "read on the scan"}
+],
+"60@8-18": [
+ {"note": 2, "from": "J. b. Ch der Ausdruck", "to": "J. b. Ch. der Ausdruck", "why": "read on the scan"},
+ {"note": 12, "from": "אינו ״ למי", "to": "אינו י' למי", "why": "read on the scan"},
+ {"note": 19, "from": "אריום", "to": "אריוס", "why": "samekh and final mem look alike in this type", "all": true}
+],
 "60@19-35": [
  {"para": 7, "from": "(Gen. 35, 22, von", "to": "Gen. 35, 22, von", "why": "read on the scan"}
+],
+"60@36-41": [
+ {"note": 50, "from": "י׳[?]", "to": "י׳", "why": "read on the scan"},
+ {"note": 64, "from": "אִהַב[?]", "to": "אִהַב", "why": "read on the scan"},
+ {"note": 64, "from": "אהֵב", "to": "אהב", "why": "read on the scan"},
+ {"note": 14, "from": "לסיני — מסיני", "to": "לסיני = מסיני", "why": "read on the scan"}
+],
+"60@42-56": [
+ {"para": 2, "from": "אֶיו[?]", "to": "אַיוֹ", "why": "read on the scan"},
+ {"note": 19, "from": "ולא[?] י׳", "to": "ול׳ י׳", "why": "read on the scan"},
+ {"note": 40, "from": "<i>Izchak</i>", "to": "<i>Jizchak</i>", "why": "read on the scan"}
+],
+"61@6-12": [
+ {"note": 6, "from": "— פרק eig.", "to": "— פרק, eig.", "why": "read on the scan"}
 ]
 }
