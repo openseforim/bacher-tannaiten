@@ -139,3 +139,4 @@ You did not translate the piece. Work in the files of the piece ("en", `.doubts.
 - Direct speech has quotation marks in the English also where Bacher has none.
 - T. Rufus (the Roman governor in the stories of Akiva) → Turnus Rufus.
 - Schlußfolgerung (a method of exegesis) → inference.
+- Patriarch (the Nasi: Gamaliel, Judah I) → capital P (owner, 30-Dec-2026); the biblical patriarchs → small p. "The Modi'ite", with the apostrophe.
