@@ -531,5 +531,25 @@
 ],
 "61@6-12": [
  {"note": 6, "from": "— פרק eig.", "to": "— פרק, eig.", "why": "read on the scan"}
+],
+"61@13-20": [
+ {"note": 3, "from": "שהוא תיקון סופרים und am Schlusse", "to": "שהוא תיקון סופרים אנשי כנסת הגדולה und am Schlusse", "why": "read on the scan"},
+ {"note": 13, "from": "(12 a): במלך", "to": "(12 a): כמלך", "why": "read on the scan"},
+ {"note": 24, "from": "אצעדה זו כרופסלא", "to": "אצעדה זו כדופסלא", "why": "read on the scan"},
+ {"note": 31, "from": "בייתום", "to": "בייתוס", "why": "by the sense"},
+ {"note": 34, "from": "וירא יי וינאץ", "to": "וירא יי ונאץ", "why": "read on the scan"}
+],
+"61@21-31": [
+ {"note": 15, "from": "und ‚eine[?] Rechte", "to": "und „seine Rechte", "why": "read on the scan"}
+],
+"62@10-17": [
+ {"para": 2, "from": "שְׁנַיִם[?]", "to": "שְׁנַיִם", "why": "read on the scan"},
+ {"note": 17, "from": "(יָקָר[?])", "to": "(יָקָר)", "why": "read on the scan"},
+ {"note": 26, "from": "aus רב\"י = רבי entstanden", "to": "aus רבי = רבי י׳ entstanden", "why": "read on the scan"},
+ {"para": 7, "from": "Knaben[?] zeigte", "to": "Knaben zeigte", "why": "read on the scan"},
+ {"note": 27, "from": "wo רבי נחמיה = רב נחמן", "to": "wo רב נחמן = רבי נחמיה", "why": "read on the scan"},
+ {"note": 43, "from": "וו׳יו[?] מצופים", "to": "והיו מצופים", "why": "read on the scan"},
+ {"note": 45, "from": "עיקף", "to": "עוקף", "why": "read on the scan"},
+ {"note": 47, "from": "Marthyrologie", "to": "Martyrologie", "why": "read on the scan"}
 ]
 }
