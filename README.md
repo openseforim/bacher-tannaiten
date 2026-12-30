@@ -29,7 +29,7 @@ English translation beside the German text. Live: <https://openseforim.org/bache
 
 ## State
 
-Chapters I–IV of volume I (pp. 1–72) are translated and reviewed. Next: chapter V, Gamaliel II (p. 73).
+Chapters I–VII of volume I (pp. 1–155) are translated and reviewed. Next: chapter VIII, Joshua ben Ḥananiah (p. 155).
 
 ## Quality of the transcription
 

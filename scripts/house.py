@@ -1,0 +1,25 @@
+"""Small things that must be alike in the whole work, in the English of the pieces: py -3.13 scripts/house.py PIECE ...  (before the merge)
+A dash at the end of a row (Bacher's separator between short remarks) goes out; one form of the names and formulas in SAME."""
+import json
+import re
+import sys
+from pathlib import Path
+
+sys.stdout.reconfigure(encoding="utf-8")
+ROOT = Path(__file__).resolve().parents[1]
+SAME = [(r"\bblessed be he\b", "blessed be He"), (r"\bMat(?:y|i)a ben (?:Ḥarash|Ḥeresh)\b", "Mattiah ben Ḥeresh"), (r"\bMattiah ben Ḥarash\b", "Mattiah ben Ḥeresh"),
+        (r"\bAbba Shaul\b", "Abba Saul"), (r"\bNakdimon ben Gorion\b", "Nakdimon ben Gurion"), (r"\bAcre\b", "Akko"), (r"\bHagiographa\b", "Ketuvim"),
+        (r"<b>(\d+\. .*?)\.</b>", r"<b>\1</b>")]
+for name in sys.argv[1:]:
+    f = ROOT / f"data/pieces/{name}.json"
+    rows, n = json.loads(f.read_text("utf-8")), 0
+    for r in rows:
+        t = r["en"]
+        if "para" in r:
+            t = re.sub(r"\s*[—–]+$", "", t)
+        for a, b in SAME:
+            t = re.sub(a, b, t)
+        n += t != r["en"]
+        r["en"] = t
+    f.write_text("[\n" + ",\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + "\n]\n", "utf-8", newline="\n")
+    print(name, n, "rows changed")

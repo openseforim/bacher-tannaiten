@@ -58,5 +58,64 @@
 "15": [
  {"note": 18, "from": "יִפָּתְרוּ [?]", "to": "יִסָּתְרוּ", "why": "read on the scan"},
  {"note": 13, "from": "אמאום", "to": "אמאוס", "why": "by the sense", "all": true}
+],
+"16@1-5": [
+ {"note": 1, "from": "<i>Jocha</i>- <i>nans</i>", "to": "<i>Jochanans</i>", "why": "read on the scan"},
+ {"note": 3, "from": "seinen Sohn Simon", "to": "seinen Sohn, Simon", "why": "read on the scan"},
+ {"note": 16, "from": "in R.[?] N.", "to": "in R. N.", "why": "read on the scan"},
+ {"note": 44, "from": "ייי[?] היא ששאל", "to": "וזו היא ששאל", "why": "read on the scan"},
+ {"note": 44, "from": "נביאי שקר היו?", "to": "נביאי שקר היו", "why": "read on the scan"}
+],
+"16@6-12": [
+ {"para": 1, "from": ")) fragte ihn", "to": ") fragte ihn", "why": "read on the scan"},
+ {"para": 5, "from": "Gamliel [?] scheint [?] die", "to": "Gamliel scheint die", "why": "read on the scan"},
+ {"note": 33, "from": "מַמְּלֹךְ א׳ ח׳", "to": "מַמְלִךְ א׳ ח׳", "why": "read on the scan"},
+ {"note": 42, "from": "כפר עיכום. Statt עיכום in", "to": "כפר עיכוס. Statt עיכוס in", "why": "by the sense"},
+ {"note": 42, "from": "איבום, אמום, איכום, איכום [?] zeigt", "to": "איבוס, אמוס, איכוס, איכוס zeigt", "why": "by the sense"},
+ {"note": 42, "from": "כ׳ איכום annehmen", "to": "כ׳ איכוס annehmen", "why": "by the sense"}
+],
+"17@1-10": [
+ {"note": 7, "from": "steht irrthümlich [?] בן עזריה", "to": "steht irrthümlich בן עזריה", "why": "read on the scan"}
+],
+"17@11-20": [
+ {"note": 9, "from": "סיאור, כאור", "to": "סיאור, סאור", "why": "by the sense"},
+ {"note": 22, "from": "מראך. ומראך נאוה", "to": "ומראך נאוה", "why": "read on the scan"},
+ {"note": 22, "from": "זה אלי ist als", "to": "זה אלי. מראך ist als", "why": "read on the scan"},
+ {"note": 26, "from": "לפי שוכה", "to": "לפי שזכה", "why": "read on the scan"}
+],
+"17@21-29": [
+ {"note": 24, "from": "119, 106 [?] zugeschrieben", "to": "119, 106 zugeschrieben", "why": "read on the scan"},
+ {"note": 27, "from": "עֵד [?].", "to": "עֵד.", "why": "read on the scan"},
+ {"note": 54, "from": "c. 35 g. E.", "to": "c. 35 g. A.", "why": "read on the scan"},
+ {"note": 54, "from": "c. 42 g. E.", "to": "c. 42 g. A.", "why": "read on the scan"}
+],
+"18@1-8": [
+ {"note": 4, "from": "כגתינתם[?] מסיני", "to": "כנתינתם מסיני", "why": "by the sense"},
+ {"note": 4, "from": "מלהכת[?] אותן", "to": "מלחכת אותן", "why": "read on the scan"},
+ {"note": 4, "from": "כלחיכתן[?] מסיני", "to": "כלחיכתן מסיני", "why": "read on the scan"},
+ {"note": 10, "from": "E. פחות חטאת זנית", "to": "E. פחזת חטאת זנית", "why": "read on the scan"},
+ {"note": 10, "from": "E. פחות השלכת", "to": "E. פחזת השלכת", "why": "read on the scan"},
+ {"note": 10, "from": "J. פחות חשבת", "to": "J. פחזת חשכת", "why": "read on the scan"},
+ {"note": 24, "from": "בשמים בריתו מן", "to": "בשמים ברייתו מן", "why": "read on the scan"},
+ {"note": 26, "from": "Taan. 9 b: abgekürzt", "to": "Taan. 9 b; abgekürzt", "why": "read on the scan"},
+ {"note": 32, "from": "לדוכסים ים", "to": "לדוכסיס ים", "why": "read on the scan"},
+ {"note": 33, "from": "דכסים הים", "to": "דכסיס הים", "why": "read on the scan"}
+],
+"18@9-19": [
+ {"note": 7, "from": "S. 117 [?], Anm. 6", "to": "S. 117, Anm. 6", "why": "read on the scan"},
+ {"note": 9, "from": "angestimm- [?] hätten", "to": "angestimmt hätten", "why": "by the sense"},
+ {"note": 10, "from": "Bar. die- [?] des", "to": "Bar. die des", "why": "by the sense"},
+ {"note": 23, "from": "כסאי בסאי [?] שאם", "to": "כסאי כסאי שאם", "why": "read on the scan"},
+ {"note": 27, "from": "c. 33 [?] Ende", "to": "c. 33 Ende", "why": "by the sense"}
+],
+"18@20-47": [
+ {"note": 21, "from": "כאצבעו היה מטטרון", "to": "באצבעו היה מטטרון", "why": "read on the scan"},
+ {"note": 21, "from": "zu Deut. 2. 30", "to": "zu Deut. 2, 30", "why": "read on the scan"},
+ {"note": 31, "from": "(II, 125, 3[?])", "to": "(II, 125, 3)", "why": "read on the scan"},
+ {"note": 55, "from": "ר\"א אומר[?] למי", "to": "ר\"א אומר למי", "why": "read on the scan"},
+ {"note": 55, "from": "לזקן[?]", "to": "לזקן", "why": "by the sense"},
+ {"note": 56, "from": "Masuût's", "to": "Masnût's", "why": "read on the scan"},
+ {"note": 58, "from": "במלך שהקב\"ה", "to": "ממלך שהקב\"ה", "why": "read on the scan"},
+ {"note": 59, "from": "ג' כן הצדקה", "to": "ג' מן הצדקה", "why": "read on the scan"}
 ]
 }

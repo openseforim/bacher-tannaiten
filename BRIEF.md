@@ -128,3 +128,13 @@ You did not translate the piece. Work in the files of the piece ("en", `.doubts.
 - Tosefta: use the tag of the Lieberman text ("Tosefta Bava Kamma (Lieberman) 7:2") where its count fits the count of Bacher.
 - Tags of the books of Samuel, Kings and Chronicles have Roman numbers: `<a r="I Samuel 2:6">`; the visible words stay "1 Samuel 2:6".
 - **A sentence stays in one row** (owner, 30-Dec-2026, on p. 65): when a row of the piece ends inside a sentence ("Die Worte:" | „ihm zu dienen …"), join the two rows, German and English. `py -3.13 scripts/splits.py <slug>` finds such places after the merge.
+- **The section headings, one wording for the whole work** (nouns, no full stop at the end; the number stays): Sentenzen. Charakteristische Worte / Aussprüche → Maxims. Characteristic sayings; Sentenzen und Sprüche → Maxims and sayings;
+  Das Studium der Lehre / des Gesetzes → The study of the Torah; Das Gebet → Prayer; Die Gebote → The commandments; Israel. Proselyten. Heiden. Judenchristen → Israel. Proselytes. Gentiles. Jewish Christians; Heidenthum →
+  Paganism; Polemisches → Polemics; Zu den biblischen Erzählungen und Personen → On biblical stories and persons; Zu den biblischen Geboten → On the biblical commandments; Exegetische Normen → Exegetical norms; Exegetisches →
+  Exegesis; Homiletisches → Homiletics; Kosmologisches → Cosmology; Eschatologisches → Eschatology; Messianisches → Messianism; Religionsphilosophisches → Philosophy of religion; Religionsgespräche → Religious disputations;
+  Erzählungen und Sagen → Stories and legends; Gleichnisse → Parables; Pseudepigraphisches → Pseudepigrapha.
+- the Ten Tribes (capitals).
+- "jung" of a text or a source (junge Midraschcompilation, jüngere Quelle) → late, later (the owner left it to us, 30-Dec-2026).
+- After the last correction of a piece: `py -3.13 scripts/house.py <piece>`, then `merge` and `splits.py` (the coordinator).
+- Direct speech has quotation marks in the English also where Bacher has none.
+- T. Rufus (the Roman governor in the stories of Akiva) → Turnus Rufus.

@@ -48,12 +48,16 @@ completion of the Mishnah (135 to 220 CE). His notes give the sources and compar
                 'title="Scan of Vol. I, p. 1 (from the reprint)">p.&nbsp;1</a>')
 
     def convert(self, t: str, lang: str, vol: int, before: str = "", second=None) -> str:
-        def here(m) -> str:
-            file = next((p["file"] for p in self.pages if p["vol"] == vol and f"^{{{m[1]}}})" in self.calls_of(p)), None)
-            return f'<a class="xref" href="{file}#{lang}-n{m[1]}">{m[2]}</a>' if file else m[2]
-        t = re.sub(r'<a r="here:(\w+)">(.*?)</a>', here, t)
+        t = self.here(t, lang, vol)
         t = re.sub(r'<e n="(\d+)"></e>', r'<span class="ed1" id="ed1-\1" title="Page \1 of the first edition (1884) begins here">[1884: \1]</span>' if lang == "de" else "", t)
         return super().convert(t, lang, vol, before, second)
+
+    def here(self, t: str, lang: str, vol: int) -> str:
+        """The cross-references to notes of the same volume: a link when the page is on the site."""
+        def one(m) -> str:
+            file = next((p["file"] for p in self.pages if p["vol"] == vol and f"^{{{m[1]}}})" in self.calls_of(p)), None)
+            return f'<a class="xref" href="{file}#{lang}-n{m[1]}">{m[2]}</a>' if file else m[2]
+        return re.sub(r'<a r="here:(\w+)">(.*?)</a>', one, t)
 
     def calls_of(self, p: dict) -> set:
         if "calls" not in p:
@@ -68,6 +72,7 @@ completion of the Mishnah (135 to 220 CE). His notes give the sources and compar
 
     def write(self, name: str, head: str, body: str) -> None:
         body = re.sub(r'<p class="contents"></p>\n', "", body)
+        body = self.here(body, "en", next((p["vol"] for p in self.pages if p["file"] == name), 1))    # in the translator's notes
         body = re.sub(r">\w+_(\w+)</a>", r">\1</a>", body)                                       # the number of a note as it is printed
         body = re.sub(r"note (\d+)_(\w+)(, p\. \d+)?", r"note \2, p. \1", body)
         body = re.sub(r'id="u(\d+)" data-label="§ \d+, (p\. \w+)"', r'id="u\1" data-label="row \1, \2"', body)
