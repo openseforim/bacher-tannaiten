@@ -334,6 +334,23 @@
 "52@1-7": [
  {"para": 6, "from": "Mischna noch die Tosephta", "to": "Mischna noch die Toseftha", "why": "read on the scan"}
 ],
+"52@8-16": [
+ {"note": 11, "from": "Numerverses", "to": "Numeriverses", "why": "read on the scan"},
+ {"note": 12, "from": "32[?]", "to": "32", "why": "read on the scan"},
+ {"note": 27, "from": "הגרות שמושכות", "to": "הגדות שמושכות", "why": "read on the scan"},
+ {"para": 8, "from": "entschwunden war: hingegen", "to": "entschwunden war; hingegen", "why": "read on the scan"}
+],
+"53": [
+ {"para": 5, "from": "Censurtext: ובש״ס", "to": "Censurtext: ובש״ם", "why": "read on the scan"},
+ {"para": 6, "from": "ולשנות בש״ס", "to": "ולשנות בש״ם", "why": "read on the scan"},
+ {"para": 6, "from": "ursprünglich: לשנות", "to": "ursprünglich: ולשנות", "why": "read on the scan"},
+ {"para": 6, "from": "ש״ס machte", "to": "ש״ם machte", "why": "read on the scan"},
+ {"note": 16, "from": "ס׳ מסכתות", "to": "ם׳ מסכתות", "why": "read on the scan"},
+ {"note": 18, "from": "מלאכי השרת", "to": "מלאבי השרת", "why": "read on the scan"},
+ {"para": 27, "from": "אֶשְׁכֹּל", "to": "אשֵׁכֹּל", "why": "read on the scan"},
+ {"para": 27, "from": "פנים מסבירות", "to": "פנים מסבירת", "why": "read on the scan"},
+ {"para": 27, "from": "יוסי בר חנינא", "to": "יוסי בר הנינא", "why": "read on the scan"}
+],
 "54": [
  {"para": 17, "from": "טגרם[?]", "to": "טגרס", "why": "by the sense"}
 ]

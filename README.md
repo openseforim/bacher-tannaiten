@@ -29,7 +29,7 @@ English translation beside the German text. Live: <https://openseforim.org/bache
 
 ## State
 
-Chapters I–XIII of volume I (pp. 1–449) and the prefaces of both volumes are translated and reviewed. Next: the two appendices of volume I, then volume II (Meir).
+Volume I (1903) is complete: chapters I–XIII, the preface and the two appendices are translated and reviewed. Next: volume II, from Meir on.
 
 ## Quality of the transcription
 
