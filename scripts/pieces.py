@@ -42,9 +42,27 @@ def marks(t: str) -> str:
     return re.sub(r"\s+", " ", t.replace("<br>", " ")).strip()
 
 
+def early_pages(t: str, page) -> str:
+    """Where the numbers of the notes begin again before the page mark, the digital text has the mark a word too late (pp. 94, 122, 275):
+    it goes before the word that has the note."""
+    last = 0
+    for m in re.finditer(re.escape(SUP) + r"(\d+)</sup>|" + PAGE.pattern, t):
+        if m[1] is None:
+            last = 0
+        elif int(m[1]) <= last:
+            mark = next(x for x in re.finditer(r" ?<small>" + PAGE.pattern + "</small>", t[m.end():]))
+            word = t.rindex(" ", 0, m.start()) + 1
+            a, b = m.end() + mark.start(), m.end() + mark.end()
+            return early_pages(t[:word] + mark[0].strip() + " " + t[word:a] + t[b:], page)
+        else:
+            last = int(m[1])
+    return t
+
+
 def take_notes(t: str, page) -> tuple:
     """The notes stand in the text, behind their numbers, in an <i> that can hold others. -> text, notes, the last page."""
     out, notes, at = [], [], 0
+    t = early_pages(t, page)
     for m in re.finditer(re.escape(SUP) + r"(\w+)</sup>", t):
         before = t[at:m.start()]
         page = ([page] + PAGE.findall(before))[-1]

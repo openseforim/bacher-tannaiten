@@ -127,3 +127,4 @@ You did not translate the piece. Work in the files of the piece ("en", `.doubts.
 - der Ewige → the Eternal (also in Bible verses, as Bacher has it); selige Fromme → the pious in bliss; Gaukler (קוביוסטיס) → conjurer.
 - Tosefta: use the tag of the Lieberman text ("Tosefta Bava Kamma (Lieberman) 7:2") where its count fits the count of Bacher.
 - Tags of the books of Samuel, Kings and Chronicles have Roman numbers: `<a r="I Samuel 2:6">`; the visible words stay "1 Samuel 2:6".
+- **A sentence stays in one row** (owner, 30-Dec-2026, on p. 65): when a row of the piece ends inside a sentence ("Die Worte:" | „ihm zu dienen …"), join the two rows, German and English. `py -3.13 scripts/splits.py <slug>` finds such places after the merge.

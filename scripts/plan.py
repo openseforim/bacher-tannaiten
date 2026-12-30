@@ -37,7 +37,7 @@ NAMES = {
     100: ("ch-2-18", "The contemporaries of Judah the Prince"), 112: ("ch-2-19", "Tannaim of various and uncertain times"), 137: ("additions-2", "Additions to the first volume"),
 }
 # a long section in parts for several agents: number -> the last paragraph of each part but the last; slug-1, slug-2, ... on one page
-CUTS = {5: [6]}
+CUTS = {5: [6], 16: [5], 17: [10, 20], 18: [8, 19]}
 LEFT_OUT = {2, 55, 56, 138, 139}                         # tables of contents and indexes
 FRONT, BACK = {1, 57}, {52, 53, 54, 137}
 ROMAN = re.compile(r"^([IVX]+)\. ")
