@@ -37,7 +37,9 @@ NAMES = {
     100: ("ch-2-18", "The contemporaries of Judah the Prince"), 112: ("ch-2-19", "Tannaim of various and uncertain times"), 137: ("additions-2", "Additions to the first volume"),
 }
 # a long section in parts for several agents: number -> the last paragraph of each part but the last; slug-1, slug-2, ... on one page
-CUTS = {5: [6], 16: [5], 17: [10, 20], 18: [8, 19], 19: [8, 19], 20: [14, 23], 21: [4]}
+CUTS = {5: [6], 16: [5], 17: [10, 20], 18: [8, 19], 19: [8, 19], 20: [14, 23], 21: [4], 22: [15, 24], 23: [9, 22, 30, 42, 49, 58, 64]}
+# a very long section on several pages of the site: number -> (file, name, the last of its parts in CUTS). The file names stay for ever.
+SPLIT = {23: [("akiva", "Akiva: Maxims. Israel", 3), ("akiva-exegesis", "Akiva: Study and exegesis", 5), ("akiva-homiletics", "Akiva: Homiletics. God and the world", 8)]}
 LEFT_OUT = {2, 55, 56, 138, 139}                         # tables of contents and indexes
 FRONT, BACK = {1, 57}, {52, 53, 54, 137}
 ROMAN = re.compile(r"^([IVX]+)\. ")
@@ -67,18 +69,27 @@ def main() -> None:
             for k, (lo, hi) in enumerate(zip(ends, ends[1:]), 1):
                 part = WORK.raw(f"{n}@{lo + 1}-{hi}")
                 sections.append([f"{slug}-{k}", f"{n}@{lo + 1}-{hi}", sum(WORK.words(x["text"]) for x in part["main"] + part["notes"])])
+        at = 0
+        for file, name, to in SPLIT.get(n, []):
+            own = [WORK.raw(s[1])["main"] for s in sections[at:to]]
+            span = [int(q) for d in own for x in d for q in [x["page"], *WORK.PAGE.findall(x["text"])] if str(q).isdigit()]
+            parts.append((chapters[-1], {"sections": sections[at:to], "n": n, "slug": file, "de": de, "en": name, "from": min(span), "to": max(span), "words": sum(s[2] for s in sections[at:to]), "alone": True}))
+            at = to
+        if n in SPLIT:
+            assert at == len(sections), n
+            continue
         parts.append((chapters[-1], {"sections": sections, "n": n, "slug": slug, "de": de, "en": en, "from": min(pages), "to": max(pages), "words": words}))
     layout, last = [], None
     for c, p in parts:
-        if last and last["c"] is c and sum(s[2] for s in last["sections"]) + p["words"] <= PAGE:
+        if last and last["c"] is c and not p.get("alone") and not last["alone"] and sum(s[2] for s in last["sections"]) + p["words"] <= PAGE:
             last["sections"] += p["sections"]
             last["to"] = max(last["to"], p["to"])
             last["names"].append((p["en"], p["de"]))
         else:
-            last = {"c": c, "file": p["slug"], "key": p["slug"], "sub": 0, "vol": c["vol"], "from": p["from"], "to": p["to"], "sections": p["sections"], "names": [(p["en"], p["de"])]}
+            last = {"c": c, "file": p["slug"], "key": p["slug"], "sub": 0, "vol": c["vol"], "from": p["from"], "to": p["to"], "sections": p["sections"], "names": [(p["en"], p["de"])], "alone": p.get("alone", False)}
             layout.append(last)
     for x in layout:
-        c, names = x.pop("c"), x.pop("names")
+        c, names, _ = x.pop("c"), x.pop("names"), x.pop("alone")
         if len(names) > 1 and names[0][0] == c["en"]:                        # the heading of a chapter with several sages is no sage
             names = names[1:]
         en, de = ((names[0][k] if len(names) == 1 else f"{names[0][k]} – {names[-1][k]}") for k in (0, 1))

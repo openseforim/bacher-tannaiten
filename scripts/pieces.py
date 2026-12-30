@@ -34,6 +34,8 @@ def itkin() -> dict:
         k = [i for i, x in enumerate(out[n]) if f"{words}<small>[¹{bad}]" in x]
         assert len(k) == 1, (n, bad, k)
         out[n][k[0]] = out[n][k[0]].replace(f"{words}<small>[¹{bad}]", f"{words}<small>[¹{good}]")
+    k = next(i for i, x in enumerate(out[23]) if "in folgenden drei Regeln<sup" in x)      # p. 275 ends inside "Regeln" (scan): the mark goes before the word, its note 1 is on p. 276
+    out[23][k] = out[23][k].replace(" <small>[S. 276]</small>", "", 1).replace("folgenden drei Regeln<sup", "folgenden drei <small>[S. 276]</small> Regeln<sup", 1)
     return out
 
 
