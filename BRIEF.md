@@ -78,6 +78,7 @@ of the type silently (zn → zu, anf → auf): leave it so, and write a doubt wi
 
 **Bacher's own corrections** (vol. I, p. 490, by the pages of the 1903 edition; vol. II, pp. 562–564, additions to vol. I by the pages of the first edition of 1884): your prompt names those of your piece. The German stays as printed, the English has the corrected form,
 with a translator's note only where the sense changes.
+**In notes too (owner, 31-Dec-2026):** a new statement or reference of these lists stands at the end of the note it belongs to as `[Bacher's addition: …]`; a correction that changes the sense is marked `[corrected by Bacher; print: …]`; a plain misprint has no mark.
 
 ## Rules for every agent
 
