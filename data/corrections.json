@@ -619,5 +619,50 @@
  {"para": 5, "from": "לבר מטף", "to": "לבד מטף", "why": "read on the scan"},
  {"para": 5, "from": "לשלוש", "to": "לשלוֹש", "why": "read on the scan"},
  {"note": 42, "from": "Ben Azai", "to": "Ben Azzai", "why": "read on the scan"}
+],
+"72": [
+ {"note": 7, "from": "קובר מתִים הייתי", "to": "קובר מתים הייתי", "why": "read on the scan"},
+ {"note": 7, "from": "Appendix. 7", "to": "Appendix 7", "why": "read on the scan"}
+],
+"74": [
+ {"note": 1, "from": "Für עקיבא[?] findet", "to": "Für עקיבא findet", "why": "read on the scan"}
+],
+"75": [
+ {"note": 1, "from": "für עקיבא[?]", "to": "für עקיבא", "why": "read on the scan"},
+ {"note": 10, "from": "שמי׳", "to": "שמי״", "why": "read on the scan"}
+],
+"77": [
+ {"note": 3, "from": "צַדְקוֹ", "to": "צַדְּקוֹ", "why": "read on the scan"}
+],
+"78": [
+ {"note": 5, "from": "חביריי[?]", "to": "חביריי", "why": "read on the scan"},
+ {"note": 5, "from": "חברייך", "to": "חבריך", "why": "read on the scan"},
+ {"note": 28, "from": "איבי איש", "to": "אויבי איש", "why": "read on the scan"},
+ {"note": 28, "from": "יבוש[?]", "to": "יבוש", "why": "read on the scan"}
+],
+"84": [
+ {"para": 2, "from": "וַיְנֻבַּל", "to": "וַיִנָּבֵל", "why": "read on the scan"},
+ {"note": 3, "from": "כנונים מכפנים", "to": "כנונים מבפנים", "why": "read on the scan"},
+ {"note": 3, "from": "כִּנֵן", "to": "כִנֵן", "why": "read on the scan"}
+],
+"89": [
+ {"note": 2, "from": "(für ר׳ יונתן ist", "to": "(für יונתן ist", "why": "read on the scan"}
+],
+"91": [
+ {"note": 27, "from": "מפרים", "to": "מפריס", "why": "by the sense"},
+ {"note": 30, "from": "ענקמין", "to": "ענקמון", "why": "read on the scan"}
+],
+"93": [
+ {"para": 3, "from": "מַטֹּתָיו[?], seine", "to": "מַטֹּתָיו, seine", "why": "read on the scan"}
+],
+"95": [
+ {"note": 4, "from": "בְּכִיס[?] לָךְ", "to": "בְּכִיס לְךָ", "why": "read on the scan"}
+],
+"96": [
+ {"note": 17, "from": "Targum רעֶה", "to": "Targum רֹעֶה", "why": "read on the scan"}
+],
+"97@7-12": [
+ {"para": 4, "from": "אֶם [?]", "to": "אֵם", "why": "read on the scan"},
+ {"para": 6, "from": "לך^{436_5}))", "to": "לך)^{436_5})", "why": "read on the scan"}
 ]
 }

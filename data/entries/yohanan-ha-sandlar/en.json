@@ -1,0 +1,77 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": 365,
+   "sec": 71,
+   "para": 1,
+   "text": "<b>1. Yoḥanan ha-Sandlar</b>"
+  },
+  {
+   "type": "body",
+   "page": 365,
+   "sec": 71,
+   "para": 2,
+   "text": "This teacher of the law{tn:a}, who came from Alexandria, was one of Akiva's most important disciples at the time of the Hadrianic persecutions. As he himself said^{365_1}), he had served the master longer standing (as an intimate disciple who performed personal services) than Meir had served him sitting (as a listener in the study house)."
+  },
+  {
+   "type": "body",
+   "page": 365,
+   "sec": 71,
+   "para": 2,
+   "text": "With Eleazar ben Shammua he went to Nisibis, to Judah ben Betera^{365_2})."
+  },
+  {
+   "type": "body",
+   "page": 365,
+   "sec": 71,
+   "para": 2,
+   "text": "The halakhic statements preserved from him are few in number^{365_3})."
+  },
+  {
+   "type": "body",
+   "page": 365,
+   "sec": 71,
+   "para": 2,
+   "text": "He deserves a place here only because of his motto, which was taken into the Mishnah^{365_4}): \"Every assembly that takes place for the sake of God\" (one that has no selfish ulterior purposes) \"will endure; one that does not take place for the sake of God will not endure.\""
+  },
+  {
+   "type": "body",
+   "page": 365,
+   "sec": 71,
+   "para": 2,
+   "text": "This saying was probably meant to encourage and to warn the gatherings that took place after the persecutions [p. 366] for the restoration of Judaism and its teaching in Palestine."
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{365_1})",
+   "page": 365,
+   "text": "<a r=\"Jerusalem Talmud Chagigah 3:1\">Yerushalmi Ḥagigah 78d</a>, top: שימשתי את ר' עקיבא עומדות מה שלא שימשת ישיבות [I served R. Akiva standing more than you served him sitting]. Eleazar ben Shimon says something similar to Judah I: שימשתי את אבא ע' מה שלא שימשת את רבך יש' [I served my father standing more than you served your master sitting], <a r=\"Jerusalem Talmud Shabbat 10:5\">Yerushalmi Shabbat 10c</a>, bottom. Cf. also, on the relationship of Elijah [print: Elisha] to the prophet Ahijah: כל עמידות שעמד לפני אחיה השילוני רבו [all the times that he stood before Ahijah the Shilonite, his master], <a r=\"Jerusalem Talmud Eruvin 5:1\">Yerushalmi Eruvin 22b</a>."
+  },
+  {
+   "marker": "^{365_2})",
+   "page": 365,
+   "text": "See vol. I, p. 380. In Mishnah Avot his maxim stands directly beside that of Eleazar ben Shammua. See also <a r=\"here:276_4\">p. 276, note 4</a>, above."
+  },
+  {
+   "marker": "^{365_3})",
+   "page": 365,
+   "text": "Shimon ben Gamaliel also transmits in his name; see p. 323 above. Cf. Frankel, p. 175; Weiss, vol. II, p. 166."
+  },
+  {
+   "marker": "^{365_4})",
+   "page": 365,
+   "text": "Mishnah Avot 4:11."
+  }
+ ],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "<i>Ha-Sandlar</i> means \"the sandal maker.\""
+  }
+ ],
+ "meta": {
+  "section": "71"
+ }
+}

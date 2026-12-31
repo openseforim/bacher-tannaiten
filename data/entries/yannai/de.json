@@ -1,0 +1,40 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": 385,
+   "sec": 80,
+   "para": 1,
+   "text": "<b>10. Jannai.</b>"
+  },
+  {
+   "type": "body",
+   "page": 385,
+   "sec": 80,
+   "para": 2,
+   "text": "Dieser sonst nur durch den Namen seines Sohnes <i>Dosithai</i> bekannte Tannaite ist in der Mischna mit einer Sentenz vertreten^{385_1}), welche die resignirte Stimmung einer Zeit des Leidens abspiegelt."
+  },
+  {
+   "type": "body",
+   "page": 385,
+   "sec": 80,
+   "para": 2,
+   "text": "Er sagte: In unserer Hand ist nichts, was wir über das Glück der Frevler und die Leiden der Frommen sagen könnten^{385_2})."
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{385_1})",
+   "page": 385,
+   "text": "Aboth 4, 15, nach der Sentenz <i>Nehorai’s</i>. <i>Grätz</i> IV, 231 und <i>Strack</i> z. St. halten diesen Jannai mit Unrecht für den bekannten Amoräer dieses Namens. In der 2. Vers. des Ab. di R. N. c. 33 (37 a) findet sich die Sentenz mit folgendem Eingange erweitert: לשלות רשעים לא נכנסנו בייסורי צדיקים לא נגענו."
+  },
+  {
+   "marker": "^{385_2})",
+   "page": 385,
+   "text": "Dieser Jannai ist es wol auch, der die aramäische Intercalationsformel <i>Simon b. Gamliel’s</i> (es ist der Erste, der Sohn Gamliels I gemeint) tradirt, Tos. Synh. 2, 5."
+  }
+ ],
+ "meta": {
+  "section": "80"
+ }
+}

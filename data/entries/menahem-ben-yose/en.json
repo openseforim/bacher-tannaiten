@@ -1,0 +1,116 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": 415,
+   "sec": 94,
+   "para": 1,
+   "text": "<b>4. Menaḥem ben Yose</b>"
+  },
+  {
+   "type": "body",
+   "page": 415,
+   "sec": 94,
+   "para": 2,
+   "text": "Menaḥem is the last in the order of Yose's sons^{415_6})."
+  },
+  {
+   "type": "body",
+   "page": 415,
+   "sec": 94,
+   "para": 2,
+   "text": "In halakhah some sayings are transmitted in his name, among them one that his father had taught in his name^{415_7}). He himself also transmitted sayings of his father^{415_8})."
+  },
+  {
+   "type": "body",
+   "page": 415,
+   "sec": 94,
+   "para": 2,
+   "text": "On Genesis 6:3 an interpretation of his is transmitted that is similar to the one taught [p. 416] elsewhere^{416_1}) in the name of his brother Ishmael^{416_2})."
+  },
+  {
+   "type": "body",
+   "page": 416,
+   "sec": 94,
+   "para": 2,
+   "text": "From the series of the ten words of creation (Avot 5:1) he removes the word about the \"spirit of God, which hovers over the waters,\" and puts in its place the one that introduces the creation of woman (Genesis 2:18)^{416_3})."
+  },
+  {
+   "type": "body",
+   "page": 416,
+   "sec": 94,
+   "para": 2,
+   "text": "In Psalm 50:23 he takes \"those who watch over their way\" to be the shopkeepers who offer only tithed fruit for sale^{416_4})."
+  },
+  {
+   "type": "body",
+   "page": 416,
+   "sec": 94,
+   "para": 2,
+   "text": "On Proverbs 6:23: \"The commandment is compared to the lamp, the Torah to the light. As the lamp shines only for a while, so the commandment too works only for a while; as the light shines always, so the Torah too shines forever\"^{416_5})."
+  },
+  {
+   "type": "body",
+   "page": 416,
+   "sec": 94,
+   "para": 2,
+   "text": "Menaḥem ben Yose's use of 2 Chronicles 29:15 for a halakhic purpose may also be mentioned^{416_6})."
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{415_6})",
+   "page": 415,
+   "text": "See p. 153 above."
+  },
+  {
+   "marker": "^{415_7})",
+   "page": 415,
+   "text": "<a r=\"Tosefta Bava Metzia (Lieberman) 11:3\">Tosefta Bava Metzia 11:3</a>: ר׳ יוסי אומר מנחם בני אומר [R. Yose says: my son Menaḥem says]. Mishnah Bava Metzia 10:2 has only ר׳ יוסי אומר [R. Yose says]."
+  },
+  {
+   "marker": "^{415_8})",
+   "page": 415,
+   "text": "See <a r=\"Tosefta Tevul Yom 2:4\">Tosefta Tevul Yom 2:8</a>."
+  },
+  {
+   "marker": "^{416_1})",
+   "page": 416,
+   "text": "See p. 411 above."
+  },
+  {
+   "marker": "^{416_2})",
+   "page": 416,
+   "text": "In two different versions, <a r=\"Tosefta Sanhedrin 13:1\">Tosefta Sanhedrin 13:6</a> and Bavli Sanhedrin 108a."
+  },
+  {
+   "marker": "^{416_3})",
+   "page": 416,
+   "text": "<a r=\"Bereshit Rabbah 17:1\">Genesis Rabbah, beginning of ch. 17</a>."
+  },
+  {
+   "marker": "^{416_4})",
+   "page": 416,
+   "text": "<a r=\"Vayikra Rabbah 9:2\">Leviticus Rabbah, ch. 9</a>, transmitted by Yose ben Judah. Perhaps Menaḥem ben Yose is identical with the ר׳ מנא [R. Mana] in Akko who, according to <a r=\"Jerusalem Talmud Sheviit 6:4\">Yerushalmi Sheviit 37a, top</a>, entertains Judah I and Yose ben Judah."
+  },
+  {
+   "marker": "^{416_5})",
+   "page": 416,
+   "text": "Bavli Sotah 21a: את זו דרש ר׳ מנחם ב״ר יוסי [R. Menaḥem son of R. Yose interpreted this verse]. The Midrash on Hanukkah (<i>Bet ha-Midrasch</i>, vol. I, p. 132) has דרש מרי בר מר [Mari bar Mar interpreted] instead (cf. Bavli Eruvin 21a–b)."
+  },
+  {
+   "marker": "^{416_6})",
+   "page": 416,
+   "text": "<a r=\"Tosefta Kelim Kamma 1:11\">Tosefta Kelim, part I, 1:14</a>.{tn:a} Mishnah Kelim 1:7 has only the halakhah, anonymously and without the biblical proof text."
+  }
+ ],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "In the text on Sefaria the proof is 2 Chronicles 26:23, on the burial of the leprous king Uzziah; 29:15, on the cleansing of the Temple, is not cited there."
+  }
+ ],
+ "meta": {
+  "section": "94"
+ }
+}

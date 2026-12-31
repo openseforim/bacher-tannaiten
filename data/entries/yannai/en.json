@@ -1,0 +1,41 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": 385,
+   "sec": 80,
+   "para": 1,
+   "text": "<b>10. Yannai</b>"
+  },
+  {
+   "type": "body",
+   "page": 385,
+   "sec": 80,
+   "para": 2,
+   "text": "This Tanna is otherwise known only through the name of his son Dostai. In the Mishnah he is represented by one maxim^{385_1}), which reflects the resigned mood of a time of suffering."
+  },
+  {
+   "type": "body",
+   "page": 385,
+   "sec": 80,
+   "para": 2,
+   "text": "He said: \"There is nothing in our hands that we could say about the good fortune of the wicked and the sufferings of the righteous^{385_2}).\""
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{385_1})",
+   "page": 385,
+   "text": "Mishnah Avot 4:15, after Nehorai's maxim. Graetz, vol. IV, p. 231, and Strack on the passage wrongly take this Yannai for the well-known Amora of that name. In the second version of Avot de-Rabbi Natan, <a r=\"Avot DeRabbi Natan, Recension B 33:10\">ch. 33</a> (37a), the maxim is expanded by the following opening: לשלות רשעים לא נכנסנו בייסורי צדיקים לא נגענו [we have not entered into the ease of the wicked, we have not touched the sufferings of the righteous]."
+  },
+  {
+   "marker": "^{385_2})",
+   "page": 385,
+   "text": "It is probably also this Yannai who transmits Shimon ben Gamaliel's Aramaic formula of intercalation, <a r=\"Tosefta Sanhedrin 2:2\">Tosefta Sanhedrin 2:5</a>. (The first Shimon is meant, the son of Gamaliel I.)"
+  }
+ ],
+ "trans_notes": [],
+ "meta": {
+  "section": "80"
+ }
+}
