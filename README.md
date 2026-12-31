@@ -29,7 +29,7 @@ English translation beside the German text. Live: <https://openseforim.org/bache
 
 ## State
 
-Volume I (1903) is complete. Of volume II (1890) the preface, chapters I to IX, from Meir to Joshua ben Korḥa (pp. 1–321), and chapter XI, From the school of Ishmael (pp. 335–350), are translated and reviewed. Next: chapters X and XII.
+Volume I (1903) is complete. Of volume II (1890) the preface and chapters I to XII, from Meir to Josiah and Jonathan (pp. 1–364), are translated and reviewed. Next: chapter XIII, other disciples of Akiva and their contemporaries.
 
 ## Quality of the transcription
 

@@ -598,9 +598,26 @@
 "66@1-5": [
  {"para": 5, "from": "Schmach (II Sam. 13; 19)", "to": "Schmach (II Sam. 13, 19)", "why": "read on the scan"}
 ],
+"67": [
+ {"note": 34, "from": "חביבי׳ לפניו", "to": "חביבין לפניו", "why": "read on the scan"},
+ {"note": 34, "from": "רשב״ג[?]", "to": "רשב״ג", "why": "read on the scan"},
+ {"note": 49, "from": "Moed katon 82 b", "to": "Moed katon 82 d", "why": "read on the scan"},
+ {"note": 67, "from": "(107 b)", "to": "(107 d)", "why": "read on the scan"}
+],
 "68@5-10": [
  {"para": 1, "from": "Hiob 24, 24: „Wie", "to": "Hiob 24, 24. „Wie", "why": "read on the scan"},
  {"para": 4, "from": "עזאל vereinigt", "to": "עזיאל vereinigt", "why": "read on the scan"},
  {"note": 52, "from": "בָּאִלֵּם", "to": "בָאֵלֶם", "why": "read on the scan"}
+],
+"69@1-2": [
+ {"note": 4, "from": "(81 b)", "to": "(81 d)", "why": "read on the scan"}
+],
+"69@3-8": [
+ {"note": 16, "from": "דחיה", "to": "דחייה", "why": "read on the scan"},
+ {"note": 34, "from": "wieder = ר' יונתן ist", "to": "wieder = יונתן ist", "why": "read on the scan"},
+ {"para": 5, "from": "תִתעמר", "to": "תתעמר", "why": "read on the scan"},
+ {"para": 5, "from": "לבר מטף", "to": "לבד מטף", "why": "read on the scan"},
+ {"para": 5, "from": "לשלוש", "to": "לשלוֹש", "why": "read on the scan"},
+ {"note": 42, "from": "Ben Azai", "to": "Ben Azzai", "why": "read on the scan"}
 ]
 }
