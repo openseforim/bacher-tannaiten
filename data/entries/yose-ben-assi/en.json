@@ -1,0 +1,34 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": 558,
+   "sec": 130,
+   "para": 1,
+   "text": "<b>18. Yose ben Assi</b>"
+  },
+  {
+   "type": "body",
+   "page": 558,
+   "sec": 130,
+   "para": 2,
+   "text": "What Moses read to the people according to Exodus 24:7 consisted of all the sections of the Torah from the beginning of the first book up to the laws that had just been received^{558_1})."
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{558_1})",
+   "page": 558,
+   "text": "<a r=\"Mekhilta DeRabbi Yishmael, Tractate Bachodesh 3:3\"><i>Mekhilta</i> on Exodus 19:10</a> (63b): ר׳ יוסי ברבי אסי אומר [R. Yose, son of R. Assi, says].{tn:a} This Tanna, who is not mentioned anywhere else, is probably identical with ר׳ יוסי בן יאסין [R. Yose ben Yasin], <a r=\"Tosefta Menachot 1:9\">Tosefta Menachot 1:15</a> (cf. the baraita in Bavli Menachot 6b), where, as in the <i>Mekhilta</i>, an opposing view of Judah I likewise follows, and with ר׳ יוסי בן יסיאן [R. Yose ben Yasian] of the baraita in Bavli Avodah Zarah 42a."
+  }
+ ],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "The text of the <i>Mekhilta</i> on Sefaria names R. Yose, son of R. Judah, here."
+  }
+ ],
+ "meta": {
+  "section": "130"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": 553,
+   "sec": 122,
+   "para": 1,
+   "text": "<b>10. Chanina b. Idi.</b>"
+  },
+  {
+   "type": "body",
+   "page": 553,
+   "sec": 122,
+   "para": 2,
+   "text": "Die Mechiltha enthält eine halachisch-exegetische Controverse zwischen ihm und Achai (b. Josia)^{553_1}), ferner eine Bemerkung zu Deut. 4, 22: Die Worte „denn ich sterbe“ sind als Klage Moses’ aufzufassen; er weinte über sich, daß es ihm nicht gegönnt sei, in’s Land der Verheißung zu kommen^{553_2}). —"
+  },
+  {
+   "type": "body",
+   "page": 553,
+   "sec": 122,
+   "para": 2,
+   "text": "Von ihm stammt noch eine Erklärung dafür, daß die Worte der Lehre mit dem Wasser verglichen werden (Jes. 55, 1): So wie das Wasser von der Höhe nach der Niederung fließt, so erhält sich die Kenntniß der Thora nur bei dem, dessen Sinn demütig ist^{553_3})."
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{553_1})",
+   "page": 553,
+   "text": "Mech. zu 21, 17 (82 a). Vgl. die Baraitha תניא ר׳ חנינא בר אידי אומר, Schebuoth 35 b."
+  },
+  {
+   "marker": "^{553_2})",
+   "page": 553,
+   "text": "Mech. zu 17, 14 (55 b), nach einem Satze Simon b. Jochai’s."
+  },
+  {
+   "marker": "^{553_3})",
+   "page": 553,
+   "text": "Taanith 7 a. — Vielleicht ist [ר׳] חנניה בן עדיי, Tosefta Edujoth Ende, identisch mit ר׳ חנינא בן אידי."
+  }
+ ],
+ "meta": {
+  "section": "122"
+ }
+}

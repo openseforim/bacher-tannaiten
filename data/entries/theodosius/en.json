@@ -1,0 +1,46 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": 560,
+   "sec": 136,
+   "para": 1,
+   "text": "<b>24. Theodosius (Theudas?) of Rome</b>"
+  },
+  {
+   "type": "body",
+   "page": 560,
+   "sec": 136,
+   "para": 2,
+   "text": "According to a halakhic tradition, Theodosius had introduced a custom for the Jews in Rome concerning the eating of the Passover lamb [p. 561]^{561_1}). In connection with this tradition, an aggadic interpretation of Scripture by him is also reported^{561_2}): \"What gave Hananiah, Mishael and Azariah the courage to let themselves be thrown into the fiery furnace to sanctify the divine name?"
+  },
+  {
+   "type": "body",
+   "page": 561,
+   "sec": 136,
+   "para": 2,
+   "text": "They drew an inference from Exodus 7:28: If the frogs, which have no duty to sanctify the name of God, threw themselves into the ovens at a sign from God, how much less may we, who are obligated to sanctify God's name, shrink from it!\"^{561_3})"
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{561_1})",
+   "page": 561,
+   "text": "Transmitted by Yose ben Ḥalafta: <a r=\"Tosefta Beitzah (Lieberman) 2:15\">Tosefta Beitzah 2:15</a>; Bavli Pesachim 53a; Beitzah 23a [print: 23b]; <a r=\"Jerusalem Talmud Pesachim 7:1\">Yerushalmi Pesachim 34a</a>. The disapproval of the custom is introduced in the Tosefta with אמרו לו [they said to him], in the baraita of the Babylonian Talmud with שלחו לו [they sent word to him], and in that of the Palestinian Talmud with שלחו לו חכמים [the sages sent word to him]. The form of the baraita handed down by the Babylonian Amora Joseph (Bavli Berakhot 19a) has, anachronistically, שלח לו שמעון בן שטח [Shimon ben Shataḥ sent word to him]."
+  },
+  {
+   "marker": "^{561_2})",
+   "page": 561,
+   "text": "Bavli Pesachim 53b: עוד זו דרש תודום איש רומי מה ראו חנניה וכו׳ [this too was expounded by Todos of Rome: What did Hananiah see, etc.]. On the expression מה ראו [what did they see, that is, what moved them], see vol. I, p. 31, note 1."
+  },
+  {
+   "marker": "^{561_3})",
+   "page": 561,
+   "text": "In <a r=\"Midrash Tehillim 28:2\">Midrash Tehillim on Psalm 28:1</a> this aggadah of Theodosius (אמר תודום איש רומי [Todos of Rome said]) is given in another form. It is followed by the differing opinion of another Roman (פלטין איש רומי [Paltin of Rome]), according to which Hananiah, Mishael and Azariah drew their courage from a word of the Torah, Deuteronomy 4:29 (before it, in <a r=\"Deuteronomy 4:28\">verse 28</a>, comes the announcement that they will be forced to serve idols). From the same Roman — could his name have been Platon? — <a r=\"Shir HaShirim Rabbah 8:5:1\">Song of Songs Rabbah on 8:5</a> [print: 8:2] (דרש פלטיין איש רומי [Paltyan of Rome expounded]) gives a literal interpretation of the expression תחת ההר [\"under the mountain\"], Deuteronomy 4:11, which the Babylonian Talmud (Bavli Shabbat 88a [print: 85a]; Avodah Zarah 2b) attributes, in other words, to another author."
+  }
+ ],
+ "trans_notes": [],
+ "meta": {
+  "section": "136"
+ }
+}

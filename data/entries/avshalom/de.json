@@ -1,0 +1,47 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": 550,
+   "sec": 117,
+   "para": 1,
+   "text": "<b>5. Abschalom der Alte.</b>"
+  },
+  {
+   "type": "body",
+   "page": 550,
+   "sec": 117,
+   "para": 2,
+   "text": "Der einzige Satz dieses sonst nicht vorkommenden Lehrers^{550_1}) beleuchtet die vielgedeutete Frage Gottes an Moses, Exod. 14, 15, mit einem Gleichnisse: Jemand zürnt über seinen Sohn und verstößt ihn, da will sein Freund^{550_2}) den Vater versöhnen."
+  },
+  {
+   "type": "body",
+   "page": 550,
+   "sec": 117,
+   "para": 2,
+   "text": "Dieser fällt ihm in's Wort: ich habe ihm längst verziehen."
+  },
+  {
+   "type": "body",
+   "page": 550,
+   "sec": 117,
+   "para": 2,
+   "text": "So sprach Gott zu Moses: Wozu rufst du zu mir um Israels willen, ich bin ihnen längst wieder freundlich gesinnt."
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{550_1})",
+   "page": 550,
+   "text": "Mech. z. St. (29 b). Doch hat Jalkut z. St. (§ 233) anstatt Aschalom: רבי אבטולס und Exod. r. c. 21 g. Ende: ר׳ אבטולוס הזקן. Möglicherweise ist das der eigentliche Name (s. <abbr t=\"J. Levy, Neuhebräisches und chaldäisches Wörterbuch über die Talmudim und Midraschim, Leipzig 1876–1889\"><i>Levy</i></abbr> I, 9 a), woraus durch leicht erklärliche Corruptel אבשלום wurde, umsomehr, als dieser letztere Name nicht gebräuchlich war. Doch findet sich Meg. 14 a ein ר׳ שמעון בן אבישלום erwähnt, mit einem Ausspruch über Richter 4, 1."
+  },
+  {
+   "marker": "^{550_2})",
+   "page": 550,
+   "text": "Mech. אוהבו, Jalkut dafür אפוטרופו, Exod. הפדגוג."
+  }
+ ],
+ "meta": {
+  "section": "117"
+ }
+}

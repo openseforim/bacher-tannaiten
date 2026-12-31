@@ -1,0 +1,46 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": 553,
+   "sec": 122,
+   "para": 1,
+   "text": "<b>10. Ḥanina ben Idi</b>"
+  },
+  {
+   "type": "body",
+   "page": 553,
+   "sec": 122,
+   "para": 2,
+   "text": "The <i>Mekhilta</i> contains a halakhic-exegetical dispute between him and Aḥai (ben Josiah)^{553_1}), and also a remark on Deuteronomy 4:22: the words \"for I am dying\" are to be understood as Moses's lament; he wept over himself, because it was not granted to him to enter the promised land^{553_2})."
+  },
+  {
+   "type": "body",
+   "page": 553,
+   "sec": 122,
+   "para": 2,
+   "text": "From him there is also an explanation of why the words of the Torah are compared to water (Isaiah 55:1): \"Just as water flows from the heights to the low ground, so knowledge of the Torah endures only in one whose mind is humble\"^{553_3})."
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{553_1})",
+   "page": 553,
+   "text": "<a r=\"Mekhilta DeRabbi Yishmael, Tractate Nezikin 5:30\"><i>Mekhilta</i> on Exodus 21:17 (82a)</a>. Cf. the baraita תניא ר׳ חנינא בר אידי אומר [it was taught: R. Ḥanina bar Idi says], Bavli Shevuot 35b."
+  },
+  {
+   "marker": "^{553_2})",
+   "page": 553,
+   "text": "<a r=\"Mekhilta DeRabbi Yishmael, Tractate Amalek 2:15\"><i>Mekhilta</i> on Exodus 17:14 (55b)</a>, after a saying of Shimon ben Yoḥai."
+  },
+  {
+   "marker": "^{553_3})",
+   "page": 553,
+   "text": "Bavli Ta'anit 7a. — Perhaps [ר׳] חנניה בן עדיי [(R.) Ḥananiah ben Adai], <a r=\"Tosefta Eduyot 3:4\">Tosefta Eduyot, end</a>, is identical with ר׳ חנינא בן אידי [R. Ḥanina ben Idi]."
+  }
+ ],
+ "trans_notes": [],
+ "meta": {
+  "section": "122"
+ }
+}

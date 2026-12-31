@@ -1,0 +1,41 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": 548,
+   "sec": 115,
+   "para": 1,
+   "text": "<b>3. Abba Yose of Maḥoz</b>"
+  },
+  {
+   "type": "body",
+   "page": 548,
+   "sec": 115,
+   "para": 2,
+   "text": "Jonathan, the disciple of Ishmael, transmits in his name a paraphrase of God's question to Moses, Exodus 14:15: \"Did I not have it written of you in the Torah: 'In all my house' — the household of the world — 'he is trusted' [Numbers 12:7]!"
+  },
+  {
+   "type": "body",
+   "page": 548,
+   "sec": 115,
+   "para": 2,
+   "text": "The sea is subject to me: I permit you to command it, too\"^{548_3})."
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{548_3})",
+   "page": 548,
+   "text": "<a r=\"Mekhilta DeRabbi Yishmael, Tractate Vayehi Beshalach 4:20\"><i>Mekhilta</i> on the verse (29b)</a>, where ר׳ נתן [R. Nathan] is to be corrected to ר׳ יונתן [R. Jonathan], following the <a r=\"Yalkut Shimoni on Torah 233:5\">Yalkut</a>. <a r=\"Shemot Rabbah 21:8\">Exodus Rabbah on the verse (near the end of ch. 21)</a> gives ר׳ שמעון [R. Shimon] as the author of the saying, which probably means its place in the <i>Mekhilta</i>{tn:a}."
+  }
+ ],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "The name R. Shimon probably stands here for the <i>Mekhilta</i> itself. The Palestinian midrashim often transmit in the name of Shimon bar Yoḥai what stands in our <i>Mekhilta</i>; see p. 78 above."
+  }
+ ],
+ "meta": {
+  "section": "115"
+ }
+}

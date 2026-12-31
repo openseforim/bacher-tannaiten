@@ -1,0 +1,70 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": 556,
+   "sec": 128,
+   "para": 1,
+   "text": "<b>16. Judah ben Tema</b>"
+  },
+  {
+   "type": "body",
+   "page": 556,
+   "sec": 128,
+   "para": 2,
+   "text": "This Tanna, who is also known from a few halakhic sayings^{556_2}), is the author of the two closing sayings of the tractate Avot^{556_3})."
+  },
+  {
+   "type": "body",
+   "page": 556,
+   "sec": 128,
+   "para": 2,
+   "text": "The first reads: \"Be strong as the leopard, light as the eagle, swift as the deer and brave as the lion, to do the will of your Father in heaven!\"^{556_4})"
+  },
+  {
+   "type": "body",
+   "page": 556,
+   "sec": 128,
+   "para": 2,
+   "text": "The second saying is even shorter: \"The impudent are destined for hell, the shamefaced for Paradise\"^{556_5})."
+  },
+  {
+   "type": "body",
+   "page": 556,
+   "sec": 128,
+   "para": 2,
+   "text": "This second saying is missing in Avot de-Rabbi Natan. In its place, a whole group of maxims is reported in the name of Judah ben Tema: \"Love Heaven (God) and be in fear of Heaven. Be anxious and joyful in the practice of the commandments. If you have done your fellow human being only a little harm, [p. 557] let it seem much in your eyes; but if your fellow human being has done you much harm, let it seem little in your eyes\"^{557_1})."
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{556_2})",
+   "page": 556,
+   "text": "See Frankel, p. 202. According to Bavli Chagigah 14a, he was regarded as an especially zealous and proven expert in the Mishnah: משענה אלו בעלי משנה כגון ר״י בן תימא וחבריו [\"staff\" (Isaiah 3:1): these are the masters of the Mishnah, such as R. Judah ben Tema and his colleagues]."
+  },
+  {
+   "marker": "^{556_3})",
+   "page": 556,
+   "text": "Mishnah Avot 5:20. The mishnah that follows (<a r=\"Pirkei Avot 5:21\">5:21</a>), although it is joined on with הוא היה אומר [he used to say], did not originally belong to the Mishnah; see vol. I, p. 378."
+  },
+  {
+   "marker": "^{556_4})",
+   "page": 556,
+   "text": "Likewise <a r=\"Avot DeRabbi Natan 41:10\">Avot de-Rabbi Natan, ch. 41</a> (67a; in the second version, <a r=\"Avot DeRabbi Natan, Recension B 48:13\">ch. 48</a>, ibid., where it is followed, not quite intelligibly, by the words וכן הוא אומר רצון יראיו יעשה וגו׳ [and so it says: \"He fulfills the desire of those who fear him,\" etc. (Psalm 145:19)]); cited in Bavli Pesachim 112a [print: 112b]."
+  },
+  {
+   "marker": "^{556_5})",
+   "page": 556,
+   "text": "עז פנים לגיהנם ובוש פנים לגן עדן [the impudent to Gehinnom, and the shamefaced to the Garden of Eden]. What then follows, יהי רצון מלפניך . . . . [may it be your will ...], is not part of Judah ben Tema's saying; its original purpose was probably to form the conclusion of the tractate."
+  },
+  {
+   "marker": "^{557_1})",
+   "page": 557,
+   "text": "Perhaps the two maxims that follow also belong to the group. — Cf. <a r=\"Tractate Derekh Eretz Zuta 2:1\">Derekh Eretz Zuta, ch. 2</a>, where the individual sayings are found anonymously and separated from one another. — A baraita in Bavli Sanhedrin 59b [print: 59a] contains a remarkable legend about Adam with the heading היה רבי יהודה בן תימא אומר [R. Judah ben Tema used to say]; but according to <i>Dikdukei Soferim</i> on the passage, בן תימא [ben Tema] should be deleted."
+  }
+ ],
+ "trans_notes": [],
+ "meta": {
+  "section": "128"
+ }
+}

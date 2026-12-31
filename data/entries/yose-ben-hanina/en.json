@@ -1,0 +1,50 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": 558,
+   "sec": 131,
+   "para": 1,
+   "text": "<b>19. Yose ben Ḥanina</b>"
+  },
+  {
+   "type": "body",
+   "page": 558,
+   "sec": 131,
+   "para": 2,
+   "text": "Deuteronomy 1:1 alludes to the ten trials with which our fathers tried God in the wilderness:{tn:a} two at the sea, two over the lack of water, two over the manna, two over the quails, one at the golden calf, one in the wilderness of Paran, on the occasion of the spies^{558_2})."
+  },
+  {
+   "type": "body",
+   "page": 558,
+   "sec": 131,
+   "para": 2,
+   "text": "The sequence of the sections in Leviticus 25 shows the stages by which a man who has sinned against the prohibition of tilling the field in the seventh year (Leviticus 25:4) steadily becomes poorer and more degraded. He is forced to sell his belongings (<a r=\"Leviticus 25:14\">verse 14</a>), his land (<a r=\"Leviticus 25:25\">verse 25</a>), his house (<a r=\"Leviticus 25:29\">verse 29</a>) and, according to Exodus 21:7, his daughter. He must take a loan at interest (<a r=\"Leviticus 25:35\">verse 35</a>); he must sell himself (<a r=\"Leviticus 25:39\">verse 39</a>), even to the stranger, and indeed even to the idolater; and in the end he becomes a priest of idols (<a r=\"Leviticus 25:47\">verse 47</a>)^{558_3})."
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{558_2})",
+   "page": 558,
+   "text": "<a r=\"Sifrei Devarim 1:18\">Sifrei on the verse (§ 1)</a>. Cf. the baraita in Bavli Arakhin 15a."
+  },
+  {
+   "marker": "^{558_3})",
+   "page": 558,
+   "text": "<a r=\"Tosefta Arakhin 5:4\">Tosefta Arakhin 5:9</a>: בוא וראה כמה קשות אבקות של שביעית [come and see how grave even the \"dust\" (the minor violations) of the seventh year is]. The interpretation of the individual words of <a r=\"Leviticus 25:47\">verse 47</a> is also in <a r=\"Sifra, Behar, Chapter 8 1\">Sifra on the verse</a> (110a). — <a r=\"Sifra, Kedoshim, Chapter 6 1\">Sifra on Leviticus 19:26</a> [print: 19:16] (90b) has an interpretation by Yose ben Ḥanina of the concluding words of this verse.{tn:b} It is also in the baraita in Bavli Sanhedrin 63a, but there ר׳ יוסי בר חנינא [R. Yose bar Ḥanina] has mistakenly become ר׳ יוחנן [R. Yoḥanan] in the editions (see <i>Dikdukei Soferim</i> on the passage)."
+  }
+ ],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "Bacher corrected this in the second edition of volume I (1903, p. 391, note 1, on Yose ben Durmaskit): a passage has dropped out of the text of Sifrei, and the saying about the ten trials belongs to Judah bar Ilai. Yose ben Ḥanina's own saying on the verse is that the gold of the cover of the ark atones for the gold of the calf."
+  },
+  {
+   "id": "b",
+   "text": "The interpretation concerns the opening words of 19:26, \"You shall not eat with the blood,\" taken as a warning to the rebellious son. Bacher probably confused them with the similar concluding words of 19:16, \"You shall not stand by the blood of your neighbor.\""
+  }
+ ],
+ "meta": {
+  "section": "131"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": 553,
+   "sec": 124,
+   "para": 1,
+   "text": "<b>12. Eliezer ben Thaddai</b>"
+  },
+  {
+   "type": "body",
+   "page": 553,
+   "sec": 124,
+   "para": 2,
+   "text": "He states how the Song at the Sea (Exodus 15) was sung."
+  },
+  {
+   "type": "body",
+   "page": 553,
+   "sec": 124,
+   "para": 2,
+   "text": "Moses began with the first words of the verse, and the Israelites repeated the words and sang the verse to its end^{553_5})."
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{553_5})",
+   "page": 553,
+   "text": "<a r=\"Mekhilta DeRabbi Yishmael, Tractate Shirah 1:14\"><i>Mekhilta</i> on Exodus 15:1 (35a)</a>, immediately after a saying of Akiva. A halakhah by him is contained in the baraita in Bavli Shabbat 123a. See also <a r=\"Tosefta Eruvin (Lieberman) 5:9\">Tosefta Eruvin 7 (5):9</a> (against Shimon ben Eleazar)."
+  }
+ ],
+ "trans_notes": [],
+ "meta": {
+  "section": "124"
+ }
+}

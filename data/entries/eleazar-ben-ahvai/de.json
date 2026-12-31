@@ -1,0 +1,35 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": 553,
+   "sec": 123,
+   "para": 1,
+   "text": "<b>11. Eleazar b. Achwai.</b>"
+  },
+  {
+   "type": "body",
+   "page": 553,
+   "sec": 123,
+   "para": 2,
+   "text": "Urheber einer Bemerkung zu der Formel לאמר nach Sätzen, wie „Gott redete zu Moses“."
+  },
+  {
+   "type": "body",
+   "page": 553,
+   "sec": 123,
+   "para": 2,
+   "text": "Dieselbe bedeutet soviel als לאמר לישראל: nur um Israels willen redete Gott zu Moses^{553_4})."
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{553_4})",
+   "page": 553,
+   "text": "Sifrâ zu 1, 1 Ende (4 b). — Dieser אלעזר בן אחווי ist wol identisch mit dem ebenfalls ohne den Titel רבי vorkommenden אלעזר בן מחבאי (ב zu וו erweicht, auch מהבאי). Tos. Sabb. 12 (13), 5 (b. Sabb. 106 b); Jebam. 14, 4 (b. Jebam. 120 a, Baba mezia 27 b)."
+  }
+ ],
+ "meta": {
+  "section": "123"
+ }
+}

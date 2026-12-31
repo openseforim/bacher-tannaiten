@@ -1,0 +1,53 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": 550,
+   "sec": 117,
+   "para": 1,
+   "text": "<b>5. Avshalom the Elder</b>"
+  },
+  {
+   "type": "body",
+   "page": 550,
+   "sec": 117,
+   "para": 2,
+   "text": "The only saying of this teacher, who is not mentioned anywhere else^{550_1}), illustrates God's much-interpreted question to Moses, Exodus 14:15, with a parable: A man is angry with his son and casts him out. Then his friend^{550_2}) wants to appease the father."
+  },
+  {
+   "type": "body",
+   "page": 550,
+   "sec": 117,
+   "para": 2,
+   "text": "The father interrupts him: \"I forgave him long ago.\""
+  },
+  {
+   "type": "body",
+   "page": 550,
+   "sec": 117,
+   "para": 2,
+   "text": "So God said to Moses: \"Why do you call to me on Israel's behalf? I have long been well disposed toward them again.\""
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{550_1})",
+   "page": 550,
+   "text": "<a r=\"Mekhilta DeRabbi Yishmael, Tractate Vayehi Beshalach 4:10\"><i>Mekhilta</i> on the verse (29b)</a>{tn:a}. But instead of Avshalom, the <a r=\"Yalkut Shimoni on Torah 233:4\">Yalkut on the verse (§ 233)</a> has רבי אבטולס [R. Avtolas], and <a r=\"Shemot Rabbah 21:8\">Exodus Rabbah, near the end of ch. 21</a>, has ר׳ אבטולוס הזקן [R. Avtolos the Elder]. Possibly this is the real name (see Levy, vol. I, p. 9a), which became אבשלום [Avshalom] through an easily explained corruption, all the more so since the name Avshalom was not in use. Yet a ר׳ שמעון בן אבישלום [R. Shimon ben Avishalom] is mentioned in Bavli Megillah 14a, with a saying about Judges 4:5 [print: 4:1]."
+  },
+  {
+   "marker": "^{550_2})",
+   "page": 550,
+   "text": "<i>Mekhilta</i>: אוהבו [his friend]; the Yalkut has instead אפוטרופו [his guardian], Exodus Rabbah הפדגוג [the tutor]."
+  }
+ ],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "So in Friedmann's edition. The text of the <i>Mekhilta</i> on Sefaria has the other name, רבי אבטולס הזקן [R. Avtolas the Elder]."
+  }
+ ],
+ "meta": {
+  "section": "117"
+ }
+}

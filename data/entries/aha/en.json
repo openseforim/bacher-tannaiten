@@ -1,0 +1,46 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": 550,
+   "sec": 118,
+   "para": 1,
+   "text": "<b>6. Aḥa</b>"
+  },
+  {
+   "type": "body",
+   "page": 550,
+   "sec": 118,
+   "para": 2,
+   "text": "This author is known as the tradent of a saying of Akiva^{550_3}). From him, too, an interpretation of Exodus 14:15 has been preserved^{550_4}): \"Why do you cry out to me? It is, after all, by your merit that they are saved (Psalm 106:23); your prayer causes them to move on.\""
+  },
+  {
+   "type": "body",
+   "page": 550,
+   "sec": 118,
+   "para": 2,
+   "text": "Another saying concerns the commandment \"you shall speak of them\" (Deuteronomy 6:7): make them the object of dutiful, regular study, not merely of occasional study^{550_5})."
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{550_3})",
+   "page": 550,
+   "text": "<a r=\"Tosefta Shabbat (Lieberman) 15:16\">Tosefta Shabbat 15 (16):17</a>; see vol. I, p. 260."
+  },
+  {
+   "marker": "^{550_4})",
+   "page": 550,
+   "text": "<a r=\"Mekhilta DeRabbi Yishmael, Tractate Vayehi Beshalach 4:23\"><i>Mekhilta</i> on the verse (29b)</a>."
+  },
+  {
+   "marker": "^{550_5})",
+   "page": 550,
+   "text": "A baraita (תנו רבנן [our rabbis taught]) in Bavli Yoma 19b: עשה אותם קבע ואל תעשם עראי [make them a fixed practice, and do not make them an occasional one]. Anonymously in the <a r=\"Sifrei Devarim 34:6\">Sifrei on the verse (§ 34)</a>: עשם עיקר ואל תעשם טפילה [make them the main thing, and do not make them secondary]. According to <i>Dikdukei Soferim</i> on the passage, the introduction ר׳ אחא אומר [R. Aḥa says] is missing from the baraita in the manuscripts and other old sources. — See also the baraita in Bavli Berakhot 2b, bottom; <a r=\"Jerusalem Talmud Ketubot 5:11:3\">Yerushalmi Ketubot, end of ch. 5 (30c)</a>."
+  }
+ ],
+ "trans_notes": [],
+ "meta": {
+  "section": "118"
+ }
+}

@@ -22,6 +22,11 @@ ITKIN = ('Igor Mendel Itkin (ed.), <i>Wilhelm Bacher – digital transcriptions<
          '<a href="https://github.com/mitkin89/bacher-works">github.com/mitkin89/bacher-works</a>, CC BY 4.0')
 
 
+# "vol. I, p. 85" behind one of these names is the first volume of another work, not of Bacher's (list of all the places: data/pieces/w/main/vol1.py)
+OTHERS = re.compile(r"(?:\b(?:Levy|Kohut|Brüll|ha-Midrasch|Jellinek|Jahrbücher|Bet[h]? Talmud|Beiträge|Alterthumskunde|Aruch|Wörterbuch|Zeitschrift|Psalmen|Bibliographie|Religionsgeschichte"
+                    r"|Mischna|Abhandlungen|ha-Takkanot\]|Soferim on the passage|Ibid\.), |Rabbinowicz(?: on Berakhot 29b)? \(|Field on the verse \()$")
+
+
 class Roman(int):
     """A page of a preface: V. As a number it is smaller than every page with a scan."""
     def __new__(cls, name: str):
@@ -75,6 +80,8 @@ completion of the Mishnah (135 to 220 CE). His notes give the sources and compar
         if not hasattr(self, "ed1"):
             self.ed1 = {int(n): p["file"] for p in self.pages if p["vol"] == 1 for s in p["slugs"]
                         for x in self.data(f"entries/{s}/de.json")["main"] for n in re.findall(r'<e n="(\d+)">', x["text"])}
+        if OTHERS.search(re.sub(r"<[^>]+>", "", m.string[max(0, m.start() - 400):m.start()])):
+            return m[0]
         file = self.ed1.get(int(m[1]))
         return f'<a class="xref" href="{file}#ed1-{m[1]}" title="Page {m[1]} of the first edition (1884) of volume I">{m[0]}</a>' if file else m[0]
 

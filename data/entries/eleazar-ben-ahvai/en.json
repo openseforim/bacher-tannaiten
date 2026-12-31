@@ -1,0 +1,36 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": 553,
+   "sec": 123,
+   "para": 1,
+   "text": "<b>11. Eleazar ben Aḥvai</b>"
+  },
+  {
+   "type": "body",
+   "page": 553,
+   "sec": 123,
+   "para": 2,
+   "text": "He is the author of a remark on the formula לאמר [saying, literally \"to say\"] after sentences such as \"God spoke to Moses.\""
+  },
+  {
+   "type": "body",
+   "page": 553,
+   "sec": 123,
+   "para": 2,
+   "text": "It means the same as לאמר לישראל [to say to Israel]: only for Israel's sake did God speak to Moses^{553_4})."
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{553_4})",
+   "page": 553,
+   "text": "<a r=\"Sifra, Vayikra Dibbura DeNedavah, Chapter 2 13\">Sifra on Leviticus 1:1, end (4b)</a>. — This אלעזר בן אחווי [Eleazar ben Aḥvai] is probably identical with אלעזר בן מחבאי [Eleazar ben Maḥbai], who likewise appears without the title רבי [Rabbi] (the ב softened to וו; also מהבאי [Mahbai]). <a r=\"Tosefta Shabbat (Lieberman) 12:5\">Tosefta Shabbat 12 (13):5</a> (Bavli Shabbat 106b); <a r=\"Tosefta Yevamot (Lieberman) 14:4\">Tosefta Yevamot 14:4</a> (Bavli Yevamot 120a, Bava Metzia 27b)."
+  }
+ ],
+ "trans_notes": [],
+ "meta": {
+  "section": "123"
+ }
+}

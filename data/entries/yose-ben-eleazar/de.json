@@ -1,0 +1,45 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": 559,
+   "sec": 132,
+   "para": 1,
+   "text": "<b>20. Jose b. Eleazar^{559_1}).</b>"
+  },
+  {
+   "type": "body",
+   "page": 559,
+   "sec": 132,
+   "para": 2,
+   "text": "Eine einzige Schrifterklärung wird von ihm überliefert^{559_2})."
+  },
+  {
+   "type": "body",
+   "page": 559,
+   "sec": 132,
+   "para": 2,
+   "text": "Sie betrifft Zacharias 2, 12, wo er das Suffix in עינו nicht auf Gott bezieht, wie <i>Simon</i> b. <i>Eleazar</i>, sondern auf das Subject des Hauptsatzes: Wer an euch rührt, der handelt wie Jemand, der den Finger in’s Auge steckt und darin bohrt;^{559_3}) so büßten, weil sie Israel angriffen, Pharao, Sisera, Sancherib, Nebekudnezar, Haman."
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{559_1})",
+   "page": 559,
+   "text": "S. oben <a r=\"here:422_3\">S. 422, Anm. 3</a>."
+  },
+  {
+   "marker": "^{559_2})",
+   "page": 559,
+   "text": "Sifrê zu Num. 10, 35 (§ 84)."
+  },
+  {
+   "marker": "^{559_3})",
+   "page": 559,
+   "text": "כאדם שמושיט אצבעו לתוך עינו ומחטטה."
+  }
+ ],
+ "meta": {
+  "section": "132"
+ }
+}

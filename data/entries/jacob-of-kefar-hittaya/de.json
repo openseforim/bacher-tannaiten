@@ -1,0 +1,49 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": 555,
+   "sec": 126,
+   "para": 1,
+   "text": "<b>14. Jakob aus Kefar Chittaja.</b>"
+  },
+  {
+   "type": "body",
+   "page": 555,
+   "sec": 126,
+   "para": 2,
+   "text": "Ein kranker Weisenjünger, den Jehuda I im Verein mit Chija besuchte, dankte ihnen beim Abschiede mit den Worten: Ihr habt Jemand besucht, der gesehen wird, aber nicht mehr sieht; möget ihr in die Nähe Dessen kommen, der sieht, aber nicht gesehen wird."
+  },
+  {
+   "type": "body",
+   "page": 555,
+   "sec": 126,
+   "para": 2,
+   "text": "Als sie den Kranken fragten, woher er den Spruch habe, antwortete er: Aus dem Lehrvortrage des Jakob aus Kefar Chittaja."
+  },
+  {
+   "type": "body",
+   "page": 555,
+   "sec": 126,
+   "para": 2,
+   "text": "Dieser habe täglich seinen Lehrer besucht; als er selber alt geworden, wollte ihn sein Lehrer der Pflicht entbinden."
+  },
+  {
+   "type": "body",
+   "page": 555,
+   "sec": 126,
+   "para": 2,
+   "text": "Da erwiederte Jakob, mit Hinweis auf Ps. 49, 10 f. („Ewig lebt er . . . wenn er sieht die Weisen sterben“): Wenn schon Jemand, der die Weisen sterben sieht, leben wird, um wie viel mehr, wer sie im Leben sieht^{555_1})!"
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{555_1})",
+   "page": 555,
+   "text": "Chagiga 5 b. Die Erzählung ist im Styl der babylonischen Schulerzählungen aramäisch, nur die beiden Aussprüche Jakobs und des Kranken hebräisch."
+  }
+ ],
+ "meta": {
+  "section": "126"
+ }
+}

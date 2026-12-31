@@ -720,5 +720,22 @@
 "111": [
  {"para": 2, "from": "näm-[?] aus", "to": "näm- aus", "why": "read on the scan"},
  {"note": 1, "from": "ר׳ סימאי oder ר׳ סימיי", "to": "ר׳ סימיי oder ר׳ סימאי", "why": "read on the scan"}
+],
+"114": [
+ {"note": 2, "from": "זו[?] שטת", "to": "זו שטת", "why": "read on the scan"}
+],
+"116": [
+ {"note": 5, "from": "aus ר״ה)[?].", "to": "aus ר״ה).", "why": "read on the scan"}
+],
+"117": [
+ {"note": 2, "from": "Exod. הפרגוג", "to": "Exod. הפדגוג", "why": "read on the scan"},
+ {"note": 1, "from": "רבי אבטולם", "to": "רבי אבטולס", "why": "by the sense"},
+ {"note": 1, "from": "אבטולום הזקן", "to": "אבטולוס הזקן", "why": "by the sense"}
+],
+"120": [
+ {"note": 3, "from": "statt דתני רב חלפתא בן שאול אומר zu lesen דתניא רבי חלפתא ב״ש", "to": "statt דתניא רבי חלפתא בן שאול אומר zu lesen דתני רב חלפתא ב״ש", "why": "read on the scan"}
+],
+"123": [
+ {"note": 1, "from": "ב zu ו׳[?] erweicht", "to": "ב zu וו erweicht", "why": "read on the scan"}
 ]
 }

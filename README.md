@@ -29,12 +29,12 @@ English translation beside the German text. Live: <https://openseforim.org/bache
 
 ## State
 
-Volume I (1903) is complete. Of volume II (1890) the preface and chapters I to XVIII, from Meir to the last disciples of Judah I, the Patriarch (pp. 1–546), are translated and reviewed. Next: chapter XIX, the Tannaim of various times, and the additions to volume I.
+Both volumes are complete: volume I in the second edition (1903), volume II (1890) with its nineteen chapters and the additions to volume I. The indexes and the tables of contents of the print are not included.
 
 ## Quality of the transcription
 
 Twelve sample pages were compared with the scan on 30-Dec-2026 (vol. I, pp. 47, 130, 212, 340, 423, 480; vol. II, pp. 30, 155, 300, 440, 515, 560): about 4,460 words,
-9 small differences: 1 wrong Hebrew letter, 4 in the vowel points of one note, 1 misprint and 1 abbreviation corrected silently, 2 punctuation marks. No line was missing. Note 1 of p. 275 of vol. I is
-marked twice: to be looked at before the chapter on Akiva is cut.
+9 small differences: 1 wrong Hebrew letter, 4 in the vowel points of one note, 1 misprint and 1 abbreviation corrected silently, 2 punctuation marks. No line was missing.
+After the last chapter the whole digital text was compared with the reader by word counts, section by section: no text is missing; the only words that differ are corrections.
 
 Licence: texts and translation CC BY-SA 4.0, code MIT.

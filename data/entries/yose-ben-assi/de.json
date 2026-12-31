@@ -1,0 +1,28 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": 558,
+   "sec": 130,
+   "para": 1,
+   "text": "<b>18. Jose b. Assi.</b>"
+  },
+  {
+   "type": "body",
+   "page": 558,
+   "sec": 130,
+   "para": 2,
+   "text": "Was Moses nach Exod. 24, 7 dem Volke vorlas, bestand in sämmtlichen Abschnitten der Thora vom Anfang des ersten Buches bis zu den so eben empfangenen Gesetzen^{558_1})."
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{558_1})",
+   "page": 558,
+   "text": "Mechiltha zu Ex. 19, 10 (63 b): ר׳ יוסי ברבי אסי אומר. Dieser sonst nicht genannte Tannait ist wol identisch mit ר׳ יוסי בן יאסין, Tos. Menach. 1, 15 (vgl. Bar. Menach. 6 b), wo ebenfalls, wie in Mech., eine Gegenmeinung von Jehuda I folgt, und mit ר׳ יוסי בן יסיאן der Bar. Ab. zara 42 a."
+  }
+ ],
+ "meta": {
+  "section": "130"
+ }
+}

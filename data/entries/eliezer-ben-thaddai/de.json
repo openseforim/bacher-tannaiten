@@ -1,0 +1,35 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": 553,
+   "sec": 124,
+   "para": 1,
+   "text": "<b>12. Eliezer b. Thaddai.</b>"
+  },
+  {
+   "type": "body",
+   "page": 553,
+   "sec": 124,
+   "para": 2,
+   "text": "Er giebt an, wie das Lied am Meere (Exod. 15) gesungen wurde."
+  },
+  {
+   "type": "body",
+   "page": 553,
+   "sec": 124,
+   "para": 2,
+   "text": "Moses hob mit den ersten Worten des Verse an und die Israeliten wiederholten die Worte und sangen den Vers bis zu Ende^{553_5})."
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{553_5})",
+   "page": 553,
+   "text": "Mech. zu Exod. 15, 1 (35 a), unmittelbar nach einem Satz Akiba’s. Eine Halacha von ihm enthält die Baraitha Sabbath 123 a. S. auch Tos. Erubin 7 (5), 9 (gegen <i>Simon</i> b. <i>Eleazar</i>)."
+  }
+ ],
+ "meta": {
+  "section": "124"
+ }
+}

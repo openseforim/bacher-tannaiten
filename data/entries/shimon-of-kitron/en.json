@@ -1,0 +1,34 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": 560,
+   "sec": 135,
+   "para": 1,
+   "text": "<b>23. Shimon of Kitron</b>"
+  },
+  {
+   "type": "body",
+   "page": 560,
+   "sec": 135,
+   "para": 2,
+   "text": "This man's name — that of the place does not occur again either{tn:a} — has been preserved only in connection with the remark attributed to him that the sea parted before the Israelites for the sake of Joseph's bones, which they were bringing out of Egypt^{560_3})."
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{560_3})",
+   "page": 560,
+   "text": "<a r=\"Mekhilta DeRabbi Yishmael, Tractate Vayehi Beshalach 4:19\"><i>Mekhilta</i> on Exodus 14:15</a>; <a r=\"Bereshit Rabbah 87:8\">Genesis Rabbah, near the end of ch. 87</a>; <a r=\"Midrash Tanchuma, Nasso 30:1\">Tanḥuma, end of נשא [Nasso]</a>."
+  }
+ ],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "A place called Kitron is named in Judges 1:30; Bavli Megillah 6a identifies it with Sepphoris."
+  }
+ ],
+ "meta": {
+  "section": "135"
+ }
+}

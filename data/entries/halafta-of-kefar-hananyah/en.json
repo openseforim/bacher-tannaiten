@@ -1,0 +1,39 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": 551,
+   "sec": 120,
+   "para": 1,
+   "text": "<b>8. Ḥalafta of Kefar Ḥananyah</b>"
+  },
+  {
+   "type": "body",
+   "page": 551,
+   "sec": 120,
+   "para": 2,
+   "text": "Besides a halakhic saying transmitted in the name of Meir^{551_4}), a glorification of [p. 552] Torah study that was taken into the Mishnah goes back to him^{552_1}): \"When ten sit and occupy themselves with the Torah, God's glory dwells among them, but also when five sit, or three, or two, or even only one\"^{552_2})."
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{551_4})",
+   "page": 551,
+   "text": "See Bavli Bava Metzia 94a, where, however, he is called not ר׳ חלפתא [R. Ḥalafta] but אבא חלפתא [Abba Ḥalafta]."
+  },
+  {
+   "marker": "^{552_1})",
+   "page": 552,
+   "text": "Mishnah Avot 3:6."
+  },
+  {
+   "marker": "^{552_2})",
+   "page": 552,
+   "text": "The biblical proof texts are Psalm 82:1a (עדת [congregation] = 10), Amos 9:6 [print: 6:9] (אגדתו [his band], a group of 5 people), Psalm 82:1b (אלהים, judges = 3), Malachi 3:16 (איש אל רעהו [one to another] = 2), <a r=\"Exodus 20:21\">Exodus 20:24</a> (\"to you,\" that is, one). — Ḥalafta — or Taḥlifa — ben Saul is not a Tanna. In Bavli Zevachim 93b, instead of דתניא רבי חלפתא בן שאול אומר [for it was taught: R. Ḥalafta ben Saul says], the reading should be דתני רב חלפתא ב״ש [for Rav Ḥalafta ben Saul taught] (<i>Dikdukei Soferim</i>, vol. XIV, p. 90b, and ibid., vol. II, p. 13b, on Moed Katan 10a). There is an aggadic saying by him in Bavli Berakhot 29a, and aggadic traditions (תני, תנא [he taught]) in <a r=\"Jerusalem Talmud Berakhot 3:5:17\">Yerushalmi Berakhot 6d</a>; <a r=\"Jerusalem Talmud Bikkurim 2:1:8\">Yerushalmi Bikkurim 64d, top</a>; <a r=\"Midrash Shmuel 23:13\">Midrash Shmuel, end of ch. 25</a>. Perhaps what is taught about the snake at the <a r=\"Bereshit Rabbah 54:1\">beginning of Genesis Rabbah, ch. 54</a>, also belongs here (תנא ר׳ חלפתא או׳ [R. Ḥalafta taught, saying]). But a ר׳ חלפתא [R. Ḥalafta] who is not identical with Ḥalafta ben Saul is also found as the author of two aggadic sayings: <a r=\"Midrash Tehillim 100:1\">Midrash Tehillim on Psalm 100:1</a> (where Joshua ben Levi transmits in his name) and <a r=\"Shemot Rabbah 18:8\">Exodus Rabbah, near the end of ch. 18</a>."
+  }
+ ],
+ "trans_notes": [],
+ "meta": {
+  "section": "120"
+ }
+}
