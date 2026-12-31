@@ -29,7 +29,7 @@ English translation beside the German text. Live: <https://openseforim.org/bache
 
 ## State
 
-Volume I (1903) is complete. Of volume II (1890) the preface, chapters I to XVII and the first six sections of chapter XVIII (pp. 1–520), from Meir to Bar Kappara, are translated and reviewed. Next: Ḥiyya and the last disciples of Judah I, the Patriarch.
+Volume I (1903) is complete. Of volume II (1890) the preface and chapters I to XVIII, from Meir to the last disciples of Judah I, the Patriarch (pp. 1–546), are translated and reviewed. Next: chapter XIX, the Tannaim of various times, and the additions to volume I.
 
 ## Quality of the transcription
 

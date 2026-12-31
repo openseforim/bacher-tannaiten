@@ -705,5 +705,20 @@
 "106@6-8": [
  {"note": 7, "from": "3 b unt.", "to": "3 d unt.", "why": "read on the scan"},
  {"note": 23, "from": "ריש בירויני", "to": "ריש ביריוני", "why": "read on the scan"}
+],
+"107": [
+ {"note": 7, "from": "לא רבצת תורה כמותו פלפלת תורה כמותו", "to": "תורה כמותו פלפלת תורה כמותו לא רבצת", "why": "read on the scan"},
+ {"para": 3, "from": "ממתום", "to": "ממתוס", "why": "by the sense"},
+ {"note": 45, "from": "(תני ר״ח: מרכל", "to": "(תני ר״ח): מרכל", "why": "read on the scan"}
+],
+"110": [
+ {"para": 2, "from": "ועָרפו", "to": "וערפו", "why": "read on the scan"},
+ {"para": 2, "from": "anf[?] Rollen", "to": "anf Rollen", "why": "read on the scan"},
+ {"note": 8, "from": "הם לך. ואם", "to": "הם לך . . ואם", "why": "read on the scan"},
+ {"note": 23, "from": "ר׳ ברביה", "to": "ר׳ ברכיה", "why": "read on the scan"}
+],
+"111": [
+ {"para": 2, "from": "näm-[?] aus", "to": "näm- aus", "why": "read on the scan"},
+ {"note": 1, "from": "ר׳ סימאי oder ר׳ סימיי", "to": "ר׳ סימיי oder ר׳ סימאי", "why": "read on the scan"}
 ]
 }
