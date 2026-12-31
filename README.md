@@ -29,7 +29,7 @@ English translation beside the German text. Live: <https://openseforim.org/bache
 
 ## State
 
-Volume I (1903) is complete. Of volume II (1890) the preface and chapters I to XV, from Meir to Shimon ben Eleazar (pp. 1–436), are translated and reviewed. Next: Nathan and Judah I, the Patriarch.
+Volume I (1903) is complete. Of volume II (1890) the preface, chapters I to XVII and the first six sections of chapter XVIII (pp. 1–520), from Meir to Bar Kappara, are translated and reviewed. Next: Ḥiyya and the last disciples of Judah I, the Patriarch.
 
 ## Quality of the transcription
 

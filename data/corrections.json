@@ -664,5 +664,46 @@
 "97@7-12": [
  {"para": 4, "from": "אֶם [?]", "to": "אֵם", "why": "read on the scan"},
  {"para": 6, "from": "לך^{436_5}))", "to": "לך)^{436_5})", "why": "read on the scan"}
+],
+"98@9-14": [
+ {"note": 3, "from": "Targ. מתכבין", "to": "Targ. מתככין", "why": "read on the scan"},
+ {"note": 3, "from": "(בסכת בסכת בסכות", "to": "(בסכַּת בסכֹת בסכות", "why": "read on the scan"},
+ {"note": 18, "from": "(הרטומי", "to": "(חרטומי", "why": "read on the scan"},
+ {"note": 26, "from": "בַּכְּשֵׁרוֹת[?]", "to": "בַּכְּשֵׁרוֹת", "why": "read on the scan"},
+ {"note": 10, "from": "זה עץ קתרום", "to": "זה עץ קתרוס", "why": "read on the scan"}
+],
+"99@1-9": [
+ {"note": 39, "from": "Wahlspruch oben", "to": "Wahlspruch, oben", "why": "read on the scan"}
+],
+"99@10-20": [
+ {"para": 1, "from": "46, 12[?]", "to": "46, 12", "why": "read on the scan"},
+ {"note": 20, "from": "יראת הטא[?]", "to": "יראת חטא", "why": "read on the scan"},
+ {"note": 27, "from": "Anan</i>[?]", "to": "Anan</i>", "why": "read on the scan"}
+],
+"99@21-28": [
+ {"para": 2, "from": "ויַסִּיעו", "to": "וְיַסִּיעו", "why": "read on the scan"},
+ {"para": 2, "from": "heißt ציצית", "to": "heißt צצית", "why": "read on the scan"},
+ {"note": 35, "from": "<i>Izchak</i>", "to": "<i>Jizchak</i>", "why": "read on the scan"},
+ {"note": 39, "from": "c. 1 g, E.", "to": "c. 1 g. E.", "why": "read on the scan"},
+ {"note": 56, "from": "Statt תִירְאִי liest R. תִרְאִי", "to": "Statt תִירְאי liest R. תִרְאי", "why": "read on the scan"},
+ {"note": 56, "from": "wo er יַעֲקֹב in", "to": "wo er יעקב in", "why": "read on the scan"}
+],
+"102": [
+ {"note": 2, "from": "ור״ש בן מני׳", "to": "ור״ש בן מנ׳", "why": "read on the scan"},
+ {"para": 5, "from": "seinem Eingunge", "to": "seinem Eingange", "why": "read on the scan"},
+ {"note": 20, "from": "τὸν ἄνθρωπόν", "to": "τὸν ἀνθρωπόν", "why": "read on the scan"},
+ {"note": 20, "from": "ὁ ἄνθρωπὸς", "to": "ὁ ἀνθρωπὸς", "why": "read on the scan"}
+],
+"104": [
+ {"note": 7, "from": "תורה und וזהירות", "to": "תורה und זהירות", "why": "read on the scan"},
+ {"note": 16, "from": "אולא[?]", "to": "אזלא", "why": "read on the scan"}
+],
+"106@1-5": [
+ {"note": 10, "from": "ידעיהו שמעוני / אראלים", "to": "ידעיהו שמעוני שמעוני / אראלים", "why": "read on the scan"},
+ {"note": 20, "from": "here:507_3", "to": "here:503_7", "why": "by the sense"}
+],
+"106@6-8": [
+ {"note": 7, "from": "3 b unt.", "to": "3 d unt.", "why": "read on the scan"},
+ {"note": 23, "from": "ריש בירויני", "to": "ריש ביריוני", "why": "read on the scan"}
 ]
 }
